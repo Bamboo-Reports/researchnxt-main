@@ -474,6 +474,18 @@
   animation: menu-in 180ms var(--ease-out-quart) both;
 }
 
+/* Jotform loading placeholder: a slow breath, not a shimmer, since it may sit
+   there a second or two after every submit. */
+@keyframes skeleton-breathe {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+[data-motion="on"] .form-skeleton {
+  animation: skeleton-breathe 1600ms ease-in-out infinite;
+}
+
 /* Headline lines wipe up from behind a mask, so the type reads as being pulled
    into place rather than fading in. */
 [data-motion="on"] .anim-wipe > span {
