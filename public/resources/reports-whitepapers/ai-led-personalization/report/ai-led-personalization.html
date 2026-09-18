@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/resources/reports-whitepapers/ai-led-personalization/report/">
+    <title>AI Led Personalization: Strategy and Trends, India 2020 | Research NXT</title>
+    <style>
+        /* --- Dark Theme & Main Page Style --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: #222; /* Adobe-like dark background */
+        }
+
+        /* --- Ebook Viewer Container --- */
+        #ebook-container {
+            /* * FINAL DIMENSIONS 
+             * Replace these with the perfect width and height you found.
+            */
+            width: 600px;
+            height: 820px;
+
+            /* Centers the container and adds space */
+            margin: 50px auto;
+            
+            /* Subtle border and glow effect for dark backgrounds */
+            border: 1px solid #444;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            border-radius: 4px;
+            overflow: hidden; 
+            position: relative;
+        }
+
+        /* --- Iframe where content is loaded --- */
+        #page-frame {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* --- Modern Navigation Controls --- */
+        #navigation {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            align-items: center;
+            padding-bottom: 50px; /* Adds some space at the very bottom */
+        }
+
+        button {
+            background-color: #3e3e3e;
+            color: #ddd;
+            border: 1px solid #555;
+            border-radius: 6px;
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+        
+        button:hover:not(:disabled) {
+            background-color: #555;
+            border-color: #777;
+            transform: translateY(-1px); /* Adds a subtle lift effect */
+        }
+
+        button:disabled {
+            cursor: not-allowed;
+            background-color: #2a2a2a;
+            color: #666;
+            border-color: #444;
+        }
+
+        #page-counter {
+            font-size: 15px;
+            color: #999;
+            min-width: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="ebook-container">
+        <iframe id="page-frame" src="" title="Ebook Page" scrolling="no"></iframe>
+    </div>
+
+    <div id="navigation">
+        <button id="prev-page">⬅️ Previous</button>
+        <span id="page-counter"></span>
+        <button id="next-page">Next ➡️</button>
+    </div>
+
+    <script>
+        // --- Your Ebook Pages ---
+        // List of all your HTML pages in the correct reading order.
+        const pages = [
+            "publication.html", // Cover/Intro page
+            "publication-1.html", "publication-2.html", "publication-3.html",
+            "publication-4.html", "publication-5.html", "publication-6.html",
+            "publication-7.html", "publication-8.html", "publication-9.html",
+            "publication-10.html", "publication-11.html", "publication-12.html",
+            "publication-13.html", "publication-14.html", "publication-15.html",
+            "publication-16.html", "publication-17.html", "publication-18.html",
+            "publication-19.html", "publication-20.html", "publication-21.html",
+            "publication-22.html", "publication-23.html", "publication-24.html",
+            "publication-25.html", "publication-26.html", "publication-27.html",
+            "publication-28.html", "publication-29.html", "publication-30.html",
+            "publication-31.html", "publication-32.html"
+        ];
+
+        let currentPageIndex = 0;
+
+        // Get elements from the page
+        const iframe = document.getElementById('page-frame');
+        const prevButton = document.getElementById('prev-page');
+        const nextButton = document.getElementById('next-page');
+        const pageCounter = document.getElementById('page-counter');
+
+        function loadPage(index) {
+            iframe.src = pages[index];
+            currentPageIndex = index;
+            pageCounter.textContent = `Page ${index + 1} of ${pages.length}`;
+            prevButton.disabled = (index === 0);
+            nextButton.disabled = (index === pages.length - 1);
+        }
+
+        // Event Listeners for buttons
+        prevButton.addEventListener('click', () => {
+            if (currentPageIndex > 0) {
+                loadPage(currentPageIndex - 1);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentPageIndex < pages.length - 1) {
+                loadPage(currentPageIndex + 1);
+            }
+        });
+
+        // Load the very first page when the document loads
+        window.addEventListener('load', () => {
+            loadPage(0);
+        });
+    </script>
+
+</body>
+</html>
