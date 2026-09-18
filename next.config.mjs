@@ -942,6 +942,269 @@ const redirectMap = [
       "/resources/experts-view/publishers-guide-to-smarter-monetization/rajesh-pantina",
   },
 
+  // ---------------------------------------------------------------------
+  // Phase B batch: the WordPress URLs whose content is live on the new site
+  // under a different address. Approved from REDIRECTS-PROPOSAL.md, "Safe"
+  // rows only; the judgment calls in that sheet are still open.
+  // ---------------------------------------------------------------------
+
+  // The three solution pages sat at the site root on WordPress.
+  { source: "/account-intelligence", destination: "/solutions/account-intelligence" },
+  { source: "/prospect-database", destination: "/solutions/prospect-database" },
+  { source: "/research-based-marketing", destination: "/solutions/research-based-marketing" },
+
+  // The five library indexes moved under /resources.
+  { source: "/insights", destination: "/resources/insights" },
+  { source: "/events", destination: "/resources/events" },
+  { source: "/experts-view", destination: "/resources/experts-view" },
+  { source: "/success-stories", destination: "/resources/success-stories" },
+  { source: "/research-report", destination: "/resources/reports-whitepapers" },
+
+  // Report landings that were microsites or /research-report/ pages.
+  {
+    source: "/microsite/implementer-guide-to-ai",
+    destination: "/resources/reports-whitepapers/implementors-guide-to-ai",
+  },
+  {
+    source: "/microsite/unlocking-the-power-of-unified-cx",
+    destination: "/resources/reports-whitepapers/unlocking-the-power-unified-cx",
+  },
+  // The Qatar language variant of the same landing.
+  {
+    source: "/microsite/unlocking-the-power-of-unified-cx-qa",
+    destination: "/resources/reports-whitepapers/unlocking-the-power-unified-cx",
+  },
+  {
+    source: "/microsite/navigating-corporate-commute-for-gccs-in-india",
+    destination:
+      "/resources/reports-whitepapers/navigating-corporate-commute-for-gccs-in-india",
+  },
+  {
+    source: "/microsite/business-strategy-2021",
+    destination: "/resources/reports-whitepapers/south-east-asia-response-guide",
+  },
+  {
+    source: "/microsite/cloud-computing-trends-in-india-2021",
+    destination:
+      "/resources/reports-whitepapers/cloud-computing-new-normal-beyond",
+  },
+  {
+    source: "/microsite/evolution-of-automation-and-campaign-management",
+    destination: "/resources/reports-whitepapers/automation-campaign-management",
+  },
+  {
+    source: "/research-report/ai-led-personalization-2020",
+    destination: "/resources/reports-whitepapers/ai-led-personalization",
+  },
+  // WordPress duplicate of the content marketing report landing; the
+  // undecorated slug is already redirected further up.
+  {
+    source:
+      "/research-report/content-marketing-done-right-trends-and-best-practices-report-2",
+    destination: "/resources/reports-whitepapers/content-marketing-done-right",
+  },
+  {
+    source: "/research-report/corporate-gifting-trends-report-india-2019",
+    destination:
+      "/resources/reports-whitepapers/corporate-gifting-trends-india-2019",
+  },
+
+  // The Qatar and Arabic variants of the Unified CX pieces, which are one
+  // page each on the new site.
+  {
+    source:
+      "/customer-experience/unified-customer-experience-the-next-frontier-for-businesses-in-qatar-qa",
+    destination:
+      "/resources/insights/unlocking-the-power-unified-cx/unified-customer-experience-the-next-frontier-for-businesses-in-qatar",
+  },
+  {
+    source:
+      "/customer-experience/bridging-cultures-and-redefining-customer-experience-across-mea-with-zoho-ar",
+    destination:
+      "/resources/experts-view/unlocking-the-power-unified-cx/vaishnavi-soundarrajan",
+  },
+  {
+    source:
+      "/customer-experience/empowering-startups-with-unified-cx-insights-from-a-seasoned-innovator-in-the-middle-east-ar",
+    destination:
+      "/resources/experts-view/unlocking-the-power-unified-cx/mohamed-rabie",
+  },
+  {
+    source:
+      "/customer-experience/customer-centric-growth-how-mbk-holding-combines-innovation-and-strategy-to-elevate-cx-qa",
+    destination:
+      "/resources/experts-view/unlocking-the-power-unified-cx/ahmed-badr",
+  },
+  {
+    source:
+      "/customer-experience/transforming-healthcare-with-technology-insights-from-marble-medical-hospitals-it-manager-qa",
+    destination:
+      "/resources/experts-view/unlocking-the-power-unified-cx/asish-chathanath",
+  },
+
+  // WordPress "copy" duplicate of the GCC digital CX outlook article.
+  {
+    source:
+      "/bambooreports/2024-outlook-on-maturing-digital-cx-and-the-role-of-indian-gccs-copy",
+    destination:
+      "/resources/insights/transforming-cx-through-gccs/indian-gccs-digital-cx-outlook-2024",
+  },
+  // The cloud trends article was served from /blog/ as well as
+  // /cloud-computing/; the latter is already redirected further up.
+  {
+    source: "/blog/top-5-cloud-computing-trends-that-india-needs-to-know",
+    destination:
+      "/resources/insights/cloud-computing-new-normal-beyond/top-5-cloud-computing-trends",
+  },
+
+  // The Bengaluru H-1B roundtable, now an event page.
+  {
+    source: "/microsite/h-1b-shock-the-gcc-advantage-bengaluru",
+    destination: "/resources/events/bamboo-reports/h1b-shock-strategic-reset",
+  },
+
+  // NOTE: four scaffolding pages are deliberately absent. These were briefly
+  // redirected to "/" and then pulled on user instruction: template
+  // scaffolding (/microsite/landing-page-rnxt), an unpublished draft
+  // (/microsite/z-ind-rt-draft), a demo page (/thank-you-page-demo) and a
+  // placeholder post (/uncategorized/exclusive-interview-coming-soon-stay-
+  // stunned). None was real content, so they are left to 404.
+
+  // NOTE: the 191 WordPress archive URLs (64 /category/, 126 /tag/ and
+  // /author/researchnxt) are deliberately absent. Blanket rules pointing them
+  // at /resources/insights were proposed and declined; WordPress generated
+  // these automatically and they are left to 404.
+
+  // ---------------------------------------------------------------------
+  // Phase B batch 2: the judgment calls approved from REDIRECTS-PROPOSAL.md.
+  // The old page and the new one are not the same content in every case here,
+  // so each destination is the nearest page that answers the same question.
+  // ---------------------------------------------------------------------
+
+  // WordPress had a solutions index; this site has only the three solution
+  // pages, so the index lands on the first of them.
+  { source: "/solutions", destination: "/solutions/prospect-database" },
+  // The gated datasheet download for the same solution.
+  {
+    source: "/pd-datasheet-download",
+    destination: "/solutions/prospect-database",
+  },
+
+  // The functional-experts edition of the automation handbook.
+  {
+    source: "/microsite/automation-campaign-management-for-functional-experts",
+    destination: "/resources/reports-whitepapers/automation-campaign-management",
+  },
+
+  // The Four Waves download landing; the article is the nearest live page.
+  {
+    source: "/microsite/four-waves-of-ai",
+    destination:
+      "/resources/insights/implementors-guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders",
+  },
+
+  // The three sector microsites of the Implementor's Guide, each pointing at
+  // its matching sector article under Insights.
+  {
+    source: "/microsite/navigating-bfsi-strategy-in-the-age-of-ai",
+    destination:
+      "/resources/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale",
+  },
+  {
+    source: "/microsite/navigating-manufacturing-strategy-in-the-age-of-ai",
+    destination:
+      "/resources/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale",
+  },
+  {
+    source: "/microsite/scaling-consumer-brands-with-ai-for-consumer-goods-leaders",
+    destination:
+      "/resources/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale",
+  },
+
+  // ---------------------------------------------------------------------
+  // Phase B batch 3, approved from REDIRECTS-PROPOSAL.md.
+  // ---------------------------------------------------------------------
+
+  // The 2017 report's pre-release and release announcements, served from two
+  // prefixes, both answered by the report landing.
+  {
+    source: "/article/b2c-marketing-automation-report-india-2017-pre-release",
+    destination:
+      "/resources/reports-whitepapers/b2c-marketing-automation-india-2017",
+  },
+  {
+    source:
+      "/b2c-mas-report-india-2017/b2c-marketing-automation-report-india-2017-release",
+    destination:
+      "/resources/reports-whitepapers/b2c-marketing-automation-india-2017",
+  },
+
+  // The one remaining /guide-to-ai/ article with no page of its own; the
+  // programme's opening piece is the nearest answer.
+  {
+    source:
+      "/guide-to-ai/unlocking-the-next-wave-of-growth-how-indian-businesses-are-winning-with-ai",
+    destination:
+      "/resources/insights/implementors-guide-to-ai/ai-is-the-future-and-the-future-is-now",
+  },
+
+  // NOTE: the five 2016 to 2017 /blog/ posts (game_of_drones, smart_farming,
+  // predictive_healthcare, safer_airtravel, artificial-intelligence-you) are
+  // deliberately absent. They were WordPress template content rather than
+  // published work, so they are left to 404.
+
+  // NOTE: three roundtable microsites are deliberately absent too, on the same
+  // reasoning: the Bengaluru commute roundtable and the two data-driven
+  // messaging landings (Bengaluru and New Delhi) have no event page and no
+  // report of their own, so they are left to 404 rather than pointed at a
+  // library index that does not answer them.
+
+  // NOTE: the Salesforce programme is deliberately absent in full. Its nine
+  // URLs (/sf-ai/sf-ai-interview, /sf-ai/sf-ai-posts, /survey/sf-ai-survey and
+  // the sf-ai-webinar, sf-report-download-page, trends-in-ai-for-crm,
+  // trends-in-ai-for-crm-report, prompt-builder and prompt-builder-guide
+  // microsites) were never ported and have no equivalent, so they are left to
+  // 404. sf-ai-interview is the one interview on the old site with no page
+  // here; every other legacy interview URL redirects to its own page.
+
+  // NOTE: the Agentforce World Tour RSVP flow is deliberately absent in full.
+  // Its 21 URLs (/microsite/agentforce-world-tour-mumbai,
+  // /microsite/salesforce-awt-rsvp, /microsite/awt-rsvp-in-progress and its
+  // eleven session variants, and the seven /microsite/rsvp-confirmation-*
+  // pages) were the sign-up and confirmation steps for a 2025 event that has
+  // been and gone, so they are left to 404.
+
+  // NOTE: the closed survey landings are deliberately absent too. The five
+  // /survey/ pages (implementers-guide-to-ai, the two corporate-commute
+  // surveys, state-of-unified-customer-experience-in-qatar-2024 and the 2024
+  // marketing automation survey) and the two routematics thank-you microsites
+  // collected responses for reports that are now published; the forms are
+  // closed, so they are left to 404 rather than pointed at the report.
+
+  // NOTE: the whole /zoho-qatar/ prefix is deliberately absent. Its 20 URLs
+  // were campaign posts for the Qatar unified CX survey, including the AirPods
+  // raffle and its winner announcements, in English, Qatar and Arabic
+  // variants. The raffle is over and none of it has an equivalent here, so it
+  // is left to 404. The interviews from that programme are unaffected: they
+  // live under /resources/experts-view/unlocking-the-power-unified-cx and are
+  // redirected from their /customer-experience/ URLs further up.
+
+  // Three conference recaps with no page of their own: the events library
+  // carries NTLF 2019 and MarTech Confluence 2017, not NILF 2017, MarTech 2016
+  // or NTLF 2025. The library index is the nearest answer.
+  {
+    source: "/blog/nasscom-india-leadership-forum-nilf-2017",
+    destination: "/resources/events",
+  },
+  {
+    source: "/blog/nasscom_martech_2016_with_researchnxt",
+    destination: "/resources/events",
+  },
+  {
+    source: "/microsite/researchnxt-at-ntlf-2025",
+    destination: "/resources/events",
+  },
+
   // Elementor scaffolding and an expired 2021 survey — no equivalent content
   { source: "/element-page", destination: "/" },
   { source: "/elementor-41865", destination: "/" },
