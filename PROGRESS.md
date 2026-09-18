@@ -2,7 +2,116 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-09-09
+Last updated: 2026-09-18
+
+## Legacy URL audit and the first batch of new redirects, 2026-09-18
+
+Audited `hosted-routes.md` (496 canonical WordPress URLs recovered from the
+production database) against the redirect map in `next.config.mjs`. 168 were
+already covered; 328 were not.
+
+Wrote `REDIRECTS-PROPOSAL.md`, a review sheet listing every uncovered URL with a
+proposed destination, grouped and tagged Safe / Judgment / Decide. The 21
+`/sdm_downloads/*` download pages and the download archive are excluded from the
+sheet on user instruction. The 191 category, tag and author archives are
+collapsed into three proposed blanket rules rather than listed one by one.
+
+The user approved the "Safe" rows only, so 30 redirects were added to
+`redirectMap`, taking it from 171 to 201 rules:
+
+- the three solution pages that sat at the WordPress root (`/account-intelligence` and friends)
+- the five library indexes now under `/resources`
+- ten report and microsite landings, including the Qatar variant of the Unified CX landing
+- seven Qatar/Arabic/duplicate copies of articles that are one page each on the new site
+- the Bengaluru H-1B roundtable microsite, now an event page
+- four scaffolding, draft, demo and placeholder pages, sent to `/` or the nearest library
+
+Verified: all 201 destinations resolve to a real solution slug, report slug,
+library index or content file (script-checked against `src/content/`); no
+duplicate sources; `npm run lint` clean. Not verified in a browser, no build or
+dev server was run.
+
+A second batch of 7 followed once the user ruled on the judgment calls, taking
+`redirectMap` to 208 rules: `/solutions` (no index page exists, so it lands on
+the first solution) and `/pd-datasheet-download` both to Prospect Database, the
+ACM functional-experts microsite to the automation handbook landing, the Four
+Waves download landing to its article, and the three sector microsites of the
+Implementor's Guide to their matching sector articles. Three URLs were dropped
+on instruction and are left to 404: `/thank-you-for-early-access-req` and the
+two `implementers-guide-survey-and-interview-participants` pages.
+
+Two readings applied to that instruction, both recorded in the proposal file:
+the BFSI row arrived with the Four Waves article as its source, which taken
+literally would have redirected one live article to another and broken the
+destination approved a line earlier, so it was read as the BFSI microsite row;
+and two destinations given as absolute `https://researchnxt.com/...` URLs went
+in site-relative, since an absolute production URL would bounce anyone testing
+on the Hostinger staging host back to the live WordPress site.
+
+Interview coverage was checked separately and is complete: all 111 interview
+pages on the new site have a legacy URL redirecting to them, and all 116 legacy
+interview URLs (from seven WordPress prefixes) land on their own interview page
+rather than a library index. The only interview never ported is
+`/sf-ai/sf-ai-interview`.
+
+Batch 3 added 3 more, taking `redirectMap` to 211 rules: the 2017 report's
+pre-release and release announcements, served from two prefixes, both to the
+report landing; and the last unported `/guide-to-ai/` article to the
+programme's opening piece, the user choosing a redirect over porting it. The
+five 2016 to 2017 `/blog/` posts were dropped on instruction, being WordPress
+template content rather than published work; a NOTE comment in the config
+records why they are absent.
+
+Batch 4 added the three conference recaps with no page of their own (NILF 2017,
+MarTech 2016, NTLF 2025) to the events library index, taking `redirectMap` to
+214 rules.
+
+Three roundtable microsites were then dropped on instruction as well: the
+Bengaluru commute roundtable and the two data-driven messaging landings. None
+has an event page or a report of its own, so they are left to 404 rather than
+pointed at a library index that does not answer them; a second NOTE comment in
+the config records this.
+
+Two whole programmes were then dropped on instruction, 30 URLs between them and
+no rules added: the Salesforce programme (nine URLs, never ported, no
+equivalent, including `/sf-ai/sf-ai-interview`, the one interview on the old
+site with no page here) and the Agentforce World Tour RSVP flow (21 URLs, the
+sign-up and confirmation steps for a 2025 event that has been and gone). Both
+carry NOTE comments in the config explaining the hole in the prefix.
+
+The seven closed survey landings were dropped on the same instruction: five
+`/survey/` pages and the two routematics thank-you microsites, all of which fed
+reports that are now published. A NOTE in the config records this.
+
+The whole `/zoho-qatar/` prefix went the same way, 20 campaign posts for the
+Qatar unified CX survey and its AirPods raffle. The interviews from that
+programme are unaffected, living under
+`/resources/experts-view/unlocking-the-power-unified-cx` and redirected from
+their `/customer-experience/` URLs.
+
+The last three instructions closed the sheet out. Section 13's four scaffolding
+pages had gone in with the Safe batch, pointing at `/` and
+`/resources/experts-view`; the user then pulled them, so those four rules were
+removed from the map. The three blanket rules for the 191 `/category/*`,
+`/tag/*` and `/author/*` archives were proposed and declined, so no archive rule
+exists.
+
+Final position: `redirectMap` carries 210 rules, covering 207 of the 496
+canonical WordPress URLs. 262 are deliberately left to 404, the 22
+`/sdm_downloads/*` pages were excluded from the exercise at the start, and 2 are
+query strings on the home page that need no rule. Every deliberate gap carries a
+NOTE comment in `next.config.mjs` naming the URLs and the reason, so the holes in
+those prefixes do not read as oversights later.
+
+Still open, and the only thing left: the three terms pages (`/survey-terms`,
+`/survey-terms-conditions`, `/raffle-terms-conditions`). They have no honest
+target while the terms content stays pulled, so they 404 today. That is a
+content decision rather than a redirect one.
+
+Verified throughout: every destination resolves to a real solution slug, report
+slug, library index or content file, script-checked against `src/content/`; no
+duplicate sources; `npm run lint` clean after each batch. Nothing was checked in
+a browser, and no build or dev server was run.
 
 ## Announcement bar CTA now says Download, 2026-09-09
 
@@ -3336,7 +3445,7 @@ Removed with no replacement: `/solutions`, `/thank-you`, `/terms/survey`, and `/
 - Migrate ~106 WordPress posts to MDX, with `legacyPaths` frontmatter driving a generated redirect map
 - Replace the three hardcoded arrays in `content/home.ts` with a `getFeaturedResources()` call
 
-Content-URL redirects (`/blog/…`, `/experts-view/…`, `/microsite/…`, `/case-study/…`, and the other WP category prefixes) are deliberately **absent** from `next.config.ts` — their targets do not exist yet, and redirecting now would break pages that currently work.
+Content-URL redirects (`/blog/…`, `/experts-view/…`, `/microsite/…`, `/case-study/…`, and the other WP category prefixes) are **no longer absent**: as of 2026-09-18 the map in `next.config.mjs` carries 214 rules covering every legacy URL whose target now exists. What is still absent is deliberate, and tracked row by row in `REDIRECTS-PROPOSAL.md`: a legacy URL gets a rule only once its content has a real home, so nothing redirects to a page that does not answer it.
 
 ### Phase C — Wiring (deferred by design)
 
