@@ -4,6 +4,153 @@ Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, 
 
 Last updated: 2026-09-18
 
+## Jotform embeds reset after a redirecting submit, 2026-09-18
+
+Every Jotform on the site (contact, careers, report downloads, insights,
+events, experts) goes through `src/components/forms/jotform-embed.tsx`. Most
+forms redirect to an external link on submit, which left the iframe parked on
+Jotform's post-submit page: a visitor coming back to the tab found no form
+until they reloaded.
+
+The embed now marks the form submitted when the iframe loads a second
+document (a Jotform form never reloads itself before submit) or Jotform posts
+a `submission-completed` message. It then puts a fresh form back with
+`contentWindow.location.replace`, which adds no back-button history entry:
+
+- when the tab becomes visible again (the redirect opened a new tab)
+- on `pageshow` from the back/forward cache (the redirect replaced this page)
+- on mount after a back/forward navigation without the cache, where the
+  browser would otherwise restore the iframe to the post-submit page
+
+Loads within 3 s of a reset set the baseline rather than counting as a
+submission, so a restored page finishing alongside the fresh form cannot
+falsely mark it submitted and wipe a half-filled form on the next tab switch.
+A form showing an inline thank-you message also resets to a blank form when
+the visitor switches tabs and comes back.
+
+First attempt reloaded the frame but no form appeared. Cause: Jotform's
+embed handler replaces our iframe with a clone whose src carries
+`isIframeEmbed=1&parentURL=...` and blanks the original, so the component was
+resetting a detached element with the bare form URL, a version that never
+reports its height, leaving the frame at the post-submit page's small height.
+Fixed by looking up the live iframe by id every time, reloading it with its
+own src, restoring the 539px starting height on reset, and counting loads with
+a capturing `load` listener on `document` that restarts the count whenever the
+element is swapped.
+
+Second attempt still left an empty box. Debugged in the browser on
+`/resources/reports-whitepapers/navigating-corporate-commute-for-gccs-in-india`
+(form 260490193043452): its thank-you redirect is
+`https://bambooreports.io/?sdm_process_download=1&download_id=25`, a file
+download. A download never navigates the page, so no visibility change or
+back navigation happens and none of the reset paths fired; the frame just
+sat on Jotform's blank post-submit page (one `load`, no `setHeight`, no
+`submission-completed` message). Fix: after a submission load, if the frame
+sends no `setHeight` within 4 s, it is showing the blank page, so the form is
+reset. A thank-you page does send `setHeight`, which cancels the timer and
+leaves the message on screen.
+
+Verified in Chrome against `npm run dev` (user's server): submitted the form
+with test data (Test Submission, test@example.com, two test submissions now
+sit in Jotform form 260490193043452), the box went blank and the empty form
+returned about 4 s later; the PDF still downloaded in full. `npm run lint`
+clean. The new-tab and back-button paths were not exercised in a real
+browser, only the tab-return path by a synthetic `visibilitychange`.
+
+Third pass, on user request to drop the 3 to 5 s wait. Reloading the blank
+frame early would cancel a download still in flight (bambooreports.io answers
+in 0.6 to 1.1 s), so it is no longer reloaded: it loses its id, is hidden
+off-screen (`aria-hidden`, 1px, `tabIndex -1`) and removed after 30 s, and a
+clone of it with the id and embed src is inserted at once. The handler's
+message bus looks the frame up by selector per message, so it follows the
+clone without re-initialising. Blank detection: a submission load with no
+`setHeight` in the 500 ms before it or the 500 ms after it. The contact form
+(92022271643449) is the one form checked that uses an inline thank-you
+message (`activeRedirect: thanktext`); its thank-you path is untested, and if
+that page reports its height later than 500 ms it would be swapped for a
+blank form. Verified in Chrome: the form is back about 1 s after clicking
+Download Now and the PDF still downloads in full (a third test submission
+now sits in form 260490193043452). `npm run lint` clean.
+
+### Loading skeleton behind Jotform frames, 2026-09-18
+
+The swap still read as abrupt (form, blank, form), so every Jotform embed now
+sits in a `relative` wrapper with a field-shaped skeleton (`FormSkeleton` in
+`jotform-embed.tsx`) absolutely positioned behind a `relative` iframe. It
+needs no script: a frame is see-through until its page paints, so the
+skeleton shows during the first load, on the blank post-submit page, and while
+the fresh form loads, and the painted form covers it. The skeleton card is
+`bg-surface-subtle` with `bg-line` bars so the form's grey card never drops
+out; a slow `skeleton-breathe` opacity loop in `globals.css` runs only under
+`data-motion="on"`. Checked in Chrome: the loaded form fully covers it, the
+card lines up with the 416px-wide form card, and a fourth test submission went
+filled form, skeleton, fresh form with the PDF downloading in full.
+
+On user direction the skeleton was then made generic, since the forms differ:
+twelve full-width label-and-field rows with varied label widths, clipped
+(`overflow-hidden`) to whatever height the frame has, no paired fields and no
+button. Checked by hiding the frame on the Corporate Commute report page and
+on `/contact` (a differently laid out form); it reads as a neutral form
+outline on both. Careers, event, insight and expert pages not looked at.
+`npm run lint` clean.
+
+### Jotform first load, single fetch, 2026-09-18
+
+Jotform's server takes 1 to 2 s to first byte for the form HTML (curl), which
+we cannot change. What we could: the handler used to replace the
+server-rendered frame with a clone at `?isIframeEmbed=1&parentURL=...` once
+hydration and the CDN script finished, discarding the first load and
+starting a second. Now the frame renders with
+`?isIframeEmbed=1&parentURL=<site.url + pathname>` from the start, and on
+mount it is marked `data-jf-embed-src` with the exact src the handler would
+build (`handlerEmbedSrc`, copied from `for-form-embed-handler.js`); the handler
+sees the mark and skips the swap. Pages with a query string are not marked,
+so the handler still clones and forwards UTM/prefill parameters (the form URL
+then carries `isIframeEmbed`/`parentURL` twice; the handler's values come
+last). If Jotform changes the recipe the mark stops matching and the old
+double load returns, nothing breaks. `react-dom` `preconnect` to
+form.jotform.com and cdn.jotfor.ms added.
+
+Measured on localhost: one frame fetch starting at 165 ms and done at 1874 ms,
+against 320 to 2432 ms before; the saving in production should be larger,
+where hydration and the CDN fetch delayed the second load more. Verified the
+height messages still work, `?utm_source=test` still reaches the form, and a
+fifth test submission still swaps to a fresh form with the PDF downloaded.
+`npm run lint` clean.
+
+## AI-Led Personalization interactive report, 2026-09-18
+
+User asked to host `AI-Led-Personalization/` (an InDesign HTML flipbook, own
+private repo `avisek-rnxt/AI-Led-Personalization`, untracked at the root of
+this repo) inside the Next.js site, open to everyone, at
+`/resources/reports-whitepapers/ai-led-personalization/report`.
+
+- Files copied (without `.git`, README) to
+  `public/resources/reports-whitepapers/ai-led-personalization/report/`.
+  Entry file keeps its name, `ai-led-personalization.html`.
+- `next.config.mjs` gained a `rewrites()` block mapping the bare `/report`
+  URL to that entry file (Next serves no directory index). The entry page got
+  `<base href=".../report/">` so its relative `publication-N.html` links
+  resolve inside the folder, and a real `<title>`.
+- The 32 identical copies of `idGeneratedStyles.css` (2.2 MB) and
+  `idGeneratedScript.js.download` were collapsed into `report/shared/` (script
+  renamed `.js`) and every page repointed: 120 MB down to 55 MB.
+- Gaps in the source export, not fixable here: `publication-25_files/` was
+  never exported (page 25 uses the shared CSS/JS, but 8 images, including the
+  David Raab photos, 404) and page 24 references a Lloyd Mathias `_copy4.png`
+  that does not exist (the other copies are different crops). Needs a
+  re-export of those pages.
+
+Verified on `npm run dev`: the clean URL renders the cover with the new
+title, and a HEAD of all 379 page and asset URLs returns 200 with correct
+content types except those 9 known-missing files. `npm run lint` clean.
+
+Not done: no link from the report landing or anywhere else on the site; the
+viewer is still the export's own (dark #222 page, fixed 600x820 box, emoji
+buttons), not responsive on phones. The original `AI-Led-Personalization/`
+folder is still untracked at the repo root; it is a nested git repo and
+should not be committed with the site.
+
 ## Legacy URL audit and the first batch of new redirects, 2026-09-18
 
 Audited `hosted-routes.md` (496 canonical WordPress URLs recovered from the
