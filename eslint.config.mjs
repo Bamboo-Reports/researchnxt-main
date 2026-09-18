@@ -14,6 +14,8 @@ const eslintConfig = [
       // Tooling scripts vendored into the repo — not our source.
       ".agents/**",
       ".claude/**",
+      // InDesign HTML exports served as static files — generated, not ours.
+      "public/resources/reports-whitepapers/*/report/**",
     ],
   },
 ];
