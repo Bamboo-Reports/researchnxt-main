@@ -2,7 +2,11 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-09-18
+Last updated: 2026-12-11
+
+## Announcement bar switched to the India GCC Momentum Report, 2026-12-11
+
+Updated `src/content/announcement.ts` to match the strip now on bambooreports.com (read from the live page): message "The India GCC Momentum Report: every GCC move, tracked.", short line "India GCC Momentum Report.", CTA unchanged ("Download for free" / "Download"). The href now points at `reports/india-gcc-momentum-report-december-2026`, keeping our `src=rnxt-announce` tag (Bamboo's own bar uses `src=momentum-announce`). No component or layout change; the strip's colors and structure on Bamboo could not be inspected (the fetch returned text only), so the existing `bg-bamboo-navy` styling is kept. Not linted (node_modules is not installed in this checkout) and not checked in a browser.
 
 ## Jotform embeds reset after a redirecting submit, 2026-09-18
 
