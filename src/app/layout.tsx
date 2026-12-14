@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     template: "%s | Research NXT",
   },
   description:
-    "Research NXT offers custom engagement solutions based on high-quality research to business and marketing leaders, covering prospect database, account intelligence and research-based marketing.",
+    "Research NXT offers custom engagement solutions based on high-quality research to business and marketing leaders, covering account intelligence, research-based marketing and GCC intelligence.",
   openGraph: {
     type: "website",
     siteName: "Research NXT",

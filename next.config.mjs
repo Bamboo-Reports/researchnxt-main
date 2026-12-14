@@ -950,7 +950,7 @@ const redirectMap = [
 
   // The three solution pages sat at the site root on WordPress.
   { source: "/account-intelligence", destination: "/solutions/account-intelligence" },
-  { source: "/prospect-database", destination: "/solutions/prospect-database" },
+  { source: "/prospect-database", destination: "/solutions/account-intelligence" },
   { source: "/research-based-marketing", destination: "/solutions/research-based-marketing" },
 
   // The five library indexes moved under /resources.
@@ -1081,13 +1081,15 @@ const redirectMap = [
   // so each destination is the nearest page that answers the same question.
   // ---------------------------------------------------------------------
 
-  // WordPress had a solutions index; this site has only the three solution
-  // pages, so the index lands on the first of them.
-  { source: "/solutions", destination: "/solutions/prospect-database" },
-  // The gated datasheet download for the same solution.
+  // WordPress had a solutions index; this site has only the solution pages,
+  // so the index lands on the first of them.
+  { source: "/solutions", destination: "/solutions/account-intelligence" },
+  // Prospect Database was retired as a solution. Its page and the gated
+  // datasheet download for it go to the closest remaining solution.
+  { source: "/solutions/prospect-database", destination: "/solutions/account-intelligence" },
   {
     source: "/pd-datasheet-download",
-    destination: "/solutions/prospect-database",
+    destination: "/solutions/account-intelligence",
   },
 
   // The functional-experts edition of the automation handbook.

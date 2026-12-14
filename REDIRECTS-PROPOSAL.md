@@ -45,15 +45,16 @@ Legend for the last column:
 | Old URL | Proposed destination | |
 |---|---|---|
 | `/account-intelligence` | `/solutions/account-intelligence` | Done |
-| `/prospect-database` | `/solutions/prospect-database` | Done |
+| `/prospect-database` | `/solutions/account-intelligence` | Done. Prospect Database was retired as a solution, so it lands on Account Intelligence. |
 | `/research-based-marketing` | `/solutions/research-based-marketing` | Done |
 | `/insights` | `/resources/insights` | Done |
 | `/events` | `/resources/events` | Done |
 | `/experts-view` | `/resources/experts-view` | Done |
 | `/success-stories` | `/resources/success-stories` | Done |
 | `/research-report` | `/resources/reports-whitepapers` | Done |
-| `/solutions` | `/solutions/prospect-database` | Done. No `/solutions` index exists, so the index lands on the first solution. |
-| `/pd-datasheet-download` | `/solutions/prospect-database` | Done |
+| `/solutions` | `/solutions/account-intelligence` | Done. No `/solutions` index exists, so the index lands on the first solution. |
+| `/pd-datasheet-download` | `/solutions/account-intelligence` | Done. Prospect Database was retired. |
+| `/solutions/prospect-database` | `/solutions/account-intelligence` | Done. The retired solution page. |
 | `/thank-you-for-early-access-req` | *(none)* | **Dropped** on your instruction, left to 404. |
 | `/survey-terms`, `/survey-terms-conditions` | *(none)* | Decide. Already flagged in `next.config.mjs`: the terms pages were pulled, so there is no honest target. Leaving them to 404 is the current position. |
 | `/raffle-terms-conditions` | *(none)* | Decide. Same as above, Zoho Qatar raffle terms. |

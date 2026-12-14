@@ -97,7 +97,7 @@ export const milestones = {
       year: "Today",
       title: "Research, data and\npipeline under one roof",
       description:
-        "GTM studies across APAC and the Middle East, prospect intelligence at scale, and roundtables that put clients in front of the market.",
+        "GTM studies across APAC and the Middle East, account intelligence at scale, and roundtables that put clients in front of the market.",
     },
   ],
 } as const;
@@ -112,7 +112,7 @@ export const engagementModes = {
     {
       title: "Data products",
       description:
-        "On-demand prospect lists, account slices and platform data cuts against an agreed ICP.",
+        "Account slices and platform data cuts against an agreed ICP.",
     },
     {
       title: "Research programmes",

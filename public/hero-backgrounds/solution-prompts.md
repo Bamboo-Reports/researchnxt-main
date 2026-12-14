@@ -4,6 +4,8 @@ Generated with the built-in image generation tool on 2026-09-07. Wide compositio
 
 ## prospect-database.png
 
+Retired with the Prospect Database solution; the image was removed. The prompt is kept for reference.
+
 Use case: ads-marketing. Research NXT website hero BACKGROUND. Generate a wide landscape editorial 3D illustration with a small complete subject scene clustered on the RIGHT 40% and LEFT 55% entirely empty pale cool white #f2f6fa for HTML text. It will be fitted by height into a shallow 352px website banner, so maintain generous upper/lower whitespace and place essential scene within central 55% of height. Match sophisticated tactile matte white and saturated blue #0073b6 with restrained orange #ff7d24 accents, soft daylight, precise soft shadows. Pulled-back camera, whole scene visible, no clipping. No text, letters, numbers, logos, watermark, fake UI, dark background, neon or decorative clutter. Subject: a compact orderly archive of blue and white contact-record tiles with embossed person silhouettes, one orange selected profile in front and a clear magnifying lens beside the archive. Low horizontal still-life, conveys curated accurate business contacts.
 
 ## account-intelligence.png

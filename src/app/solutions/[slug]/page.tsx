@@ -133,17 +133,11 @@ export default async function SolutionPage({ params }: Params) {
             >
               {accentedTitle(solution.proposition.title)}
             </h2>
-            <div className={cn(
-              "grid gap-6 lg:col-span-2",
-              solution.slug !== "prospect-database" && "lg:grid-cols-2 lg:gap-16",
-            )}>
+            <div className="grid gap-6 lg:col-span-2 lg:grid-cols-2 lg:gap-16">
               {solution.proposition.body.map((paragraph) => (
                 <p
                   key={paragraph}
-                  className={cn(
-                    "text-base leading-relaxed text-ink-soft sm:text-lg",
-                    solution.slug !== "prospect-database" && "max-w-[65ch]",
-                  )}
+                  className="max-w-[65ch] text-base leading-relaxed text-ink-soft sm:text-lg"
                 >
                   {paragraph}
                 </p>
