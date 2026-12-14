@@ -156,9 +156,10 @@ export default function HomePage() {
         </Container>
       </Section>
 
-      {/* What we do: the four solutions as stations on one rule, the joined
+      {/* What we do: the three solutions as stations on one rule, the joined
           timeline grammar the About page uses; the GCC Intelligence card
-          goes out to Bamboo Reports, as the nav does. */}
+          goes out to Bamboo Reports, as the nav does. One column on phones,
+          three across from md, so no card is ever left alone on a row. */}
       <Section surface="muted" bordered spacing="default">
         <Container>
           <SectionHeading
@@ -168,7 +169,7 @@ export default function HomePage() {
           />
           <ul
             aria-label={whatWeDo.title}
-            className="grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-0 sm:gap-y-12 lg:grid-cols-4"
+            className="grid grid-cols-1 gap-y-10 sm:gap-y-12 md:grid-cols-3"
           >
             {whatWeDo.items.map((item) => (
                 <li key={item.title} className="row-span-3 grid min-w-0 grid-rows-subgrid gap-y-4 border-t border-line pt-6 sm:row-span-4 sm:pr-8 lg:pr-10">

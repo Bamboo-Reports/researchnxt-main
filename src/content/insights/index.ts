@@ -118,9 +118,10 @@ export const insightProjects: InsightProject[] = [
     slug: "industry-events",
     name: "Industry events",
   },
-  /* Also not a research programme: the solution a success story is filed
-     under when the engagement is an ongoing data service rather than a piece
-     of research. */
+  /* Also not a research programme: the bucket the Zycus success story is
+     filed under, an ongoing data service rather than a piece of research.
+     The Prospect Database solution page itself was retired; the story and
+     its address stay. */
   {
     slug: "prospect-database",
     name: "Prospect Database",

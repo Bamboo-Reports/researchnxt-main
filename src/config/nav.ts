@@ -16,10 +16,6 @@ export type NavGroup = {
 
 export const solutionsNav: NavItem[] = [
   {
-    label: "Prospect database",
-    href: "/solutions/prospect-database",
-  },
-  {
     label: "Account intelligence",
     href: "/solutions/account-intelligence",
   },

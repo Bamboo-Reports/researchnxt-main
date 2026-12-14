@@ -11,7 +11,7 @@ import type { FeaturedResource } from "./types";
 export const hero = {
   headline: "Know your market, name your accounts",
   /* The payoff, set as its own accent-coloured line the way the Bamboo
-     Reports hero sets "GCC GTM enablement". */
+     Reports hero sets "India's Global Capability Centres". */
   headlineAccent: "Reach the people inside them.",
   lede: "A boutique market intelligence firm for B2B technology leaders. We turn research into qualified conversations your sales team can act on.",
   cta: {
@@ -27,7 +27,7 @@ const cardDescriptions: Record<string, string> = {
     "Heightened target account control, whitespace opportunities, and sharper selling propositions.",
 };
 
-/** The four solutions, derived from the solutions registry so their names
+/** The three solutions, derived from the solutions registry so their names
     and descriptions stay described in one place. The GCC Intelligence card
     goes out to Bamboo Reports, as the nav does. */
 export const whatWeDo = {

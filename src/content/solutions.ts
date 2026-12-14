@@ -3,90 +3,11 @@ import type { SolutionPage } from "./types";
 
 /**
  * Copy transcribed from the live WordPress pages:
- *   /prospect-database/  /account-intelligence/  /research-based-marketing/
+ *   /account-intelligence/  /research-based-marketing/
  * GCC Intelligence is represented by an external Bamboo Reports link below.
+ * Prospect Database was retired; its addresses redirect to Account
+ * Intelligence (see next.config.mjs).
  */
-
-const prospectDatabase: SolutionPage = {
-  slug: "prospect-database",
-  navLabel: "Prospect database",
-  metaTitle: "Prospect Database",
-  metaDescription:
-    "On-demand custom prospect database with an industry-best accuracy rate and committed turnaround times.",
-
-  hero: {
-    eyebrow: "",
-    headline: "Prospect Database",
-    lede:
-      "On-demand custom prospect database with an industry-best accuracy rate and committed turnaround times.",
-    primary: {
-      label: "Get a free database quality assessment",
-      href: "/contact",
-    },
-  },
-
-  proposition: {
-    title:
-      "Achieve greater campaigns success with our **on-demand custom prospect databases**",
-    body: [
-      "The impact of any marketing campaign relies on the quality of the prospect data in terms of accuracy of intended targets, preciseness of information, standardised quality of records and lowest bounce rate of emails.",
-      "Nevertheless, the marketing campaign's success depends upon an effective strategy that you are already amazing at, and your focus should be only that. On the other hand, we are good at getting the right data to make your marketing campaigns successful. So, leave that part to us.",
-    ],
-  },
-
-  capabilities: {
-    title: "**Data append & management:** guaranteed campaign success",
-    lede:
-      "Power up your new market entry strategy with a custom on-demand prospect database and maximise your campaign effectiveness.",
-    items: [
-      {
-        title: "ICP assessment & market sizing",
-        icon: "target",
-        points: [
-          "Get estimates of target market data availability",
-          {
-            label: "Company information",
-            tooltip: "12 firmographic data points",
-          },
-          { label: "Contact information", tooltip: "8 data points" },
-        ],
-      },
-      {
-        title: "Custom list building & contact discovery",
-        icon: "list-search",
-        points: [
-          "Get estimates of target market data availability",
-          {
-            label: "Company information",
-            tooltip: "12 firmographic data points",
-          },
-          { label: "Contact information", tooltip: "8 data points" },
-        ],
-      },
-      {
-        title: "Net new append\n& account coverage",
-        icon: "append",
-        points: [
-          "Get estimates of key account data availability",
-          "Append new custom titles in key accounts",
-        ],
-      },
-      {
-        title: "Data cleansing & enrichment",
-        icon: "cleanse",
-        points: [
-          "Get data health analysis",
-          "Check and update your existing",
-          "Databases run regular data enrichment projects",
-        ],
-      },
-    ],
-  },
-
-  outcome: {
-    statement: "Hyper-focused B2B campaign data = Meaningful brand connects",
-  },
-};
 
 const accountIntelligence: SolutionPage = {
   slug: "account-intelligence",
@@ -234,7 +155,6 @@ const researchBasedMarketing: SolutionPage = {
 };
 
 export const solutions: SolutionPage[] = [
-  prospectDatabase,
   accountIntelligence,
   researchBasedMarketing,
 ];

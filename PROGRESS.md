@@ -2,7 +2,57 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-09-18
+Last updated: 2026-12-14
+
+## Prospect Database retired as a solution, 2026-12-14
+
+Branch `chore/remove-prospect-database`, uncommitted. Bamboo Reports dropped
+its GCC Prospect Data product, and Research NXT no longer offers Prospect
+Database as a solution, so the solution is removed:
+
+- `src/content/solutions.ts`: the `prospectDatabase` entry is gone, so the
+  solution page, its sitemap entry and its home "What we do" card go with it.
+  `solutions` is now Account Intelligence and Research-Based Marketing.
+- `src/config/nav.ts`: the "Prospect database" item is gone from the
+  Solutions menu and the footer.
+- `src/app/solutions/[slug]/page.tsx`: the prospect-only proposition layout
+  (stacked full-width paragraphs) is removed, so every solution uses the
+  two-column layout.
+- `src/app/page.tsx`: "What we do" has three cards, laid out one per row on
+  phones and three across from `md` (was 2 then 4 columns, which would have
+  left an empty column on desktop and a lone card on mobile).
+- `next.config.mjs` (all permanent): `/solutions/prospect-database`,
+  `/prospect-database`, `/pd-datasheet-download` and the `/solutions` index
+  now go to `/solutions/account-intelligence`. `REDIRECTS-PROPOSAL.md` updated.
+- Copy: About timeline "prospect intelligence at scale" became "account
+  intelligence at scale"; the "Data products" engagement mode no longer
+  offers "On-demand prospect lists"; the contact page description and intro
+  name account intelligence instead of a prospect database; the default site
+  description covers account intelligence, research-based marketing and GCC
+  intelligence.
+- `public/hero-backgrounds/prospect-database.png` deleted (the template built
+  its path from the slug); its prompt stays in `solution-prompts.md` with a
+  retirement note.
+
+Kept on purpose: the Zycus success story
+(`/resources/success-stories/prospect-database/zycus`), its testimonial in
+`resources.ts`, and the `prospect-database` project bucket it is filed under
+in `src/content/insights/index.ts` (comment updated). Interview and article
+text that merely uses the word "prospect" is unchanged.
+`public/solutions/prospect-database-banner.png` is left alone: no banner in
+`public/solutions` is referenced by the site, before or after this change.
+
+Verified: ESLint clean on `src` and `next.config.mjs`. On the user's running
+dev server (port 3000): the four old addresses return 308 to Account
+Intelligence, the Zycus story and Account Intelligence return 200, the home
+page shows three equal cards on desktop and one per row at 390px, and the
+header and footer no longer link Prospect Database. Typecheck and build were
+not run (project command rule).
+
+Open: the announcement bar (`src/content/announcement.ts`) still says "The Q2
+India GCC report" and links the old Bamboo Reports Q2 address, which
+redirects to the India GCC Momentum Report, September 2026 Edition once
+bamboo-reports-web PR #159 is deployed.
 
 ## Jotform embeds reset after a redirecting submit, 2026-09-18
 
