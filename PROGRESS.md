@@ -6,7 +6,7 @@ Last updated: 2026-12-14
 
 ## Prospect Database retired as a solution, 2026-12-14
 
-Branch `chore/remove-prospect-database`, uncommitted. Bamboo Reports dropped
+Branch `chore/remove-prospect-database` (researchnxt-main PR #13). Bamboo Reports dropped
 its GCC Prospect Data product, and Research NXT no longer offers Prospect
 Database as a solution, so the solution is removed:
 
@@ -49,10 +49,12 @@ page shows three equal cards on desktop and one per row at 390px, and the
 header and footer no longer link Prospect Database. Typecheck and build were
 not run (project command rule).
 
-Open: the announcement bar (`src/content/announcement.ts`) still says "The Q2
-India GCC report" and links the old Bamboo Reports Q2 address, which
-redirects to the India GCC Momentum Report, September 2026 Edition once
-bamboo-reports-web PR #159 is deployed.
+The announcement bar is untouched here: it already promotes the India GCC
+Momentum Report, December 2026 Edition (see the 2026-12-11 entry below).
+
+## Announcement bar switched to the India GCC Momentum Report, 2026-12-11
+
+Updated `src/content/announcement.ts` to match the strip now on bambooreports.com (read from the live page): message "The India GCC Momentum Report: every GCC move, tracked.", short line "India GCC Momentum Report.", CTA unchanged ("Download for free" / "Download"). The href now points at `reports/india-gcc-momentum-report-december-2026`, keeping our `src=rnxt-announce` tag (Bamboo's own bar uses `src=momentum-announce`). No component or layout change; the strip's colors and structure on Bamboo could not be inspected (the fetch returned text only), so the existing `bg-bamboo-navy` styling is kept. Not linted (node_modules is not installed in this checkout) and not checked in a browser.
 
 ## Jotform embeds reset after a redirecting submit, 2026-09-18
 
