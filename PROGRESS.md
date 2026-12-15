@@ -6,7 +6,7 @@ Last updated: 2026-12-15
 
 ## Image weight: large PNGs converted to WebP, 2026-12-15
 
-Branch `chore/webp-images` (from main). The git pack is about 194 MB and is
+Branch `chore/webp-images` (from main, researchnxt-main PR #15). The git pack is about 194 MB and is
 almost all the current snapshot, not history (blobs no longer in HEAD total
 about 14 MB). Tracked files were 277 MB, of which 191 MB was 518 PNGs.
 
@@ -45,7 +45,7 @@ Open items:
   personalization report (`public/resources/reports-whitepapers/
   ai-led-personalization/report/`) links 126 `.svg` files that exist only as
   `.svgz`, plus 29 raster links that were already broken on main.
-- Not yet done: pushing the branch and opening its PR, moving
+- Not yet done: merging PR #15, moving
   `transcripts/` (now smaller) out of the repo, deleting
   likely unused images (`public/solutions/*-banner.webp`, `public/hero2.jpg`,
   `public/resources/banners/experts-view-interview.webp`), and the history
