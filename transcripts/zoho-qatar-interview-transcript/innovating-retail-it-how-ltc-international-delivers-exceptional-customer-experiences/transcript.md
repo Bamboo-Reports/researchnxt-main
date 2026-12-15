@@ -1,7 +1,7 @@
 # Innovating Retail IT: How LTC International Delivers Exceptional Customer Experiences
 
 - Source: [https://researchnxt.com/customer-experience/innovating-retail-it-how-ltc-international-delivers-exceptional-customer-experiences/](https://researchnxt.com/customer-experience/innovating-retail-it-how-ltc-international-delivers-exceptional-customer-experiences/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Harshil Shah, Assistant Manager – IT at LTC International Qatar LLC, shares his professional journey and the pivotal role of IT in transforming customer experiences across the retail chain’s multiple brands. From implementing technologies like ERP, CRM, and e-receipts to overcoming challenges like privacy concerns and multi-location consistency, Harshil highlights how IT-driven strategies enhance operational efficiency, customer satisfaction, and business growth.
 

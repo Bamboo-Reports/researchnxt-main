@@ -1,7 +1,7 @@
 # Digital Transformation in Higher Education: Automation, Campaign Performance, and Student Engagement Insights
 
 - Source: [https://researchnxt.com/campaign-management/digital-transformation-in-higher-education-automation-campaign-performance-and-student-engagement-insights/](https://researchnxt.com/campaign-management/digital-transformation-in-higher-education-automation-campaign-performance-and-student-engagement-insights/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Praveen Kumar, Senior Manager of Marketing & Digital Strategy at IILM University, discusses their journey in digital marketing, the role of automation in their campaigns, and how personalised engagement has enhanced student recruitment. He also highlights the importance of metrics like CLV (Customer Lifetime Value) and how data-driven strategies are improving their overall campaign performance.
 

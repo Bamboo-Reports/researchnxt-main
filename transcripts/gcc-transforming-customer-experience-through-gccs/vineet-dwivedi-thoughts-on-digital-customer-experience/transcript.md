@@ -1,7 +1,7 @@
 # Going beyond the obvious is an approach for the healthcare sector in the Post-Pandemic Era
 
 - Source: [https://researchnxt.com/bambooreports/vineet-dwivedi-thoughts-on-digital-customer-experience/](https://researchnxt.com/bambooreports/vineet-dwivedi-thoughts-on-digital-customer-experience/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Vineet Dwivedi, Global Head of Alcon Global Services, talks about his journey in the organization and the transformative role of Indian GCCs in Digital Customer Experience (CX). He also highlights the in-house GCC model’s potential and real-world applications that act as the base of actionable insights to create the whitepaper “Leaders Speak: Transforming Customer Experience (CX) through Global Capability Centres.
 

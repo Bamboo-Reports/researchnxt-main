@@ -18,7 +18,7 @@ export const shardaNenwaniGupta: ExpertInterview = {
     company: "GBS Bayer India",
   },
 
-  thumbnail: "/experts/sharda-nenwani-gupta.png",
+  thumbnail: "/experts/sharda-nenwani-gupta.webp",
   thumbnailAlt:
     "Sharda Nenwani Gupta, Managing Director and Country Head of GBS Bayer India",
 

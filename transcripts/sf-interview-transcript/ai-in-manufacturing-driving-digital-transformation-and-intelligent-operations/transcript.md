@@ -1,7 +1,7 @@
 # AI in Manufacturing: Driving Digital Transformation and Intelligent Operations
 
 - Source: [https://researchnxt.com/guide-to-ai/ai-in-manufacturing-driving-digital-transformation-and-intelligent-operations/](https://researchnxt.com/guide-to-ai/ai-in-manufacturing-driving-digital-transformation-and-intelligent-operations/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Madhav Vemuri, an accomplished leader in industrial automation, manufacturing, and digital transformation, shares his expert perspective on how AI reshapes the manufacturing sector. With extensive experience at ABB and leading various industrial and startup ventures, Madhav has witnessed technology evolution from basic automation to AI-powered intelligence.
 

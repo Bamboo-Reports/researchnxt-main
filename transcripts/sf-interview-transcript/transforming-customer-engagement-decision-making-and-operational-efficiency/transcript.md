@@ -1,7 +1,7 @@
 # AI in Financial Services: Transforming Customer Engagement, Decision-Making, and Operational Efficiency
 
 - Source: [https://researchnxt.com/guide-to-ai/transforming-customer-engagement-decision-making-and-operational-efficiency/](https://researchnxt.com/guide-to-ai/transforming-customer-engagement-decision-making-and-operational-efficiency/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Delve into the transformative impact of AI on the financial services industry in this captivating interview with Gaurav Suri, Chief Evangelist at Finlabs India Pvt Ltd. Blending deep domain expertise with innovative strategies, Gaurav reveals how AI is revolutionising content personalisation, customer engagement, and operational efficiency. The conversation tackles pressing challenges, including data quality, talent acquisition, regulatory compliance, and scalability, while emphasising the critical role of fostering a culture of continuous learning and collaboration.
 

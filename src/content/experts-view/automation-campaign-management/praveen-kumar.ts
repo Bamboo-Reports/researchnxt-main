@@ -18,7 +18,7 @@ export const praveenKumar: ExpertInterview = {
     company: "IILM University",
   },
 
-  thumbnail: "/experts/praveen-kumar.png",
+  thumbnail: "/experts/praveen-kumar.webp",
   thumbnailAlt:
     "Praveen Kumar, Senior Manager of Marketing & Digital Strategy at IILM University",
 

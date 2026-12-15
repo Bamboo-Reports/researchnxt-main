@@ -16,7 +16,7 @@ export const shwethaIyer: ExpertInterview = {
     company: "ZEE5",
   },
 
-  thumbnail: "/experts/shwetha-iyer-zee5.png",
+  thumbnail: "/experts/shwetha-iyer-zee5.webp",
   thumbnailAlt: "Shwetha Iyer, Head of Marketing at ZEE5",
 
   intro: [

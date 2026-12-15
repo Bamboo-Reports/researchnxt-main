@@ -1,7 +1,7 @@
 # Transforming Healthcare with Technology: Insights from Marble Medical Hospital's IT Manager
 
 - Source: [https://researchnxt.com/customer-experience/transforming-healthcare-with-technology-insights-from-marble-medical-hospitals-it-manager/](https://researchnxt.com/customer-experience/transforming-healthcare-with-technology-insights-from-marble-medical-hospitals-it-manager/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 This interview provides a detailed look at the professional journey and technological initiatives of Asish Chathanath, IT Manager at Marble Medical Hospital in Qatar. With a background spanning government projects, hospitality, and now healthcare, he shares insights on the challenges and innovations in leveraging IT systems to enhance operational efficiency and patient experience. From modernising call centres to integrating AI for insurance claims, the discussion highlights the pivotal role of technology in transforming the healthcare industry.
 

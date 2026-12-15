@@ -17,7 +17,7 @@ export const shwethaIyer: ExpertInterview = {
     company: "Kissht",
   },
 
-  thumbnail: "/experts/shwetha-iyer.png",
+  thumbnail: "/experts/shwetha-iyer.webp",
   thumbnailAlt: "Shwetha Iyer, SVP and Head of Marketing at Kissht",
 
   intro: [

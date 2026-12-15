@@ -18,7 +18,7 @@ export const geetanjaliChughKothari: ExpertInterview = {
     company: "Future Generali India Life Insurance",
   },
 
-  thumbnail: "/experts/geetanjali-chugh-kothari.png",
+  thumbnail: "/experts/geetanjali-chugh-kothari.webp",
   thumbnailAlt:
     "Geetanjali Chugh Kothari, Chief Marketing Officer of Future Generali India Life Insurance",
 

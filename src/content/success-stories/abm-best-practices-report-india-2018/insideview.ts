@@ -15,7 +15,7 @@ export const insideview: SuccessStory = {
   excerpt:
     "The first of its kind Indian ABM Tech Stack, built for InsideView from 100+ surveys and six marketing leader interviews.",
 
-  image: "/success-stories/abm-best-practices-report-india-2018/insideview.png",
+  image: "/success-stories/abm-best-practices-report-india-2018/insideview.webp",
   imageAlt:
     "Sesha Rao, former MD of India operations at InsideView, on the ABM Best Practices Report: India, 2018",
 

@@ -155,7 +155,7 @@ export const h1bShockStrategicReset: Event = {
       name: "Prem Kumar",
       role: "VP Sales & Demand Generation",
       company: "NLB Services",
-      image: "/events/h1b-shock-strategic-reset/speakers/prem-kumar.png",
+      image: "/events/h1b-shock-strategic-reset/speakers/prem-kumar.webp",
     },
     {
       name: "Randeep Singh",

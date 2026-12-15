@@ -18,7 +18,7 @@ export const asishChathanath: ExpertInterview = {
     company: "Marble Medical Hospital",
   },
 
-  thumbnail: "/experts/asish-chathanath.png",
+  thumbnail: "/experts/asish-chathanath.webp",
   thumbnailAlt:
     "Asish Chathanath, IT Manager at Marble Medical Hospital in Qatar",
 

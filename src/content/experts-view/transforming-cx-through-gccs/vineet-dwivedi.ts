@@ -18,7 +18,7 @@ export const vineetDwivedi: ExpertInterview = {
     company: "Alcon Global Services",
   },
 
-  thumbnail: "/experts/vineet-dwivedi.png",
+  thumbnail: "/experts/vineet-dwivedi.webp",
   thumbnailAlt: "Vineet Dwivedi, Global Head of Alcon Global Services",
 
   intro: [

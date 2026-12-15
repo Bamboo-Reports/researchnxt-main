@@ -15,7 +15,7 @@ export const zycus: SuccessStory = {
   excerpt:
     "Five years and counting of on-demand prospect data support for a cognitive procurement pioneer running campaigns into large enterprise accounts.",
 
-  image: "/success-stories/prospect-database/zycus.png",
+  image: "/success-stories/prospect-database/zycus.webp",
   imageAlt:
     "Preeti Shetty, Senior Manager at Zycus, on working with Research NXT",
 

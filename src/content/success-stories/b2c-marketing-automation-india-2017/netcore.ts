@@ -15,7 +15,7 @@ export const netcore: SuccessStory = {
   excerpt:
     "A thought leadership report built to launch Netcore's Smartech suite, from 150+ surveys and interviews with 18 marketing leaders.",
 
-  image: "/success-stories/b2c-marketing-automation-india-2017/netcore.png",
+  image: "/success-stories/b2c-marketing-automation-india-2017/netcore.webp",
   imageAlt:
     "Kalpit Jain, CEO of Netcore Solutions, on working with Research NXT",
 

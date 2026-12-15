@@ -4,15 +4,45 @@ Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, 
 
 Last updated: 2026-12-15
 
-## Image weight: WebP conversion, sample stage, 2026-12-15
+## Image weight: large PNGs converted to WebP, 2026-12-15
 
 Branch `chore/webp-images` (from main). The git pack is about 194 MB and is
 almost all the current snapshot, not history (blobs no longer in HEAD total
-about 14 MB). Tracked files are 277 MB, of which 191 MB is 518 PNGs (44 are
-over 1 MB, 130 are 0.5 to 1 MB). `transcripts/` (40 MB) is source material
-nothing renders. Likely unused images: `public/solutions/*-banner.png` (3
-files, 5 MB, referenced only by `banner-prompts.md`), `public/hero2.jpg`, and
-`public/resources/banners/experts-view-interview.png`.
+about 14 MB). Tracked files were 277 MB, of which 191 MB was 518 PNGs.
+
+Done:
+
+- All 174 PNGs over 500 KB converted to WebP at quality 90, same pixel
+  dimensions: 151 MB became 19 MB (60 to 97% smaller each, median 85%). That
+  is 135 under `public/`, 36 transcript thumbnails and the 3 `sf-covers/`
+  files. Originals deleted. Tracked files are now 145 MB.
+- 235 references in 102 files rewritten from `.png` to `.webp`. Each was
+  resolved to its exact path before rewriting, because many filenames repeat
+  across folders (`experts/` vs `voices/`). Smaller PNGs that share a name
+  with a converted one keep `.png`, correctly. Every changed line differs only
+  in its extension. `PROGRESS.md` was left as a historical log.
+- `src/app/solutions/[slug]/page.tsx`: the one dynamically built path,
+  `/hero-backgrounds/${slug}.png`, now ends `.webp`. The whole
+  `hero-backgrounds/` folder was converted (all over 500 KB).
+- Verified: lint clean, build passes (183 pages), all 364 local image paths
+  in the built pages exist, and no image link in the static report
+  html/css or the transcript markdown that worked on main is broken now.
+
+Open items:
+
+- Open Graph previews for events, interviews, insights, stories and report
+  covers can now be WebP. The default OG image was already `/hero.webp`.
+  After deploy, check a shared link in LinkedIn's Post Inspector.
+- Pre-existing, not caused by this change: the archived AI-led
+  personalization report (`public/resources/reports-whitepapers/
+  ai-led-personalization/report/`) links 126 `.svg` files that exist only as
+  `.svgz`, plus 29 raster links that were already broken on main.
+- Not yet done: moving `transcripts/` (now smaller) out of the repo, deleting
+  likely unused images (`public/solutions/*-banner.webp`, `public/hero2.jpg`,
+  `public/resources/banners/experts-view-interview.webp`), and the history
+  rewrite to shrink `.git`.
+
+### Sample stage
 
 Added `scripts/convert-to-webp.mjs` (uses the `sharp` that next already
 installs; never resizes, never deletes originals; `--sample` writes lossy and
@@ -23,11 +53,9 @@ PSNR as rendered and no difference visible at 2x zoom; lossless is 33 to 49%
 smaller. Transparent areas compare low on raw RGB because WebP drops the hidden
 colour under alpha 0, which is invisible.
 
-Next, once the user picks a setting: convert the PNGs over 500 KB, update
-their references in `src/` and the html/css under `public/resources`, delete
-the originals, then lint and build. This only shrinks checkouts. Shrinking
-`.git` itself needs a history rewrite and a force-push of main, which has not
-been agreed.
+The user chose q90. Conversion only shrinks checkouts. Shrinking `.git`
+itself needs a history rewrite and a force-push of main, which has not been
+agreed.
 
 ## Prospect Database retired as a solution, 2026-12-14
 

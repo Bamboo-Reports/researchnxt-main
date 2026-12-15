@@ -258,7 +258,7 @@ export default function AboutPage() {
       <PageHero
         title={aboutHero.title}
         lede={aboutHero.lede}
-        backgroundImage="/hero-backgrounds/about.png"
+        backgroundImage="/hero-backgrounds/about.webp"
       />
 
       {/* The positioning statement is the page's thesis, so it carries the

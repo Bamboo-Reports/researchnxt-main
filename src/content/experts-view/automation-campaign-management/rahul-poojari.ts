@@ -18,7 +18,7 @@ export const rahulPoojari: ExpertInterview = {
     company: "Tata AIG",
   },
 
-  thumbnail: "/experts/rahul-poojari.png",
+  thumbnail: "/experts/rahul-poojari.webp",
   thumbnailAlt: "Rahul Poojari, Senior Marketing Manager at Tata AIG",
 
   intro: [

@@ -17,7 +17,7 @@ export const meeraIyer: ExpertInterview = {
     company: "SkinQ",
   },
 
-  thumbnail: "/experts/meera-iyer.png",
+  thumbnail: "/experts/meera-iyer.webp",
   thumbnailAlt: "Meera Iyer, Co-founder and CEO of SkinQ",
 
   intro: [

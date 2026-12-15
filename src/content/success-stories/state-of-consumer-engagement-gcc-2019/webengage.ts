@@ -16,7 +16,7 @@ export const webengage: SuccessStory = {
   excerpt:
     "A three-dimensional study of B2C consumer engagement in the GCC region, built for WebEngage from 200+ surveys and six marketing leader interviews.",
 
-  image: "/success-stories/state-of-consumer-engagement-gcc-2019/webengage.png",
+  image: "/success-stories/state-of-consumer-engagement-gcc-2019/webengage.webp",
   imageAlt:
     "Avlesh Singh, Co-founder and CEO of WebEngage, on the State of Consumer Engagement Report, GCC 2019",
 

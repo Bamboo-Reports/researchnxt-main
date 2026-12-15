@@ -18,7 +18,7 @@ export const meghaAgarwal: ExpertInterview = {
     company: "ShopClues",
   },
 
-  thumbnail: "/experts/megha-agarwal.png",
+  thumbnail: "/experts/megha-agarwal.webp",
   thumbnailAlt: "Megha Agarwal, Marketing Manager at ShopClues",
 
   intro: [

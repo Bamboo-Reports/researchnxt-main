@@ -1,7 +1,7 @@
 # AI at the Crossroads: How Carat Lane is Redefining Customer Experience in the Jewellery Industry
 
 - Source: [https://researchnxt.com/guide-to-ai/how-carat-lane-is-redefining-customer-experience-in-the-jewellery-industry/](https://researchnxt.com/guide-to-ai/how-carat-lane-is-redefining-customer-experience-in-the-jewellery-industry/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Join Avnish Anand, former Co-founder & CEO at CaratLane, in an engaging conversation with Research NXT as he reveals the role of AI and technology in revolutionising the jewellery industry. Through this discussion, Avnish shares how CaratLane harnessed data-driven personalisation and cutting-edge innovations to elevate customer experiences and streamline operations. From overcoming challenges in AI adoption to exploring its strategic implications, this interview offers a fascinating look at the practical applications of AI in reshaping the future of jewellery retail.
 

@@ -1,7 +1,7 @@
 # Cracking the Code of Demand Generation with HackerRank’s Senior Manager
 
 - Source: [https://researchnxt.com/campaign-management/cracking-the-code-of-demand-generation-with-hackerranks-senior-manager/](https://researchnxt.com/campaign-management/cracking-the-code-of-demand-generation-with-hackerranks-senior-manager/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 This interview by Research NXT highlights the professional journey and demand generation expertise of HackerRank’s Senior Manager of Demand Generation, Ridhi Malhotra. With extensive experience across industries, she delves into effective campaign strategies, marketing automation, and the challenges of lead attribution, offering actionable insights for practitioners.
 

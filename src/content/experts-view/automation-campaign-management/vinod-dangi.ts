@@ -18,7 +18,7 @@ export const vinodDangi: ExpertInterview = {
     company: "SOBHA Limited",
   },
 
-  thumbnail: "/experts/vinod-dangi.png",
+  thumbnail: "/experts/vinod-dangi.webp",
   thumbnailAlt: "Vinod Dangi, Head of Digital Marketing at SOBHA Limited",
 
   intro: [

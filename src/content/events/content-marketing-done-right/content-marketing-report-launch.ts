@@ -89,7 +89,7 @@ export const contentMarketingReportLaunch: Event = {
   reportBand: {
     title: "Content Marketing Done Right",
     subtitle: "Trends and Best Practices Report, India 2020",
-    artwork: "/covers/content-marketing-done-right-hero.png",
+    artwork: "/covers/content-marketing-done-right-hero.webp",
     artworkAlt:
       "The Content Marketing Done Right Trends and Best Practices Report on a tablet",
     /* Verbatim from the source panel, pipes, capitals and en dash included,

@@ -1,7 +1,7 @@
 # Revolutionising Insurance Marketing: Automation, Personalisation, and Data-Driven Strategies at PolicyBoss
 
 - Source: [https://researchnxt.com/campaign-management/revolutionising-insurance-marketing-automation-personalisation-and-data-driven-strategies-at-policyboss/](https://researchnxt.com/campaign-management/revolutionising-insurance-marketing-automation-personalisation-and-data-driven-strategies-at-policyboss/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, Varun Kaushik, Executive Vice President and Head of Marketing at PolicyBoss.com (Landmark Insurance Brokers), shares his journey of transforming PolicyBoss from a traditional insurance broker to a B2B2C model driven by marketing automation, personalisation, and advanced technology. He delves into how the company has adapted to regulatory changes, embraced inbound marketing, and introduced innovative tools like AI-powered onboarding and “Live Brokerage” to boost productivity and retention. Varun also discusses his strategic approach to campaign management and automation, offering valuable insights and best practices for creating impactful, data-driven marketing strategies in highly regulated industries like insurance.
 

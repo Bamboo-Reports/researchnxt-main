@@ -1,7 +1,7 @@
 # Transforming Skincare: SkinQ’s AI-Powered Vision and Strategic Marketing Insights
 
 - Source: [https://researchnxt.com/guide-to-ai/skinqs-ai-powered-vision-and-strategic-marketing-insights/](https://researchnxt.com/guide-to-ai/skinqs-ai-powered-vision-and-strategic-marketing-insights/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 For too long, skincare has overlooked the unique needs of brown and darker skin tones. Meera Iyer, Co-founder and CEO of SkinQ, is on a mission to change that. In this in-depth interview with Research NXT, Meera reveals how SkinQ is using AI and cutting-edge science to develop personalised skincare solutions. From their revolutionary AI Mirror to dermatologist-backed formulations, SkinQ is redefining the beauty landscape and empowering individuals to achieve healthy, radiant skin. Meera also delves into the challenges of positioning a premium skincare brand in a crowded market, the evolving role of AI in modern marketing, and strategies for harnessing AI to create meaningful impact.
 

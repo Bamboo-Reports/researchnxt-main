@@ -16,7 +16,7 @@ export const sanjivKumarJain: ExpertInterview = {
     company: "Krishna Maruti Group",
   },
 
-  thumbnail: "/experts/sanjiv-kumar-jain.png",
+  thumbnail: "/experts/sanjiv-kumar-jain.webp",
   thumbnailAlt: "Sanjiv Kumar Jain, Group CIO at Krishna Maruti Group",
 
   intro: [

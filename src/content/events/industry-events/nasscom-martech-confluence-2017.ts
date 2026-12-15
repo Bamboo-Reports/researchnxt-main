@@ -14,7 +14,7 @@ export const nasscomMartechConfluence2017: Event = {
   excerpt:
     "NASSCOM's flagship one-day forum for marketing technologists and digital leaders, where Research NXT was an Ecosystem Partner.",
 
-  image: "/events/nasscom-martech-confluence-2017.png",
+  image: "/events/nasscom-martech-confluence-2017.webp",
   imageAlt: "Research NXT at NASSCOM MarTECH Confluence 2017",
 
   body: [

@@ -14,7 +14,7 @@ export const businessStrategyReportLaunch: Event = {
   excerpt:
     "The virtual launch of the Southeast Asia Response Guide, with the six leaders whose interviews shaped it.",
 
-  image: "/events/business-strategy-report-launch.png",
+  image: "/events/business-strategy-report-launch.webp",
   imageAlt: "Southeast Asia Response Guide 2021 report launch event",
 
   /* The launch recording, which opens the source page. */
@@ -81,7 +81,7 @@ export const businessStrategyReportLaunch: Event = {
   reportBand: {
     title: "SOUTHEAST ASIA RESPONSE GUIDE - 2021",
     subtitle: "The Best of Business Strategies In The New Normal",
-    artwork: "/covers/south-east-asia-response-guide-hero.png",
+    artwork: "/covers/south-east-asia-response-guide-hero.webp",
     artworkAlt: "Cover of the Southeast Asia Response Guide, 2021",
     facts: [
       {

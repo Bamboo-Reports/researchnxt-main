@@ -18,7 +18,7 @@ export const amiteshBaranwal: ExpertInterview = {
     company: "SK Finance",
   },
 
-  thumbnail: "/experts/amitesh-baranwal.png",
+  thumbnail: "/experts/amitesh-baranwal.webp",
   thumbnailAlt: "Amitesh Baranwal, Digital Marketing Manager at SK Finance",
 
   intro: [

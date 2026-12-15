@@ -18,7 +18,7 @@ export const mohamedRabie: ExpertInterview = {
     company: "HyperThink Systems and Risin Ventures",
   },
 
-  thumbnail: "/experts/mohamed-rabie.png",
+  thumbnail: "/experts/mohamed-rabie.webp",
   thumbnailAlt:
     "Mohamed Rabie, Programs Manager at HyperThink Systems and Risin Ventures",
 

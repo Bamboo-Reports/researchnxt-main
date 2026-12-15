@@ -64,7 +64,7 @@ export default async function InsightsPage({ searchParams }: Params) {
         eyebrow="Resources"
         title={insightsLibrary.title}
         lede={insightsLibrary.lede}
-        backgroundImage="/hero-backgrounds/insights.png"
+        backgroundImage="/hero-backgrounds/insights.webp"
       />
 
       <Section spacing="default">

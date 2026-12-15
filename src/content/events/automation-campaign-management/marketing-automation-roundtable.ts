@@ -33,7 +33,7 @@ export const marketingAutomationRoundtable: Event = {
   excerpt:
     "The roundtable that launched the Automation and Campaign Management Handbook for Functional Experts, with panellists from PolicyBoss, Cedar Consulting and The Indian Express.",
 
-  image: "/events/marketing-automation-roundtable.png",
+  image: "/events/marketing-automation-roundtable.webp",
   imageAlt:
     "The Marketing Automation and Campaign Management Roundtable, hosted by Zoho and Research NXT at Hilton Mumbai",
 

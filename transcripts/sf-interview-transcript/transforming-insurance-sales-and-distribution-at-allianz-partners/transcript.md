@@ -1,7 +1,7 @@
 # AI in Action: Transforming Insurance Sales and Distribution at Allianz Partners
 
 - Source: [https://researchnxt.com/guide-to-ai/transforming-insurance-sales-and-distribution-at-allianz-partners/](https://researchnxt.com/guide-to-ai/transforming-insurance-sales-and-distribution-at-allianz-partners/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 From chatbots predicting your insurance needs to algorithms that process claims in seconds, artificial intelligence is revolutionising the insurance industry – and Suman Tewary has a front-row seat to this transformation. As Associate General Manager at Allianz Partners, Suman takes us behind the scenes of the insurance industry’s AI revolution. In this interview, he reveals how AI is not just changing the game, but fundamentally reshaping how insurance is sold and delivered. From hyper-personalised customer experiences to streamlining operations, Suman sheds light on the opportunities and challenges of this exciting new era.
 

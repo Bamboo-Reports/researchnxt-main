@@ -18,7 +18,7 @@ export const harshilShah: ExpertInterview = {
     company: "LTC International Qatar",
   },
 
-  thumbnail: "/experts/harshil-shah.png",
+  thumbnail: "/experts/harshil-shah.webp",
   thumbnailAlt:
     "Harshil Shah, Assistant Manager of IT at LTC International Qatar",
 

@@ -1,7 +1,7 @@
 # Mastering Digital Marketing Integration: Strategies for Consistency, Real-Time Optimisation, and Personalisation
 
 - Source: [https://researchnxt.com/campaign-management/mastering-digital-marketing-integration-strategies-for-consistency-real-time-optimisation-and-personalisation/](https://researchnxt.com/campaign-management/mastering-digital-marketing-integration-strategies-for-consistency-real-time-optimisation-and-personalisation/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Amitesh Baranwal, Digital Marketing Manager at SK Finance Ltd, discusses his journey in digital marketing, starting from his initial role to his current position. He explains his holistic approach to integrating various digital channels, emphasising the importance of consistency and data-driven strategies. Amitesh also highlights the critical role of real-time data in optimising campaigns and the transformative impact of marketing automation on his work. He addresses challenges like data integrity and tool integration, sharing how he overcomes them. Finally, he outlines his strategies for maximising ROI and offers suggestions for topics to be covered in the upcoming report.
 

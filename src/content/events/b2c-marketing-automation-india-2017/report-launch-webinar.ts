@@ -51,7 +51,7 @@ export const reportLaunchWebinar: Event = {
      the source, pipes, capitals and en dash included. */
   clientStory: {
     story: "netcore",
-    card: "/success-stories/b2c-marketing-automation-india-2017/netcore.png",
+    card: "/success-stories/b2c-marketing-automation-india-2017/netcore.webp",
     facts: [
       { label: "Research focus", value: "B2C Marketing Automation" },
       {
