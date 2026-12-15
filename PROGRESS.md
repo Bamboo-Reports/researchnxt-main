@@ -6,7 +6,7 @@ Last updated: 2026-12-15
 
 ## Vulnerable dependencies patched, 2026-12-15
 
-Branch `chore/patch-vulnerable-deps`. Fixes every package in the Hostinger
+Branch `chore/patch-vulnerable-deps` (researchnxt-main PR #14). Fixes every package in the Hostinger
 scan summarised below:
 
 - `next` and `eslint-config-next`: `^16.3.3` became `~16.4.6`. The tilde is
@@ -22,7 +22,7 @@ scan summarised below:
 
 Verified: `npm audit` reports 0 vulnerabilities, `npm run lint` is clean, and
 `npm run build` passes on Next.js 16.4.6 (webpack, 183 static pages).
-Remaining: push, open the PR, merge, redeploy on Hostinger, then rescan in
+Remaining: merge PR #14, redeploy on Hostinger, then rescan in
 hPanel to confirm the count drops to 0. npm also warns that the
 `unrs-resolver` postinstall script is not covered by allowScripts. That
 warning is unrelated to this change and lint works without the script.
