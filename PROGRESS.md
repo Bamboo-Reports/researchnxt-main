@@ -2,7 +2,32 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
+
+## Image weight: WebP conversion, sample stage, 2026-12-15
+
+Branch `chore/webp-images` (from main). The git pack is about 194 MB and is
+almost all the current snapshot, not history (blobs no longer in HEAD total
+about 14 MB). Tracked files are 277 MB, of which 191 MB is 518 PNGs (44 are
+over 1 MB, 130 are 0.5 to 1 MB). `transcripts/` (40 MB) is source material
+nothing renders. Likely unused images: `public/solutions/*-banner.png` (3
+files, 5 MB, referenced only by `banner-prompts.md`), `public/hero2.jpg`, and
+`public/resources/banners/experts-view-interview.png`.
+
+Added `scripts/convert-to-webp.mjs` (uses the `sharp` that next already
+installs; never resizes, never deletes originals; `--sample` writes lossy and
+lossless copies to `--out` for comparison). Sampled 5 PNGs (a text cover, a
+banner, a transparent portrait, a transparent voice card, and a starfield
+video card): dimensions unchanged, q90 is 84 to 93% smaller with 37 to 44 dB
+PSNR as rendered and no difference visible at 2x zoom; lossless is 33 to 49%
+smaller. Transparent areas compare low on raw RGB because WebP drops the hidden
+colour under alpha 0, which is invisible.
+
+Next, once the user picks a setting: convert the PNGs over 500 KB, update
+their references in `src/` and the html/css under `public/resources`, delete
+the originals, then lint and build. This only shrinks checkouts. Shrinking
+`.git` itself needs a history rewrite and a force-push of main, which has not
+been agreed.
 
 ## Prospect Database retired as a solution, 2026-12-14
 
