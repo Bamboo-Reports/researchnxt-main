@@ -1,7 +1,7 @@
 # AI is the Future, and the Future is Now
 
 - Source: [https://researchnxt.com/guide-to-ai/ai-is-the-future-and-the-future-is-now-a-preview-of-the-implementors-guide-to-ai/](https://researchnxt.com/guide-to-ai/ai-is-the-future-and-the-future-is-now-a-preview-of-the-implementors-guide-to-ai/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 252512579059463
 
 Artificial Intelligence (AI) is no longer a futuristic concept. It’s here, redefining industries, reshaping decision-making, and recalibrating how businesses interact with customers. From streamlining operations to enabling hyper-personalisation, AI has proven its potential as a groundbreaking force.

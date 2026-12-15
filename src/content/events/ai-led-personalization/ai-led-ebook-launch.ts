@@ -14,7 +14,7 @@ export const aiLedEbookLaunch: Event = {
   excerpt:
     "The virtual launch of the India 2020 report, with a David Raab keynote and three sessions with the marketing leaders interviewed.",
 
-  image: "/events/ai-led-ebook-launch.png",
+  image: "/events/ai-led-ebook-launch.webp",
   imageAlt: "AI Led Personalization 2020 eBook launch event",
 
   /* The four recordings the source page publishes, in its running order:
@@ -24,32 +24,32 @@ export const aiLedEbookLaunch: Event = {
       kind: "Keynote",
       title: "David Raab, Founder, CDP Institute",
       videoId: "K73A41ed_Fw",
-      poster: "/events/ai-led-ebook-launch/session-keynote.png",
+      poster: "/events/ai-led-ebook-launch/session-keynote.webp",
     },
     {
       kind: "Panel discussion",
       title: "Customer engagement as a driver of growth",
       videoId: "X0SgCIUiu5M",
-      poster: "/events/ai-led-ebook-launch/session-customer-engagement.png",
+      poster: "/events/ai-led-ebook-launch/session-customer-engagement.webp",
     },
     {
       kind: "Fireside chat",
       title: "Building the right foundation: marketing with data",
       videoId: "l4S6q9UjN8Q",
-      poster: "/events/ai-led-ebook-launch/session-marketing-with-data.png",
+      poster: "/events/ai-led-ebook-launch/session-marketing-with-data.webp",
     },
     {
       kind: "Panel discussion",
       title: "Personalization a competitive advantage",
       videoId: "YNjogt0zGso",
-      poster: "/events/ai-led-ebook-launch/session-personalization.png",
+      poster: "/events/ai-led-ebook-launch/session-personalization.webp",
     },
   ],
 
   reportBand: {
     title: "AI Led Personalization",
     subtitle: "Strategy & Trends Report, India 2020",
-    artwork: "/covers/ai-led-personalization-hero.png",
+    artwork: "/covers/ai-led-personalization-hero.webp",
     artworkAlt:
       "The AI Led Personalization Strategy and Trends Report, India 2020, on a tablet",
     /* The same four facts the source states, in its own words. */
@@ -71,7 +71,7 @@ export const aiLedEbookLaunch: Event = {
     story: "netcore",
     /* The microsite's own testimonial artwork, the same file the report
        landing's client band uses. */
-    card: "/success-stories/ai-led-personalization/netcore-card.png",
+    card: "/success-stories/ai-led-personalization/netcore-card.webp",
     facts: [
       {
         label: "Research focus",

@@ -2,7 +2,7 @@
 
 - Source: [https://researchnxt.com/events/business-strategy-report-launch-event/](https://researchnxt.com/events/business-strategy-report-launch-event/)
 - Published: 2021-07-08
-- Thumbnail: [business-strategy-report-launch-event-thumbnail.png](./business-strategy-report-launch-event-thumbnail.png)
+- Thumbnail: [business-strategy-report-launch-event-thumbnail.webp](./business-strategy-report-launch-event-thumbnail.webp)
 
 The Best of Business Strategies In The New Normal.
 

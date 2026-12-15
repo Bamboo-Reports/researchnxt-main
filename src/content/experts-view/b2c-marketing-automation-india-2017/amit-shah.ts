@@ -16,7 +16,7 @@ export const amitShah: ExpertInterview = {
     company: "YES BANK",
   },
 
-  thumbnail: "/experts/amit-shah.png",
+  thumbnail: "/experts/amit-shah.webp",
   thumbnailAlt: "Amit Shah, President at YES BANK",
 
   intro: [

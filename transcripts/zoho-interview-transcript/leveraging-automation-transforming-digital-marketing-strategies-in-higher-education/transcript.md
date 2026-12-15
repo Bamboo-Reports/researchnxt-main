@@ -1,7 +1,7 @@
 # Leveraging Automation: Transforming Digital Marketing Strategies in Higher Education
 
 - Source: [https://researchnxt.com/campaign-management/leveraging-automation-transforming-digital-marketing-strategies-in-higher-education/](https://researchnxt.com/campaign-management/leveraging-automation-transforming-digital-marketing-strategies-in-higher-education/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Dr. Sunil Barsaiyan, Associate Director – Digital Marketing at Amity University, shares his journey from an Account Executive at a startup to becoming the Associate Director of Digital Marketing at Amity University, with over 14 years of experience. He emphasises the role of AI and automation tools in transforming marketing strategies to be more targeted and outcome-driven.
 

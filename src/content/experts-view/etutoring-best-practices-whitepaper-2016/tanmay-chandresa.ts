@@ -16,7 +16,7 @@ export const tanmayChandresa: ExpertInterview = {
     company: "eSolve Knowledge Services",
   },
 
-  thumbnail: "/experts/tanmay-chandresa.png",
+  thumbnail: "/experts/tanmay-chandresa.webp",
   thumbnailAlt:
     "Tanmay Chandresa, Founder and CEO of eSolve Knowledge Services",
 

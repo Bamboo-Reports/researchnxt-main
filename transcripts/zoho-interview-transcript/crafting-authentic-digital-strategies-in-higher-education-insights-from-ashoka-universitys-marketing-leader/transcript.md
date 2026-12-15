@@ -1,7 +1,7 @@
 # Crafting Authentic Digital Strategies in Higher Education: Insights from Ashoka University’s Marketing Leader
 
 - Source: [https://researchnxt.com/campaign-management/crafting-authentic-digital-strategies-in-higher-education-insights-from-ashoka-universitys-marketing-leader/](https://researchnxt.com/campaign-management/crafting-authentic-digital-strategies-in-higher-education-insights-from-ashoka-universitys-marketing-leader/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Anju Singh, Deputy Manager of Digital & Social Media Marketing at Ashoka University, shares her professional journey, which honed her adaptability and decision-making skills. Her role has evolved from execution to strategy development, focusing on both organic and paid campaigns across social media and email. She emphasises the importance of platform-specific content and consistently monitors engagement metrics like saves, shares, and reposts to fine-tune their strategies. AI tools have become essential in streamlining content creation and research. She also highlights the challenge of maintaining credibility in digital marketing, cautioning against misleading educational practices that focus on tools over actual marketing strategy.
 

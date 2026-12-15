@@ -18,7 +18,7 @@ export const vivekVeeraraghavan: ExpertInterview = {
     company: "Northern Trust",
   },
 
-  thumbnail: "/experts/vivek-veeraraghavan.png",
+  thumbnail: "/experts/vivek-veeraraghavan.webp",
   thumbnailAlt:
     "Vivek Veeraraghavan, SVP of Digital Transformation APAC at Northern Trust",
 

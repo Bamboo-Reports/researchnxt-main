@@ -14,7 +14,7 @@ export const fiveMajorBusinessReboundStrategies: Insight = {
     "Five rebound strategies for the Southeast Asian market in the new normal, from the 2021 interview series.",
 
   thumbnail:
-    "/insights/south-east-asia-response-guide/5-major-business-rebound-strategies.png",
+    "/insights/south-east-asia-response-guide/5-major-business-rebound-strategies.webp",
   thumbnailAlt: "5 major business rebound strategies",
 
   jotformId: "211602133570442",

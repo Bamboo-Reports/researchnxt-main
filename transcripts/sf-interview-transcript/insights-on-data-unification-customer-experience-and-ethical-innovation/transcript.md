@@ -1,7 +1,7 @@
 # AI Revolutionising Insurance: Insights on Data Unification, Customer Experience, and Ethical Innovation
 
 - Source: [https://researchnxt.com/guide-to-ai/insights-on-data-unification-customer-experience-and-ethical-innovation/](https://researchnxt.com/guide-to-ai/insights-on-data-unification-customer-experience-and-ethical-innovation/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Step into the world of innovation and digital transformation with Prasad Pimple, Executive Vice President & Head of Digital Business Unit at Kotak Life, as he shares his visionary approach to leveraging AI and data unification. In this interview, Prasad reveals how AI-powered solutions—such as chatbots, real-time analytics, and generative AI in contact centres—are revolutionising customer acquisition, retention, and operational efficiency. He highlights the importance of ethical AI adoption, phased deployments, and setting achievable goals, while offering a forward-looking perspective on groundbreaking advancements in AI-driven medical underwriting and insurance practices.
 

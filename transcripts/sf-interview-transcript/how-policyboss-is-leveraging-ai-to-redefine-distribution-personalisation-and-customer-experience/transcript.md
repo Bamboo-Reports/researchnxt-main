@@ -1,7 +1,7 @@
 # Revolutionising Insurance: How PolicyBoss is Leveraging AI to Redefine Distribution, Personalisation, and Customer Experience
 
 - Source: [https://researchnxt.com/guide-to-ai/how-policyboss-is-leveraging-ai-to-redefine-distribution-personalisation-and-customer-experience/](https://researchnxt.com/guide-to-ai/how-policyboss-is-leveraging-ai-to-redefine-distribution-personalisation-and-customer-experience/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 PolicyBoss, once a leading B2C insurance broker, is now a force in the insuretech world. In this interview, Varun Kaushik, Executive Vice President and Head of Marketing, reveals how AI is fueling this transformation. From optimising data to personalising every customer interaction, Varun explains how PolicyBoss is leveraging AI to streamline operations, conquer industry challenges, and redefine the future of insurance distribution.
 

@@ -1,7 +1,7 @@
 # AI-Driven Branding & Digital Marketing: Insights from Hansveen Kaur
 
 - Source: [https://researchnxt.com/guide-to-ai/ai-driven-branding-digital-marketing-insights-from-hansveen-kaur/](https://researchnxt.com/guide-to-ai/ai-driven-branding-digital-marketing-insights-from-hansveen-kaur/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Hansveen Kaur, Head of Brand Management & Digital Marketing at Voltas Beko, shares her insights on how AI is revolutionising branding, marketing automation, and consumer engagement. With over 18 years of experience in consumer goods and digital transformation, she highlights the role of AI in hyper-personalisation, predictive analytics, and content creation, along with the challenges of ethical AI adoption in marketing strategies.
 

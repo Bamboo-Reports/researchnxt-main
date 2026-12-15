@@ -18,7 +18,7 @@ export const ahmedBadr: ExpertInterview = {
     company: "MBK Holding",
   },
 
-  thumbnail: "/experts/ahmed-badr.png",
+  thumbnail: "/experts/ahmed-badr.webp",
   thumbnailAlt:
     "Ahmed Badr, Director of Sales and Business Development at MBK Holding",
 

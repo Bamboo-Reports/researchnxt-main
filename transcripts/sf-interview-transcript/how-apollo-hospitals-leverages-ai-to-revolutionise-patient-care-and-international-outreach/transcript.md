@@ -1,7 +1,7 @@
 # Transforming Global Healthcare: How Apollo Hospitals Leverages AI to Revolutionise Patient Care and International Outreach
 
 - Source: [https://researchnxt.com/guide-to-ai/how-apollo-hospitals-leverages-ai-to-revolutionise-patient-care-and-international-outreach/](https://researchnxt.com/guide-to-ai/how-apollo-hospitals-leverages-ai-to-revolutionise-patient-care-and-international-outreach/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Dr. Karthik Anantharaman, Vice President of International Sales & Marketing at Apollo Hospitals, takes us on a journey into the future of healthcare. In an inspiring conversation with Research NXT, he shares his remarkable professional journey and unveils how Apollo Hospitals is revolutionising healthcare through technology. From groundbreaking advancements in diagnostics and patient care to tackling critical challenges like data privacy, Dr. Karthik highlights the role of AI in driving operational efficiency and improving patient outcomes. 
 

@@ -1,7 +1,7 @@
 # How accurate attribution of channels is crucial for determining campaign budgets and effectively reaching customers
 
 - Source: [https://researchnxt.com/campaign-management/how-accurate-attribution-of-channels-is-crucial-for-determining-campaign-budgets-and-effectively-reaching-customers/](https://researchnxt.com/campaign-management/how-accurate-attribution-of-channels-is-crucial-for-determining-campaign-budgets-and-effectively-reaching-customers/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Rahul Poojari, Senior Marketing Manager at Tata AIG, discusses his journey within the organisation, the opportunities to understand customer pain points to sell successfully, and the crucial role of analytics in multi-channel campaign management.
 

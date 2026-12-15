@@ -1,7 +1,7 @@
 # Transforming Email Marketing and Driving Innovation with Zoho Campaigns’ Lead Marketer
 
 - Source: [https://researchnxt.com/campaign-management/transforming-email-marketing-and-driving-innovation-with-zoho-campaigns-lead-marketer/](https://researchnxt.com/campaign-management/transforming-email-marketing-and-driving-innovation-with-zoho-campaigns-lead-marketer/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, Vipasha Sinha, Lead Product Marketer at Zoho, offers a fascinating glimpse into her professional journey, highlighting the transition from journalism to product marketing and their insights into the evolution of email marketing automation in India. The discussion covers Zoho Campaigns’ unique approach to differentiation, the role of data-driven strategies, challenges in the tech industry, and emerging trends shaping the future of product marketing.
 

@@ -18,7 +18,7 @@ export const vipashaSinha: ExpertInterview = {
     company: "Zoho",
   },
 
-  thumbnail: "/experts/vipasha-sinha.png",
+  thumbnail: "/experts/vipasha-sinha.webp",
   thumbnailAlt: "Vipasha Sinha, Lead Product Marketer at Zoho",
 
   intro: [

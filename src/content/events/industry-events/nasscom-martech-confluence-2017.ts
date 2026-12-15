@@ -14,7 +14,7 @@ export const nasscomMartechConfluence2017: Event = {
   excerpt:
     "NASSCOM's flagship one-day forum for marketing technologists and digital leaders, where Research NXT was an Ecosystem Partner.",
 
-  image: "/events/nasscom-martech-confluence-2017.png",
+  image: "/events/nasscom-martech-confluence-2017.webp",
   imageAlt: "Research NXT at NASSCOM MarTECH Confluence 2017",
 
   body: [
@@ -32,7 +32,7 @@ export const nasscomMartechConfluence2017: Event = {
        previous year's confluence, which is what it is, so the alt says so
        rather than implying it pictures the 2017 event. */
     {
-      image: "/events/nasscom-martech-confluence-2016-collage.png",
+      image: "/events/nasscom-martech-confluence-2016-collage.webp",
       alt: "Photographs from NASSCOM MarTECH Confluence 2016 at Hyatt Regency, Mumbai, including a panel discussion with Research NXT's Santosh Abraham.",
     },
     /* No lead-in line before this list: the source runs the four themes

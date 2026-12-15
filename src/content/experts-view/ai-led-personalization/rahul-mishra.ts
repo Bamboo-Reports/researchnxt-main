@@ -16,7 +16,7 @@ export const rahulMishra: ExpertInterview = {
     company: "ShemarooME",
   },
 
-  thumbnail: "/experts/rahul-mishra.png",
+  thumbnail: "/experts/rahul-mishra.webp",
   thumbnailAlt:
     "Rahul Mishra, Head of Marketing and Communications at ShemarooME",
 

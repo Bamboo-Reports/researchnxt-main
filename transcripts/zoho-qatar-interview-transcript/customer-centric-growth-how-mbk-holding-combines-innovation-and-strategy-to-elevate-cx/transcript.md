@@ -1,7 +1,7 @@
 # Customer-Centric Growth: How MBK Holding Combines Innovation and Strategy to Elevate CX
 
 - Source: [https://researchnxt.com/customer-experience/customer-centric-growth-how-mbk-holding-combines-innovation-and-strategy-to-elevate-cx/](https://researchnxt.com/customer-experience/customer-centric-growth-how-mbk-holding-combines-innovation-and-strategy-to-elevate-cx/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, Ahmed Badr, Director of Sales and Business Development at MBK Holding, shares insights into his professional journey, emphasising the pivotal role of technology and customer experience (CX) in driving business growth. By leveraging advanced CRM systems, AI-powered tools, and a customer-first approach, MBK Holding ensures seamless and personalised client experiences across its diverse business units. Ahmed also highlights the challenges of maintaining a unified CX, balancing compliance with creativity, and integrating emerging trends like predictive analytics and hyper-personalisation.
 

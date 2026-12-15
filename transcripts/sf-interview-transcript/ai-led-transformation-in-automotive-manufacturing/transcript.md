@@ -1,7 +1,7 @@
 # AI-Led Transformation in Automotive Manufacturing
 
 - Source: [https://researchnxt.com/guide-to-ai/ai-led-transformation-in-automotive-manufacturing/](https://researchnxt.com/guide-to-ai/ai-led-transformation-in-automotive-manufacturing/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Sanjiv Kumar Jain, Group CIO at Krishna Maruti Group, shares insights on leveraging AI in automotive manufacturing, driving digital transformation, and ensuring data security. With over 30 years of experience, he discusses the adoption of AI for predictive maintenance, machine vision, and digital twins, along with the challenges of integrating AI in a traditional manufacturing setup.
 

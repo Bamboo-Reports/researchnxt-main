@@ -16,7 +16,7 @@ export const automateTargetWinIn2024: Insight = {
     "Campaign management in 2024 is a tightrope walk between creativity and data-driven precision, and the data problem is what decides which side you land on.",
 
   thumbnail:
-    "/insights/automation-campaign-management/automate-target-win-in-2024.png",
+    "/insights/automation-campaign-management/automate-target-win-in-2024.webp",
   thumbnailAlt:
     "Automate, Target, Win in 2024: how marketing automation supercharges your campaigns",
 

@@ -18,7 +18,7 @@ export const ridhiMalhotra: ExpertInterview = {
     company: "HackerRank",
   },
 
-  thumbnail: "/experts/ridhi-malhotra.png",
+  thumbnail: "/experts/ridhi-malhotra.webp",
   thumbnailAlt:
     "Ridhi Malhotra, Senior Manager of Demand Generation at HackerRank",
 

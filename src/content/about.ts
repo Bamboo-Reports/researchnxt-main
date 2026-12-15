@@ -150,7 +150,7 @@ export const team = {
   people: [
     {
       name: "Santosh Abraham",
-      image: "/santosh.png",
+      image: "/santosh.webp",
       role: "Founder & CEO",
       bio: [
         "22+ years across product development, market research and technology go-to-market. Leads product direction and client engagement, and publishes original research featuring insights from CXOs and business leaders.",

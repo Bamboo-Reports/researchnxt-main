@@ -1,7 +1,7 @@
 # Digital transformations in the post-pandemic scenario have accelerated the need to maintain a balance between the accurate delivery of strategic programs and tactical quick fixes
 
 - Source: [https://researchnxt.com/bambooreports/vivek-veeraraghavan-thoughts-on-digital-customer-experience/](https://researchnxt.com/bambooreports/vivek-veeraraghavan-thoughts-on-digital-customer-experience/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Vivek Veeraraghavan, SVP of Digital Transformation APAC at Northern Trust, talks about his journey and the transformative role of Indian GCCs in Digital Customer Experience (CX). He also highlights the in-house GCC model’s potential and real-world applications, which act as the base of actionable insights to create the whitepaper Leaders Speak: Transforming Customer Experience (CX) through Global Capability Centres.
 

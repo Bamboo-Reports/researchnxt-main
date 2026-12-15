@@ -1,7 +1,7 @@
 # How can cloud usage simplify business operations and allow organizations to focus on CX?
 
 - Source: [https://researchnxt.com/cloud-computing/devang-mehta-thoughts-on-cloud-computing/](https://researchnxt.com/cloud-computing/devang-mehta-thoughts-on-cloud-computing/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Devang Mehta, CIO at Blue Star Diamonds, talks about his journey in the organization and how businesses in the diamonds industry have progressed with their technology adoption initiatives. He also shares his experience of using the cloud technologies in the last seven years at Blue Star Diamonds and how they have been able to effortlessly scale server usage in the cloud during heavy website traffic hours on their auction, tender, and sales event days.
 

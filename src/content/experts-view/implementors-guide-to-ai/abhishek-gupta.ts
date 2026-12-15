@@ -18,7 +18,7 @@ export const abhishekGupta: ExpertInterview = {
     company: "Edelweiss Life Insurance",
   },
 
-  thumbnail: "/experts/abhishek-gupta.png",
+  thumbnail: "/experts/abhishek-gupta.webp",
   thumbnailAlt:
     "Abhishek Gupta, Chief Marketing Officer at Edelweiss Life Insurance",
 

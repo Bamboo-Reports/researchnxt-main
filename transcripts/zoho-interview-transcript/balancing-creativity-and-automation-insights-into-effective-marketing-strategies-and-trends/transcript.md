@@ -1,7 +1,7 @@
 # Balancing Creativity and Automation: Insights into Effective Marketing Strategies and Trends
 
 - Source: [https://researchnxt.com/campaign-management/balancing-creativity-and-automation-insights-into-effective-marketing-strategies-and-trends/](https://researchnxt.com/campaign-management/balancing-creativity-and-automation-insights-into-effective-marketing-strategies-and-trends/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, Abhishek Fodikar, Marketing Specialist at Research NXT, provides insights into his journey in the field of marketing, his approach to automation, and his perspectives on current trends. Abhishek shares his attraction to marketing’s blend of creativity and strategy, discusses pivotal moments in his career, and offers insights on marketing automation, campaign strategies, and the importance of balancing data-driven decisions with creativity.
 

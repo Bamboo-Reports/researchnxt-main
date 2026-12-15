@@ -1,7 +1,7 @@
 # How Candere relies on personalizing the customer experience to drive growth
 
 - Source: [https://researchnxt.com/experts-view/akshay-matkar-candere-kalayn-jewellers-ai-led-personalization/](https://researchnxt.com/experts-view/akshay-matkar-candere-kalayn-jewellers-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 [Akshay Matkar](https://linkedin.com/in/theakshaymatkar), Head of Marketing at [Candere](https://www.candere.com/), takes us through his journey as a marketer and explains the growth strategy behind the growth of Candere as an online jewelry shopping destination. He shares the brand strategy and insights into the mindset of jewelry shoppers and establishing Candere as an omnichannel brand. Akshay discusses the merger of Candere with Kalyan Jewelers and how AI-driven personalization is a heavy focus for their online strategy. He discusses the importance of replicating the family jeweler personalized customer experience online and also talks about the responses and implications of the COVID-19 on marketers in this space.
 

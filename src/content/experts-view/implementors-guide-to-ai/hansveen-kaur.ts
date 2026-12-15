@@ -16,7 +16,7 @@ export const hansveenKaur: ExpertInterview = {
     role: "Head of Brand Management & Digital Marketing",
     company: "Voltas Beko",
   },
-  thumbnail: "/experts/hansveen-kaur.png",
+  thumbnail: "/experts/hansveen-kaur.webp",
   thumbnailAlt:
     "Hansveen Kaur, Head of Brand Management & Digital Marketing at Voltas Beko",
 

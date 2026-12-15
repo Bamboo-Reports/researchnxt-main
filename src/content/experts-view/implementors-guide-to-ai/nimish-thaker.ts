@@ -17,7 +17,7 @@ export const nimishThaker: ExpertInterview = {
     company: "Spacewood",
   },
 
-  thumbnail: "/experts/nimish-thaker.png",
+  thumbnail: "/experts/nimish-thaker.webp",
   thumbnailAlt: "Nimish Thaker, Head of Marketing at Spacewood",
 
   intro: [

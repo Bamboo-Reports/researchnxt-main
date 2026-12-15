@@ -21,7 +21,7 @@ export default function CareersPage() {
       <PageHero
         title={careersHero.title}
         lede={careersHero.lede}
-        backgroundImage="/hero-backgrounds/careers.png"
+        backgroundImage="/hero-backgrounds/careers.webp"
       />
 
       <Section spacing="tight">

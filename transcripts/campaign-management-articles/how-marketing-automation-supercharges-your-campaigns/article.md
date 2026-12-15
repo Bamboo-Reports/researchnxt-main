@@ -2,7 +2,7 @@
 
 - Source: [https://researchnxt.com/campaign-management/how-marketing-automation-supercharges-your-campaigns/](https://researchnxt.com/campaign-management/how-marketing-automation-supercharges-your-campaigns/)
 - Published: 2024-08-28
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 243521499246462
 
 Campaign management in 2024 is a thrilling tightrope walk between creativity and data-driven precision. We all know the fundamental principles: target audience, omnichannel execution, and thorough measurement. But what separates a good campaign from a game-changer?

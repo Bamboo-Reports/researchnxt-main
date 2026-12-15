@@ -1,7 +1,7 @@
 # How does the manufacturing sector use cloud technologies in India and its top challenges?
 
 - Source: [https://researchnxt.com/cloud-computing/abhrajit-de-thoughts-on-cloud-computing/](https://researchnxt.com/cloud-computing/abhrajit-de-thoughts-on-cloud-computing/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Abhrajit De, Sr. Vice President – Head of Information Systems, talks to us about[Genus Power infrastructure](https://www.linkedin.com/company/genus-power-infrastructure-ltd/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BPUKCzrEtTwCftcHixPh49A%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_profile_view_base-background_details_company)’s initiatives of using Cloud for internal consumption as well as customer facing applications . The use of on-premise IT infrastructure for their manufacturing and operational technologies and insights on how businesses in the manufacturing sector should consider cloud migration and the present-day cloud adoption challenges.
 

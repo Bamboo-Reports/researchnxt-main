@@ -18,7 +18,7 @@ export const ayushAgarwal: ExpertInterview = {
     company: "Seniority (RPG Ventures)",
   },
 
-  thumbnail: "/experts/ayush-agarwal.png",
+  thumbnail: "/experts/ayush-agarwal.webp",
   thumbnailAlt: "Ayush Agarwal, Co-founder of Seniority",
 
   intro: [

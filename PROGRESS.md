@@ -4,6 +4,69 @@ Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, 
 
 Last updated: 2026-12-15
 
+## Image weight: large PNGs converted to WebP, 2026-12-15
+
+Branch `chore/webp-images` (from main, researchnxt-main PR #15). The git pack is about 194 MB and is
+almost all the current snapshot, not history (blobs no longer in HEAD total
+about 14 MB). Tracked files were 277 MB, of which 191 MB was 518 PNGs.
+
+Done:
+
+- All 174 PNGs over 500 KB converted to WebP at quality 90, same pixel
+  dimensions: 151 MB became 19 MB (60 to 97% smaller each, median 85%). That
+  is 135 under `public/`, 36 transcript thumbnails and the 3 `sf-covers/`
+  files. Originals deleted. Tracked files are now 145 MB.
+- 235 references in 102 files rewritten from `.png` to `.webp`. Each was
+  resolved to its exact path before rewriting, because many filenames repeat
+  across folders (`experts/` vs `voices/`). Smaller PNGs that share a name
+  with a converted one keep `.png`, correctly. Every changed line differs only
+  in its extension. `PROGRESS.md` was left as a historical log.
+- Second batch, same method: the 134 remaining PNGs over 100 KB, minus 3
+  transcript graphics where WebP saved 8% or less or grew the file (two
+  `business-strategy-articles` infographics and the
+  `the-new-normal-accelerate-india-incs-need-for-cloud-computing` thumbnail),
+  which stay PNG. 131 files went from about 34 MB to under 10 MB, with 185
+  references in 92 files rewritten. Tracked files are now 120 MB. What is
+  left: 213 small PNGs (6 MB, mostly logos), 109 JPGs (15 MB, kept because
+  re-encoding a lossy format gains little), and SVG/SVGZ vectors.
+- `src/app/solutions/[slug]/page.tsx`: the one dynamically built path,
+  `/hero-backgrounds/${slug}.png`, now ends `.webp`. The whole
+  `hero-backgrounds/` folder was converted (all over 500 KB).
+- Verified after each batch: lint clean, build passes (183 pages), all 364 local image paths
+  in the built pages exist, and no image link in the static report
+  html/css or the transcript markdown that worked on main is broken now.
+
+Open items:
+
+- Open Graph previews for events, interviews, insights, stories and report
+  covers can now be WebP. The default OG image was already `/hero.webp`.
+  After deploy, check a shared link in LinkedIn's Post Inspector.
+- Pre-existing, not caused by this change: the archived AI-led
+  personalization report (`public/resources/reports-whitepapers/
+  ai-led-personalization/report/`) links 126 `.svg` files that exist only as
+  `.svgz`, plus 29 raster links that were already broken on main.
+- PR #15 merged into main 2026-12-15, after #14. Hostinger needs a
+  redeploy for both. Not yet done: moving
+  `transcripts/` (now smaller) out of the repo, deleting
+  likely unused images (`public/solutions/*-banner.webp`, `public/hero2.jpg`,
+  `public/resources/banners/experts-view-interview.webp`), and the history
+  rewrite to shrink `.git`.
+
+### Sample stage
+
+Added `scripts/convert-to-webp.mjs` (uses the `sharp` that next already
+installs; never resizes, never deletes originals; `--sample` writes lossy and
+lossless copies to `--out` for comparison). Sampled 5 PNGs (a text cover, a
+banner, a transparent portrait, a transparent voice card, and a starfield
+video card): dimensions unchanged, q90 is 84 to 93% smaller with 37 to 44 dB
+PSNR as rendered and no difference visible at 2x zoom; lossless is 33 to 49%
+smaller. Transparent areas compare low on raw RGB because WebP drops the hidden
+colour under alpha 0, which is invisible.
+
+The user chose q90. Conversion only shrinks checkouts. Shrinking `.git`
+itself needs a history rewrite and a force-push of main, which has not been
+agreed.
+
 ## Vulnerable dependencies patched, 2026-12-15
 
 Branch `chore/patch-vulnerable-deps` (researchnxt-main PR #14). Fixes every package in the Hostinger
@@ -22,7 +85,8 @@ scan summarised below:
 
 Verified: `npm audit` reports 0 vulnerabilities, `npm run lint` is clean, and
 `npm run build` passes on Next.js 16.4.6 (webpack, 183 static pages).
-Remaining: merge PR #14, redeploy on Hostinger, then rescan in
+PR #14 merged into main 2026-12-15.
+Remaining: redeploy on Hostinger, then rescan in
 hPanel to confirm the count drops to 0. npm also warns that the
 `unrs-resolver` postinstall script is not covered by allowScripts. That
 warning is unrelated to this change and lint works without the script.

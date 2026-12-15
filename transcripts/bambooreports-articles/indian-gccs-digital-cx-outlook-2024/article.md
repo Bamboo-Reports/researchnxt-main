@@ -2,7 +2,7 @@
 
 - Source: [https://researchnxt.com/bambooreports/indian-gccs-digital-cx-outlook-2024/](https://researchnxt.com/bambooreports/indian-gccs-digital-cx-outlook-2024/)
 - Published: 2024-02-16
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: none on the source page; the eBook uses Jotform 241762483249463
 
 Indian Capability Units are pivotal in shaping the CX strategies of global enterprises. Indian GCCs/GBSs innovate and automate multi-functional business operations as strategic global capability centres, and insights from Bamboo Reports (a Research NXT product) recognize that 50% of all GCCs globally are stationed in India.

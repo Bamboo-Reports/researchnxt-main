@@ -18,7 +18,7 @@ export const anandMohan: ExpertInterview = {
     company: "Laxmi India Finance",
   },
 
-  thumbnail: "/experts/anand-mohan.png",
+  thumbnail: "/experts/anand-mohan.webp",
   thumbnailAlt: "Anand Mohan, Marketing Manager at Laxmi India Finance",
 
   intro: [

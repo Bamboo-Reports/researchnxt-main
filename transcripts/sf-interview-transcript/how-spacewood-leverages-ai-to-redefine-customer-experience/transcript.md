@@ -1,7 +1,7 @@
 # Revolutionising the Furniture Industry: How Spacewood Leverages AI to Redefine Customer Experience
 
 - Source: [https://researchnxt.com/guide-to-ai/how-spacewood-leverages-ai-to-redefine-customer-experience/](https://researchnxt.com/guide-to-ai/how-spacewood-leverages-ai-to-redefine-customer-experience/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 From humble carpentry workshops to virtual reality showrooms, the furniture industry has undergone a remarkable transformation. The way we buy furniture is changing. Nimish Thaker, Head of Marketing at Spacewood, sheds light on this evolution, revealing how this leading modular furniture manufacturer is putting customers first. From personalised AR experiences to AI-powered design tools, Spacewood is making furniture shopping more engaging, efficient, and exciting than ever before.
 

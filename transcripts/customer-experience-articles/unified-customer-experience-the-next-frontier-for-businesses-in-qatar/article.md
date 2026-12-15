@@ -2,7 +2,7 @@
 
 - Source: [https://researchnxt.com/customer-experience/unified-customer-experience-the-next-frontier-for-businesses-in-qatar/](https://researchnxt.com/customer-experience/unified-customer-experience-the-next-frontier-for-businesses-in-qatar/)
 - Published: 2025-01-07
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 250201862296454
 
 Imagine this: every time a customer interacts with your brand—be it through a website, a social media post, or even an in-person interaction—the experience is so seamless, so personalised, that it feels like a single conversation.

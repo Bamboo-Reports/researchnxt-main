@@ -1,7 +1,7 @@
 # Uber using self-improving AI-based recommendations compounding its ability to predict & empower marketing communications.
 
 - Source: [https://researchnxt.com/experts-view/sanjay-gupta-uber-ai-led-personalization/](https://researchnxt.com/experts-view/sanjay-gupta-uber-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, [Sanjay Gupta](https://linkedin.com/in/sanjay-gupta-3ba07a5), Marketing Director, India SA & APAC Rides Brand Marketing, [Uber](https://www.uber.com/), talks about his journey as a marketing leader across consumer-facing brands, the intersection of the physical and the digital world, and how marketers should leverage AI to ensure its ability to self-correct predictions over time.
 

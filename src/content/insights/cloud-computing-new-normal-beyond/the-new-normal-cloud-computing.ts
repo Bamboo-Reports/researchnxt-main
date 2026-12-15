@@ -16,7 +16,7 @@ export const theNewNormalCloudComputing: Insight = {
     "64% of India's organisations expected to increase cloud demand after the pandemic. The research behind the 2021 India cloud computing report.",
 
   thumbnail:
-    "/insights/cloud-computing-new-normal-beyond/the-new-normal-cloud-computing.png",
+    "/insights/cloud-computing-new-normal-beyond/the-new-normal-cloud-computing.webp",
   thumbnailAlt:
     "The new normal accelerates India Inc.'s need for cloud computing in 2021 and beyond",
 

@@ -18,7 +18,7 @@ export const varunKaushik: ExpertInterview = {
     company: "PolicyBoss",
   },
 
-  thumbnail: "/experts/varun-kaushik-policyboss.png",
+  thumbnail: "/experts/varun-kaushik-policyboss.webp",
   thumbnailAlt:
     "Varun Kaushik, Executive Vice President and Head of Marketing at PolicyBoss",
 

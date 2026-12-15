@@ -1,7 +1,7 @@
 # "Marketing automation is not just a tool for efficiency but a driver of business success"
 
 - Source: [https://researchnxt.com/campaign-management/marketing-automation-is-not-just-a-tool-for-efficiency-but-a-driver-of-business-success/](https://researchnxt.com/campaign-management/marketing-automation-is-not-just-a-tool-for-efficiency-but-a-driver-of-business-success/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Naresh Kumar, Member Leadership Staff at Zoho, discusses his journey within the organization, the opportunities with one-stop solutions, and the flexibility for users to choose as they advance in their marketing journey. He emphasizes the challenges of managing data across various platforms and how Zoho strives to build an omni-channel platform instead of multi-channel options.
 

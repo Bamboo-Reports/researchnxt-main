@@ -15,7 +15,7 @@ export const insideview: SuccessStory = {
   excerpt:
     "The first of its kind Indian ABM Tech Stack, built for InsideView from 100+ surveys and six marketing leader interviews.",
 
-  image: "/success-stories/abm-best-practices-report-india-2018/insideview.png",
+  image: "/success-stories/abm-best-practices-report-india-2018/insideview.webp",
   imageAlt:
     "Sesha Rao, former MD of India operations at InsideView, on the ABM Best Practices Report: India, 2018",
 
@@ -58,7 +58,7 @@ export const insideview: SuccessStory = {
       role: "VP Marketing",
       company: "Zycus",
       image:
-        "/success-stories/abm-best-practices-report-india-2018/diptarup-chakraborti.png",
+        "/success-stories/abm-best-practices-report-india-2018/diptarup-chakraborti.webp",
       href: "/resources/experts-view/abm-best-practices-report-india-2018/diptarup-chakraborti",
     },
     {
@@ -68,7 +68,7 @@ export const insideview: SuccessStory = {
       role: "Head of Marketing",
       company: "LTI",
       image:
-        "/success-stories/abm-best-practices-report-india-2018/satinder-juneja.png",
+        "/success-stories/abm-best-practices-report-india-2018/satinder-juneja.webp",
       href: "/resources/experts-view/abm-best-practices-report-india-2018/satinder-juneja",
     },
   ],

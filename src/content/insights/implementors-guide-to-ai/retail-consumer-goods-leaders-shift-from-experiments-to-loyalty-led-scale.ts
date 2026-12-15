@@ -16,7 +16,7 @@ export const retailLeaders: Insight = {
     "The retail and consumer goods edition: one in two companies has adopted AI, and loyalty has overtaken efficiency as the objective.",
 
   thumbnail:
-    "/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale.png",
+    "/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale.webp",
   thumbnailAlt:
     "Implementor's Guide to AI, the retail and consumer goods edition",
 

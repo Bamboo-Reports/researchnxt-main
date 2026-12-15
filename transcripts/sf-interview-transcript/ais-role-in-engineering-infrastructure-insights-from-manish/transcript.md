@@ -1,7 +1,7 @@
 # AI’s Role in Engineering & Infrastructure: Insights from Manish
 
 - Source: [https://researchnxt.com/guide-to-ai/ais-role-in-engineering-infrastructure-insights-from-manish/](https://researchnxt.com/guide-to-ai/ais-role-in-engineering-infrastructure-insights-from-manish/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Manish Kumar, a seasoned engineering and infrastructure expert, discusses the evolving role of AI in large-scale projects, predictive maintenance, and process optimization. He highlights the challenges of AI adoption, including legacy system integration, evolving AI tools, and infrastructure investment, while also outlining key trends shaping the future of engineering and industrial automation.
 

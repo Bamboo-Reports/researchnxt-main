@@ -1,7 +1,7 @@
 # Transforming Retail with AI: Insights from Pressto’s Marketing Evolution
 
 - Source: [https://researchnxt.com/guide-to-ai/transforming-retail-with-ai-insights-from-presstos-marketing-evolution/](https://researchnxt.com/guide-to-ai/transforming-retail-with-ai-insights-from-presstos-marketing-evolution/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Akshay Matkar, Chief Growth Officer at Pressto, is on a mission to revolutionise the retail experience. In this interview, he shares his passion for leveraging AI and technology to create seamless and personalised journeys for customers. From implementing dynamic pricing strategies to building a data-driven culture, Akshay provides a unique perspective on the challenges and opportunities facing retailers today. He also discusses the critical role of ethical AI and the importance of human-centred innovation in driving sustainable growth.
 

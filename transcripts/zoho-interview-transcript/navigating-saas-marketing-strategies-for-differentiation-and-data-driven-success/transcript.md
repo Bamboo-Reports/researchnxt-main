@@ -1,7 +1,7 @@
 # Navigating SaaS Marketing: Strategies for Differentiation and Data-Driven Success
 
 - Source: [https://researchnxt.com/campaign-management/navigating-saas-marketing-strategies-for-differentiation-and-data-driven-success/](https://researchnxt.com/campaign-management/navigating-saas-marketing-strategies-for-differentiation-and-data-driven-success/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, Rohit Srivastav, Head of Marketing at FleetPanda, explores his journey from martech and B2B SaaS roles to leading strategic marketing functions in diverse SaaS environments. The discussion covers their experience in navigating B2B-to-B2C dynamics, the role of martech in campaigns, the challenges of achieving a unified customer view, the nuances of lead attribution, and best practices for effective SaaS campaign management.
 

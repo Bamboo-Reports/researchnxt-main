@@ -1,7 +1,7 @@
 # Bridging Cultures and Redefining Customer Experience Across MEA with Zoho
 
 - Source: [https://researchnxt.com/customer-experience/bridging-cultures-and-redefining-customer-experience-across-mea-with-zoho/](https://researchnxt.com/customer-experience/bridging-cultures-and-redefining-customer-experience-across-mea-with-zoho/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Vaishnavi Soundarrajan, Regional Manager of Marketing for Zoho Middle East and Africa, shares an inspiring journey from a background in Home Science to leading Zoho’s marketing efforts across a diverse and dynamic region. With nearly a decade at Zoho, the interview explores strategies for delivering consistent and unified customer experiences (CX), leveraging automation and AI, and navigating the unique challenges of the Middle East and Africa markets. The conversation highlights Zoho’s innovative approach to CX, rooted in adaptability, cultural sensitivity, and technological advancement.
 

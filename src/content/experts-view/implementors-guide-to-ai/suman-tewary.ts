@@ -17,7 +17,7 @@ export const sumanTewary: ExpertInterview = {
     company: "Allianz Partners",
   },
 
-  thumbnail: "/experts/suman-tewary.png",
+  thumbnail: "/experts/suman-tewary.webp",
   thumbnailAlt: "Suman Tewary, Associate General Manager at Allianz Partners",
 
   intro: [

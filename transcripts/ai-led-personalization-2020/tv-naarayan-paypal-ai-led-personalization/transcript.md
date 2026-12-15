@@ -1,7 +1,7 @@
 # TV Naarayan on how the pandemic has moved digital payments from a nice to have to an essential service
 
 - Source: [https://researchnxt.com/experts-view/tv-naarayan-paypal-ai-led-personalization/](https://researchnxt.com/experts-view/tv-naarayan-paypal-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, [TV Naarayan](https://linkedin.com/in/naarayan-t-v-4b59621), Head of Marketing, at [PayPal India](https://www.paypal.com/in/webapps/mpp/merchant), talks about how the payments space has evolved in India and how the pandemic has moved digital payments from a nice to have to an essential service.
 

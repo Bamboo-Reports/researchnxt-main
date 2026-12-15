@@ -1,7 +1,7 @@
 # Developing a profound understanding of your customer needs and carving out strategies reflecting the ambitions of specific customer cohorts
 
 - Source: [https://researchnxt.com/bambooreports/geetanjali-chugh-kothari-thoughts-on-digital-customer-experience/](https://researchnxt.com/bambooreports/geetanjali-chugh-kothari-thoughts-on-digital-customer-experience/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Geetanjali Chugh Kothari, CMO of Future Generali India Life Insurance, talks about her journey in the organization and the transformative role of Indian GCCs in Digital Customer Experience (CX). She also highlights the in-house GCC model’s potential and real-world applications that act as the base of actionable insights to create the whitepaper “Leaders Speak: Transforming Customer Experience (CX) through Global Capability Centres.
 

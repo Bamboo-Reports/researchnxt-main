@@ -1,7 +1,7 @@
 # AI in Marketing: Transforming SaaS, Reviving Storytelling, and Redefining the Future of Creativity
 
 - Source: [https://researchnxt.com/guide-to-ai/transforming-saas-reviving-storytelling-and-redefining-the-future-of-creativity/](https://researchnxt.com/guide-to-ai/transforming-saas-reviving-storytelling-and-redefining-the-future-of-creativity/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 Explore the dynamic intersection of AI, marketing, and SaaS with Diptarup Chakraborti, Chief Marketing Officer at MoveInSync. In this engaging interview, Diptarup shares his journey from traditional marketing to a cutting-edge, AI-driven, digital-first approach. Discover how AI is transforming personalisation, customer experience, and operational efficiency, while also redefining the future of SaaS marketing. Through his insights, Diptarup underscores the enduring power of creativity and storytelling as the foundations of impactful marketing in an increasingly tech-driven world.
 

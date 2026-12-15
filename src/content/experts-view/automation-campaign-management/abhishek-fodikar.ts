@@ -18,7 +18,7 @@ export const abhishekFodikar: ExpertInterview = {
     company: "Research NXT",
   },
 
-  thumbnail: "/experts/abhishek-fodikar.png",
+  thumbnail: "/experts/abhishek-fodikar.webp",
   thumbnailAlt: "Abhishek Fodikar, Marketing Specialist at Research NXT",
 
   intro: [

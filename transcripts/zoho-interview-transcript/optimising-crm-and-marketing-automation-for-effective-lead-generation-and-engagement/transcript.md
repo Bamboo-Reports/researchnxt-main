@@ -1,7 +1,7 @@
 # Optimising CRM and Marketing Automation for Effective Lead Generation and Engagement
 
 - Source: [https://researchnxt.com/campaign-management/optimising-crm-and-marketing-automation-for-effective-lead-generation-and-engagement/](https://researchnxt.com/campaign-management/optimising-crm-and-marketing-automation-for-effective-lead-generation-and-engagement/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Rohit Ladsaria, Software Product Manager at ACS Infotech, discusses his professional journey from running a packaging business to his current role in software product management. He explains how marketing automation tools like Zoho Campaigns have enhanced the company’s CRM offerings, helping improve lead generation and engagement for both B2B and B2C sectors. Rohit highlights the importance of personalisation, relevant data, and effective segmentation in driving successful marketing campaigns.
 

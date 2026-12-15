@@ -18,7 +18,7 @@ export const avnishAnand: ExpertInterview = {
     company: "CaratLane",
   },
 
-  thumbnail: "/experts/avnish-anand.png",
+  thumbnail: "/experts/avnish-anand.webp",
   thumbnailAlt: "Avnish Anand, former Co-founder and CEO at CaratLane",
 
   intro: [

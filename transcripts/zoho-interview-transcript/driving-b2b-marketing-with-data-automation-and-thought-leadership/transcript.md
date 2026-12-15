@@ -1,7 +1,7 @@
 # Driving B2B Marketing with Data, Automation, and Thought Leadership
 
 - Source: [https://researchnxt.com/campaign-management/driving-b2b-marketing-with-data-automation-and-thought-leadership/](https://researchnxt.com/campaign-management/driving-b2b-marketing-with-data-automation-and-thought-leadership/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Ojas Kulkarni, Global Chief Marketing Officer at Cedar Consulting, shares insights on his career journey, emphasising customer-centric and data-driven marketing and being able to implement personalisation in about 60 strategies. He explains the evolving role of marketing automation in B2B, personalisation’s importance, and AI’s integration in content creation and campaign management. Ojas discusses the complexity of B2B buying journeys, the relevance of multi-touch attribution models, and the critical need for thoughtful content that resonates with target audiences. He also highlights the balance between AI-generated content and human creativity in driving engagement and success.
 

@@ -16,7 +16,7 @@ export const financeLeaders: Insight = {
     "The financial services edition: AI adoption is mainstream across banking, insurance and fintech, but compliance complexity and risk sensitivity keep it from reaching enterprise scale.",
 
   thumbnail:
-    "/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale.png",
+    "/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale.webp",
   thumbnailAlt: "Implementor's Guide to AI, the financial institutions edition",
 
   jotformId: "253343061174450",

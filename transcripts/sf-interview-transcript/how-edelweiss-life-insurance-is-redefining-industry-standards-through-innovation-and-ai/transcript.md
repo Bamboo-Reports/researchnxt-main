@@ -1,7 +1,7 @@
 # How Edelweiss Life Insurance is Redefining Industry Standards Through Innovation and AI
 
 - Source: [https://researchnxt.com/guide-to-ai/how-edelweiss-life-insurance-is-redefining-industry-standards-through-innovation-and-ai/](https://researchnxt.com/guide-to-ai/how-edelweiss-life-insurance-is-redefining-industry-standards-through-innovation-and-ai/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this engaging interview with Research NXT, Abhishek Gupta, Chief Marketing Officer at Edelweiss Life Insurance, explores the remarkable evolution of the company, showcasing how they have harnessed the power of data and AI to transform its strategies across customer experience, risk management, distributor engagement, and personalisation. From overcoming initial scepticism to achieving successful AI implementation, Abhishek highlights the pivotal role of clear problem definition, patience, and iterative learning in driving impactful results.
 

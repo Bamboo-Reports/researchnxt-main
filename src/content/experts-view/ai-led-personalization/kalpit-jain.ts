@@ -18,7 +18,7 @@ export const kalpitJain: ExpertInterview = {
     company: "Netcore",
   },
 
-  thumbnail: "/experts/kalpit-jain.png",
+  thumbnail: "/experts/kalpit-jain.webp",
   thumbnailAlt: "Kalpit Jain, Group CEO of Netcore",
 
   intro: [

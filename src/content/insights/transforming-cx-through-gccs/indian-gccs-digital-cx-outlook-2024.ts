@@ -14,7 +14,7 @@ export const indianGccsDigitalCxOutlook2024: Insight = {
     "Around half the world's global capability centres sit in India, and they are no longer back-end centres but the units shaping enterprise CX strategy.",
 
   thumbnail:
-    "/insights/transforming-cx-through-gccs/indian-gccs-digital-cx-outlook-2024.png",
+    "/insights/transforming-cx-through-gccs/indian-gccs-digital-cx-outlook-2024.webp",
   thumbnailAlt:
     "2024 outlook on maturing digital CX and the role of Indian GCCs",
 

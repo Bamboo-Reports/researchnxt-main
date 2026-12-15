@@ -134,7 +134,7 @@ export default async function ExpertsViewPage({ searchParams }: Params) {
         eyebrow="Resources"
         title={expertsViewLibrary.title}
         lede={expertsViewLibrary.lede}
-        backgroundImage="/hero-backgrounds/experts-view.png"
+        backgroundImage="/hero-backgrounds/experts-view.webp"
       />
 
       {sections.length === 0 ? (

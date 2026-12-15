@@ -17,7 +17,7 @@ export const lloydMathias: ExpertInterview = {
     role: "Angel investor, business and marketing strategist",
   },
 
-  thumbnail: "/experts/lloyd-mathias.png",
+  thumbnail: "/experts/lloyd-mathias.webp",
   thumbnailAlt: "Lloyd Mathias, angel investor and marketing strategist",
 
   intro: [

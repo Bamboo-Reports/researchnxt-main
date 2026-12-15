@@ -18,7 +18,7 @@ export const anjuSingh: ExpertInterview = {
     company: "Ashoka University",
   },
 
-  thumbnail: "/experts/anju-singh.png",
+  thumbnail: "/experts/anju-singh.webp",
   thumbnailAlt:
     "Anju Singh, Deputy Manager of Digital & Social Media Marketing at Ashoka University",
 

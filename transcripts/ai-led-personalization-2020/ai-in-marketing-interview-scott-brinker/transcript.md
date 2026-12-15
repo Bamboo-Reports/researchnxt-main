@@ -1,7 +1,7 @@
 # Scott Brinker's View on AI in Marketing & the future of Martech
 
 - Source: [https://researchnxt.com/experts-view/ai-in-marketing-interview-scott-brinker/](https://researchnxt.com/experts-view/ai-in-marketing-interview-scott-brinker/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 [**Scott Brinker**](https://www.linkedin.com/in/sjbrinker/) is widely considered as the chief evangelist of Martech, who helped kick start the conversation around marketing technology. Scott created the**[Marketing Technology Landscape](https://chiefmartec.com/2020/04/marketing-technology-landscape-2020-martech-5000/)**, charting the growth of the marketing technology industry from a few hundred vendors to over 8,000. In 2014, he launched the **[Martech conference](https://martechconf.com/)**, where he serves as the event’s **Program Chair**. The man behind the **Chief Marketing Technologist** blog at **[chiefmartec.com](https://chiefmartec.com/)** that provides fascinating insights on the intersection of marketing, technology, and management.
 

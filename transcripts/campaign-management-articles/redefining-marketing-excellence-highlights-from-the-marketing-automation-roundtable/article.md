@@ -2,7 +2,7 @@
 
 - Source: [https://researchnxt.com/campaign-management/redefining-marketing-excellence-highlights-from-the-marketing-automation-roundtable/](https://researchnxt.com/campaign-management/redefining-marketing-excellence-highlights-from-the-marketing-automation-roundtable/)
 - Published: 2025-01-13
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 243521499246462
 
 The Marketing Automation and Campaign Management Roundtable was a day to remember—a perfect blend of expertise, innovation, and meaningful conversations. Hosted by Zoho and Research NXT at Hilton Mumbai, this exclusive event celebrated the launch of the much-anticipated “Automation and Campaign Management Handbook for Functional Experts.”

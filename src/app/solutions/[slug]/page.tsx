@@ -96,7 +96,7 @@ export default async function SolutionPage({ params }: Params) {
         eyebrow="Solution"
         title={solution.hero.headline}
         lede={solution.hero.lede}
-        backgroundImage={`/hero-backgrounds/${solution.slug}.png`}
+        backgroundImage={`/hero-backgrounds/${solution.slug}.webp`}
       >
               <div className="flex flex-wrap gap-3">
                 <Button

@@ -16,7 +16,7 @@ export const unifiedCustomerExperienceQatar: Insight = {
     "Every interaction feeling like a single conversation is the promise of unified CX, and Qatari businesses are racing to deliver it.",
 
   thumbnail:
-    "/insights/unlocking-the-power-unified-cx/unified-customer-experience-the-next-frontier-for-businesses-in-qatar.png",
+    "/insights/unlocking-the-power-unified-cx/unified-customer-experience-the-next-frontier-for-businesses-in-qatar.webp",
   thumbnailAlt:
     "Unified customer experience, the next frontier for businesses in Qatar",
 

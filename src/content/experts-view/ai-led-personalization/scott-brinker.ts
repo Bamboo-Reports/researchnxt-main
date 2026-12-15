@@ -17,7 +17,7 @@ export const scottBrinker: ExpertInterview = {
     company: "HubSpot",
   },
 
-  thumbnail: "/experts/scott-brinker.png",
+  thumbnail: "/experts/scott-brinker.webp",
   thumbnailAlt: "Scott Brinker, VP of Platform Ecosystem at HubSpot",
 
   intro: [

@@ -1,7 +1,7 @@
 # Empowering Startups with Unified CX: Insights from a Seasoned Innovator in the Middle East
 
 - Source: [https://researchnxt.com/customer-experience/empowering-startups-with-unified-cx-insights-from-a-seasoned-innovator-in-the-middle-east/](https://researchnxt.com/customer-experience/empowering-startups-with-unified-cx-insights-from-a-seasoned-innovator-in-the-middle-east/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Mohamed Rabie, Programs Manager at HyperThink Systems and Risin Ventures, delves into his expertise as a seasoned professional with over 17 years of experience in fostering innovation, mentoring startups, and managing impactful programs in the Middle East. He focuses on guiding startups through their journey, integrating unified customer experience (CX) strategies, and leveraging technology for scalable success.
 

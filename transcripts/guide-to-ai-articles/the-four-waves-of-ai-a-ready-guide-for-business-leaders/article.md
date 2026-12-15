@@ -1,7 +1,7 @@
 # The Four Waves of AI – A Ready Guide for Business Leaders
 
 - Source: [https://researchnxt.com/guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders/](https://researchnxt.com/guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 251140437587458
 
 Today, generative artificial intelligence (Gen AI) is more than just a buzzword. It’s a transformative force reshaping how businesses operate. Yet, for many leaders, implementing AI for business effectively remains a significant challenge.

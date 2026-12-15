@@ -18,7 +18,7 @@ export const sanjayGupta: ExpertInterview = {
     company: "Uber",
   },
 
-  thumbnail: "/experts/sanjay-gupta.png",
+  thumbnail: "/experts/sanjay-gupta.webp",
   thumbnailAlt:
     "Sanjay Gupta, Marketing Director for India SA and APAC Rides Brand Marketing at Uber",
 

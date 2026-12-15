@@ -18,7 +18,7 @@ export const rohitSrivastav: ExpertInterview = {
     company: "FleetPanda",
   },
 
-  thumbnail: "/experts/rohit-srivastav.png",
+  thumbnail: "/experts/rohit-srivastav.webp",
   thumbnailAlt: "Rohit Srivastav, Head of Marketing at FleetPanda",
 
   intro: [

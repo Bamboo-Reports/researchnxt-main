@@ -18,7 +18,7 @@ export const nareshKumar: ExpertInterview = {
     company: "Zoho",
   },
 
-  thumbnail: "/experts/naresh-kumar.png",
+  thumbnail: "/experts/naresh-kumar.webp",
   thumbnailAlt: "Naresh Kumar, Member Leadership Staff at Zoho",
 
   intro: [

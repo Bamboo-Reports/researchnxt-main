@@ -18,7 +18,7 @@ export const jyotiKhichar: ExpertInterview = {
     company: "CK Birla Hospital",
   },
 
-  thumbnail: "/experts/jyoti-khichar.png",
+  thumbnail: "/experts/jyoti-khichar.webp",
   thumbnailAlt:
     "Jyoti Khichar, Senior Manager of Digital Marketing at CK Birla Hospital",
 

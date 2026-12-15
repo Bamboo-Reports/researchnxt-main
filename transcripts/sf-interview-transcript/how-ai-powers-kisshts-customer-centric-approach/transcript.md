@@ -1,7 +1,7 @@
 # Redefining Fintech Marketing: How AI Powers Kissht’s Customer-Centric Approach
 
 - Source: [https://researchnxt.com/guide-to-ai/how-ai-powers-kisshts-customer-centric-approach/](https://researchnxt.com/guide-to-ai/how-ai-powers-kisshts-customer-centric-approach/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In a world of rapid technological advancements, how is a fintech company like Kissht staying ahead of the curve? In this interview, Shwetha Iyer, SVP and Head of Marketing, reveals the secrets. With a track record spanning two decades and a diverse portfolio of marketing successes, Shwetha provides a unique glimpse into Kissht’s innovative approach. From leveraging AI to personalise customer journeys to navigating the complexities of data privacy, Shwetha shares valuable insights for marketers and fintech enthusiasts alike.
 

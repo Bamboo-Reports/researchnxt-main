@@ -1,7 +1,7 @@
 # Tailored digital strategies to address the specific needs of each Business Division
 
 - Source: [https://researchnxt.com/bambooreports/sharda-nenwani-gupta-thoughts-on-digital-customer-experience/](https://researchnxt.com/bambooreports/sharda-nenwani-gupta-thoughts-on-digital-customer-experience/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Sharda Nenwani Gupta, MD & and CH (Country Head) of GBS Bayer India, talks about her journey in the organization and the transformative role of Indian GCCs in Digital Customer Experience (CX). She also highlights the in-house GCC model’s potential and real-world applications that act as the base of actionable insights to create the whitepaper “Leaders Speak: Transforming Customer Experience (CX) through Global Capability Centres.
 

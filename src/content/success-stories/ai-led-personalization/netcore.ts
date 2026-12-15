@@ -15,7 +15,7 @@ export const netcore: SuccessStory = {
   excerpt:
     "The first book on AI in marketing produced during the pandemic, from conversations with more than 20 thought leaders across India's consumer brands.",
 
-  image: "/success-stories/ai-led-personalization/netcore.png",
+  image: "/success-stories/ai-led-personalization/netcore.webp",
   imageAlt:
     "Rohit Srivastav, Head of Growth Marketing at Netcore, on working with Research NXT",
 

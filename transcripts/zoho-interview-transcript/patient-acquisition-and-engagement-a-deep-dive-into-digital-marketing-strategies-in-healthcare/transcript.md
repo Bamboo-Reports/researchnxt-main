@@ -1,7 +1,7 @@
 # Patient Acquisition and Engagement: A Deep Dive into Digital Marketing Strategies in Healthcare
 
 - Source: [https://researchnxt.com/campaign-management/patient-acquisition-and-engagement-a-deep-dive-into-digital-marketing-strategies-in-healthcare/](https://researchnxt.com/campaign-management/patient-acquisition-and-engagement-a-deep-dive-into-digital-marketing-strategies-in-healthcare/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Jyoti Khichar, Senior Manager of Digital Marketing at CK Birla Hospital, delves into the hospital’s digital marketing strategies, with a focus on patient acquisition and engagement. She discusses the role of marketing automation, email marketing, and paid media in driving results while also highlighting the importance of personalisation and data-driven decision-making in healthcare marketing.
 

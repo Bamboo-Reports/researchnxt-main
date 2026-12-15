@@ -18,7 +18,7 @@ export const prasadPimple: ExpertInterview = {
     company: "Kotak Life",
   },
 
-  thumbnail: "/experts/prasad-pimple.png",
+  thumbnail: "/experts/prasad-pimple.webp",
   thumbnailAlt:
     "Prasad Pimple, Executive Vice President and Head of Digital Business Unit at Kotak Life",
 

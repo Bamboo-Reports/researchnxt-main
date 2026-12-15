@@ -61,9 +61,14 @@ The rules that follow from this:
   "Implementor's Guide to AI: Finance Leaders …" is
   `/resources/insights/implementors-guide-to-ai/finance-leaders-…`, not
   `…/implementors-guide-to-ai-finance-leaders-…`.
-- **Images follow the URL**: `public/insights/<project>/<article>.png`.
+- **Images follow the URL**: `public/insights/<project>/<article>.webp`.
   (`public/experts/` predates this and is flat, with a company suffix where two
   projects carry the same person.)
+- **Commit large images as WebP.** Run any PNG over about 100 KB through
+  `node scripts/convert-to-webp.mjs <file>` (quality 90, same pixel
+  dimensions), point the reference at the `.webp`, and delete the original.
+  Next.js resizes images when it serves them, so these files mostly cost repo
+  and deploy size.
 - **The library index is the parent path**: `/resources/insights`,
   `/resources/experts-view`, `/resources/events`,
   `/resources/success-stories` and `/resources/reports-whitepapers`, each a

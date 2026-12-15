@@ -1,7 +1,7 @@
 # Shwetha Iyer on leveraging AI to drive Innovation at ZEE5
 
 - Source: [https://researchnxt.com/experts-view/shwetha-iyer-zee5-al-led-personalization/](https://researchnxt.com/experts-view/shwetha-iyer-zee5-al-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Shwetha Iyer, the Head of Marketing at ZEE5, talks about her journey with marketing technology from being a provider to an actual user of it. She also gives us a sneak-peek into ZEE5’s innovation initiatives with user-generated content and the areas where AI is extensively leveraged to ensure seamless audience engagement across the platform.
 

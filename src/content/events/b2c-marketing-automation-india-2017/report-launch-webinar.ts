@@ -14,7 +14,7 @@ export const reportLaunchWebinar: Event = {
   excerpt:
     "A 45 minute panel on the state of marketing automation in India, hosted in association with Netcore and moderated by Research NXT's founder.",
 
-  image: "/events/b2c-marketing-automation-report-launch.png",
+  image: "/events/b2c-marketing-automation-report-launch.webp",
   imageAlt:
     "B2C Marketing Automation Report launch webinar, transform your marketing with marketing automation, 2017",
 
@@ -51,7 +51,7 @@ export const reportLaunchWebinar: Event = {
      the source, pipes, capitals and en dash included. */
   clientStory: {
     story: "netcore",
-    card: "/success-stories/b2c-marketing-automation-india-2017/netcore.png",
+    card: "/success-stories/b2c-marketing-automation-india-2017/netcore.webp",
     facts: [
       { label: "Research focus", value: "B2C Marketing Automation" },
       {
@@ -96,7 +96,7 @@ export const reportLaunchWebinar: Event = {
       role: "Founder and Lead Analyst",
       company: "Research NXT",
       image:
-        "/events/speakers/b2c-marketing-automation-india-2017/santosh-abraham.png",
+        "/events/speakers/b2c-marketing-automation-india-2017/santosh-abraham.webp",
       linkedIn: "https://www.linkedin.com/in/santoshabraham/",
     },
   ],

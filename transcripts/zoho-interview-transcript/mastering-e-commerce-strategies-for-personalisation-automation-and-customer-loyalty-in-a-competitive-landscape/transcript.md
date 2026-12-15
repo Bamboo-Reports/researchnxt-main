@@ -1,7 +1,7 @@
 # Mastering E-commerce: Strategies for Personalisation, Automation, and Customer Loyalty in a Competitive Landscape
 
 - Source: [https://researchnxt.com/campaign-management/mastering-e-commerce-strategies-for-personalisation-automation-and-customer-loyalty-in-a-competitive-landscape/](https://researchnxt.com/campaign-management/mastering-e-commerce-strategies-for-personalisation-automation-and-customer-loyalty-in-a-competitive-landscape/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 This interview by Research NXT with Megha Agarwal, Marketing Manager at ShopClues, provides insights into her career journey and her approach to e-commerce marketing. Starting as a web developer intern, Megha progressed through various roles in prominent companies, gaining expertise in multiple marketing domains. She now leads marketing efforts for ShopClues’ international business, focusing on the Korean and US markets. Megha shares her strategies for omnichannel marketing, reaching Tier II and III cities, leveraging automation, and maintaining customer loyalty in a competitive e-commerce landscape.
 

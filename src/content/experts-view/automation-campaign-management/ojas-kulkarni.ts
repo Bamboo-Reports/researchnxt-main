@@ -17,7 +17,7 @@ export const ojasKulkarni: ExpertInterview = {
     company: "Cedar Consulting",
   },
 
-  thumbnail: "/experts/ojas-kulkarni.png",
+  thumbnail: "/experts/ojas-kulkarni.webp",
   thumbnailAlt:
     "Ojas Kulkarni, Global Chief Marketing Officer at Cedar Consulting",
 

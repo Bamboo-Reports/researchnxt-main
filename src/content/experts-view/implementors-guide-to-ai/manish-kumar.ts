@@ -15,7 +15,7 @@ export const manishKumar: ExpertInterview = {
     role: "Engineering and infrastructure expert",
   },
 
-  thumbnail: "/experts/manish-kumar.png",
+  thumbnail: "/experts/manish-kumar.webp",
   thumbnailAlt: "Manish Kumar, engineering and infrastructure expert",
 
   intro: [

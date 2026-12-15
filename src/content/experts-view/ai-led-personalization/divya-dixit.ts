@@ -18,7 +18,7 @@ export const divyaDixit: ExpertInterview = {
     company: "ALTBalaji",
   },
 
-  thumbnail: "/experts/divya-dixit.png",
+  thumbnail: "/experts/divya-dixit.webp",
   thumbnailAlt:
     "Divya Dixit, SVP of Marketing, Analytics and Direct Revenue at ALTBalaji",
 

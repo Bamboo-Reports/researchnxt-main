@@ -18,7 +18,7 @@ export const gauravSuri: ExpertInterview = {
     company: "Finlabs India",
   },
 
-  thumbnail: "/experts/gaurav-suri.png",
+  thumbnail: "/experts/gaurav-suri.webp",
   thumbnailAlt: "Gaurav Suri, Chief Evangelist at Finlabs India",
 
   intro: [

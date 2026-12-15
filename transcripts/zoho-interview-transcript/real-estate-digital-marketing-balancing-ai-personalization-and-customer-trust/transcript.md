@@ -1,7 +1,7 @@
 # Real Estate Digital Marketing: Balancing Al, Personalization, and Customer Trust
 
 - Source: [https://researchnxt.com/campaign-management/real-estate-digital-marketing-balancing-ai-personalization-and-customer-trust/](https://researchnxt.com/campaign-management/real-estate-digital-marketing-balancing-ai-personalization-and-customer-trust/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Vinod Dangi, Head of Digital Marketing at SOBHA Limited, talks about his professional journey, and discusses campaign management and marketing automation strategies in the real estate industry, with a focus on AI implementation and customer journey optimisation.
 

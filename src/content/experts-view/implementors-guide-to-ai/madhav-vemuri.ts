@@ -17,7 +17,7 @@ export const madhavVemuri: ExpertInterview = {
     role: "Industrial automation and digital transformation leader",
     company: "formerly ABB",
   },
-  thumbnail: "/experts/madhav-vemuri.png",
+  thumbnail: "/experts/madhav-vemuri.webp",
   thumbnailAlt:
     "Madhav Vemuri, industrial automation and digital transformation leader",
 

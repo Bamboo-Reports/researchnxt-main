@@ -43,7 +43,7 @@ export default function HomePage() {
         className="hero-wash relative overflow-hidden"
       >
         <Image
-          src="/hero-updated.png"
+          src="/hero-updated.webp"
           alt=""
           fill
           priority

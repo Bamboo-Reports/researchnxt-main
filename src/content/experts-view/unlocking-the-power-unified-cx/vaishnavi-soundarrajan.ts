@@ -18,7 +18,7 @@ export const vaishnaviSoundarrajan: ExpertInterview = {
     company: "Zoho",
   },
 
-  thumbnail: "/experts/vaishnavi-soundarrajan.png",
+  thumbnail: "/experts/vaishnavi-soundarrajan.webp",
   thumbnailAlt:
     "Vaishnavi Soundarrajan, Regional Manager of Marketing for Zoho Middle East and Africa",
 

@@ -1,7 +1,7 @@
 # Implementer’s Guide to AI: Finance Leaders Transition from Caution to Customer-Centric Scale
 
 - Source: [https://researchnxt.com/guide-to-ai/implementers-guide-to-ai-finance-leaders-transition-from-caution-to-customer-centric-scale/](https://researchnxt.com/guide-to-ai/implementers-guide-to-ai-finance-leaders-transition-from-caution-to-customer-centric-scale/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 253343061174450
 
 ResearchNXT, in partnership with Salesforce, has released the latest edition of the *Implementer’s Guide to AI*, focused on **Financial Institutions**, including banking, insurance, and fintech enterprises. Drawing from **300+ survey responses and 6 expert interviews**, the report unveils how AI adoption has moved into the mainstream — yet enterprise-wide execution remains constrained by compliance complexity and risk sensitivity.

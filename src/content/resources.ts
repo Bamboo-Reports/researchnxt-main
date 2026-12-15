@@ -322,12 +322,12 @@ const implementorsGuideToAI: ReportLanding = {
   hero: {
     title: "Implementor's Guide to AI",
     lede: "Explore the comprehensive framework for AI readiness, strategies, governance, and cross departmental integration in Indian businesses across industries",
-    cover: "/covers/implementors-guide-to-ai-hero.png",
+    cover: "/covers/implementors-guide-to-ai-hero.webp",
     coverAlt: "Cover of the Implementor's Guide to AI report",
   },
 
   cardImage: "/covers/implementors-guide-to-ai-card.png",
-  cardPortrait: "/covers/implementors-guide-to-ai-portrait.png",
+  cardPortrait: "/covers/implementors-guide-to-ai-portrait.webp",
 
   download: {
     jotformId: "252512579059463",
@@ -362,19 +362,19 @@ const implementorsGuideToAI: ReportLanding = {
         name: "Landscape",
         description:
           "Explore the maturity levels and current\nadoption patterns of AI across Indian\nbusiness functions and departments",
-        image: "/report-sections/implementors-guide-landscape.png",
+        image: "/report-sections/implementors-guide-landscape.webp",
       },
       {
         name: "Strategy",
         description:
           "Understand how strategic AI\nimplementations align with key business\nobjectives to drive measurable growth",
-        image: "/report-sections/implementors-guide-strategy.png",
+        image: "/report-sections/implementors-guide-strategy.webp",
       },
       {
         name: "Governance",
         description:
           "Master responsible AI frameworks\nand assessment methods to ensure\ncompliant and successful deployment",
-        image: "/report-sections/implementors-guide-governance.png",
+        image: "/report-sections/implementors-guide-governance.webp",
       },
     ],
   },
@@ -387,34 +387,34 @@ const implementorsGuideToAI: ReportLanding = {
           "AI is the Future, and the Future is Now: A Preview of the Implementor's Guide to AI",
         href: "/resources/insights/implementors-guide-to-ai/ai-is-the-future-and-the-future-is-now",
         image:
-          "/insights/implementors-guide-to-ai/ai-is-the-future-and-the-future-is-now.png",
+          "/insights/implementors-guide-to-ai/ai-is-the-future-and-the-future-is-now.webp",
       },
       {
         title:
           "Implementor's Guide to AI: Finance Leaders Transition from Caution to Customer-Centric Scale",
         href: "/resources/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale",
         image:
-          "/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale.png",
+          "/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale.webp",
       },
       {
         title:
           "Implementor's Guide to AI: Manufacturing, Automotive & Energy Leaders Move from Pilots to Scale",
         href: "/resources/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale",
         image:
-          "/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale.png",
+          "/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale.webp",
       },
       {
         title:
           "Implementor's Guide to AI: Retail & Consumer Goods Leaders Shift from Experiments to Loyalty-Led Scale",
         href: "/resources/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale",
         image:
-          "/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale.png",
+          "/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale.webp",
       },
       {
         title: "The Four Waves of AI: A Practical Guide for Business Leaders",
         href: "/resources/insights/implementors-guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders",
         image:
-          "/insights/implementors-guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders.png",
+          "/insights/implementors-guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders.webp",
       },
     ],
   },
@@ -429,12 +429,12 @@ const implementorsGuideToAI: ReportLanding = {
             title:
               "Transforming SaaS, Reviving Storytelling, and Redefining the Future of Creativity",
             href: "/resources/experts-view/implementors-guide-to-ai/diptarup-chakraborti",
-            image: "/experts/diptarup-chakraborti.png",
+            image: "/experts/diptarup-chakraborti.webp",
           },
           {
             title: "How Spacewood Leverages AI to Redefine Customer Experience",
             href: "/resources/experts-view/implementors-guide-to-ai/nimish-thaker",
-            image: "/experts/nimish-thaker.png",
+            image: "/experts/nimish-thaker.webp",
           },
         ],
       },
@@ -445,12 +445,12 @@ const implementorsGuideToAI: ReportLanding = {
             title:
               "How Carat Lane is Redefining Customer Experience in the Jewellery Industry",
             href: "/resources/experts-view/implementors-guide-to-ai/avnish-anand",
-            image: "/experts/avnish-anand.png",
+            image: "/experts/avnish-anand.webp",
           },
           {
             title: "SkinQ's AI-Powered Vision and Strategic Marketing Insights",
             href: "/resources/experts-view/implementors-guide-to-ai/meera-iyer",
-            image: "/experts/meera-iyer.png",
+            image: "/experts/meera-iyer.webp",
           },
         ],
       },
@@ -461,37 +461,37 @@ const implementorsGuideToAI: ReportLanding = {
             title:
               "AI-Driven Branding & Digital Marketing: Insights from Hansveen Kaur",
             href: "/resources/experts-view/implementors-guide-to-ai/hansveen-kaur",
-            image: "/experts/hansveen-kaur.png",
+            image: "/experts/hansveen-kaur.webp",
           },
           {
             title:
               "AI's Role in Engineering & Infrastructure: Insights from Manish",
             href: "/resources/experts-view/implementors-guide-to-ai/manish-kumar",
-            image: "/experts/manish-kumar.png",
+            image: "/experts/manish-kumar.webp",
           },
           {
             title:
               "Transforming Retail with AI: Insights from Pressto's Marketing Evolution",
             href: "/resources/experts-view/implementors-guide-to-ai/akshay-matkar",
-            image: "/experts/akshay-matkar.png",
+            image: "/experts/akshay-matkar.webp",
           },
           {
             title:
               "AI in Manufacturing: Driving Digital Transformation and Intelligent Operations",
             href: "/resources/experts-view/implementors-guide-to-ai/madhav-vemuri",
-            image: "/experts/madhav-vemuri.png",
+            image: "/experts/madhav-vemuri.webp",
           },
           {
             title:
               "Insights on Data Unification, Customer Experience, and Ethical Innovation",
             href: "/resources/experts-view/implementors-guide-to-ai/prasad-pimple",
-            image: "/experts/prasad-pimple.png",
+            image: "/experts/prasad-pimple.webp",
           },
           {
             title:
               "How Edelweiss Life Insurance is Redefining Industry Standards Through Innovation and AI",
             href: "/resources/experts-view/implementors-guide-to-ai/abhishek-gupta",
-            image: "/experts/abhishek-gupta.png",
+            image: "/experts/abhishek-gupta.webp",
           },
         ],
       },
@@ -501,36 +501,36 @@ const implementorsGuideToAI: ReportLanding = {
           {
             title: "AI-Led Transformation in Automotive Manufacturing",
             href: "/resources/experts-view/implementors-guide-to-ai/sanjiv-kumar-jain",
-            image: "/experts/sanjiv-kumar-jain.png",
+            image: "/experts/sanjiv-kumar-jain.webp",
           },
           {
             title: "How AI Powers Kissht's Customer-Centric Approach",
             href: "/resources/experts-view/implementors-guide-to-ai/shwetha-iyer",
-            image: "/experts/shwetha-iyer.png",
+            image: "/experts/shwetha-iyer.webp",
           },
           {
             title:
               "Transforming Customer Engagement, Decision-Making, and Operational Efficiency",
             href: "/resources/experts-view/implementors-guide-to-ai/gaurav-suri",
-            image: "/experts/gaurav-suri.png",
+            image: "/experts/gaurav-suri.webp",
           },
           {
             title:
               "How PolicyBoss is Leveraging AI to Redefine Distribution, Personalisation, and Customer Experience",
             href: "/resources/experts-view/implementors-guide-to-ai/varun-kaushik",
-            image: "/experts/varun-kaushik.png",
+            image: "/experts/varun-kaushik.webp",
           },
           {
             title:
               "Transforming Insurance Sales and Distribution at Allianz Partners",
             href: "/resources/experts-view/implementors-guide-to-ai/suman-tewary",
-            image: "/experts/suman-tewary.png",
+            image: "/experts/suman-tewary.webp",
           },
           {
             title:
               "How Apollo Hospitals Leverages AI to Revolutionise Patient Care and International Outreach",
             href: "/resources/experts-view/implementors-guide-to-ai/karthik-anantharaman",
-            image: "/experts/karthik-anantharaman.png",
+            image: "/experts/karthik-anantharaman.webp",
           },
         ],
       },
@@ -543,7 +543,7 @@ const implementorsGuideToAI: ReportLanding = {
   voices: {
     items: [
       {
-        image: "/voices/implementors-guide-to-ai/ramesh-mani.png",
+        image: "/voices/implementors-guide-to-ai/ramesh-mani.webp",
         quote:
           "The next big AI breakthrough could come from a company that doesn't even exist today. Staying adaptable and continuously learning will be key to thriving in this AI-driven future.",
         name: "Ramesh Mani",
@@ -551,7 +551,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Salesforce",
       },
       {
-        image: "/voices/implementors-guide-to-ai/akshay-matkar.png",
+        image: "/voices/implementors-guide-to-ai/akshay-matkar.webp",
         quote:
           "The report can empower businesses to navigate the complexities of AI adoption effectively, ensuring their efforts are purposeful and result-oriented.",
         name: "Akshay Matkar",
@@ -559,7 +559,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Pressto",
       },
       {
-        image: "/voices/implementors-guide-to-ai/gaurav-suri.png",
+        image: "/voices/implementors-guide-to-ai/gaurav-suri.webp",
         quote:
           "By combining continuous learning, strategic alignment, and collaboration, organisations can build a resilient, forward-looking culture that effectively integrates AI to revolutionise business.",
         name: "Gaurav Suri",
@@ -567,7 +567,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Finlabs India Pvt Ltd",
       },
       {
-        image: "/voices/implementors-guide-to-ai/prasad-pimple.png",
+        image: "/voices/implementors-guide-to-ai/prasad-pimple.webp",
         quote:
           "It's primarily about understanding what others have done, including their successes and, more importantly, their failures.",
         name: "Prasad Pimple",
@@ -575,7 +575,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Kotak Life",
       },
       {
-        image: "/voices/implementors-guide-to-ai/abhishek-gupta.png",
+        image: "/voices/implementors-guide-to-ai/abhishek-gupta.webp",
         quote:
           "Success with AI often comes through trial and error. Be prepared to fail frequently, as this iterative process is critical to discovering solutions that yield meaningful results.",
         name: "Abhishek Gupta",
@@ -583,7 +583,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Edelweiss Life Insurance",
       },
       {
-        image: "/voices/implementors-guide-to-ai/varun-kaushik.png",
+        image: "/voices/implementors-guide-to-ai/varun-kaushik.webp",
         quote:
           "By adopting a pragmatic, goal-oriented approach, you can harness AI as a powerful enabler without disrupting the core of how you operate.",
         name: "Varun Kaushik",
@@ -591,7 +591,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "PolicyBoss",
       },
       {
-        image: "/voices/implementors-guide-to-ai/suman-tewary.png",
+        image: "/voices/implementors-guide-to-ai/suman-tewary.webp",
         quote:
           "The fact that AI adoption in the insurance sector will completely change the whole spectrum is a boon in itself for both insurers and customers.",
         name: "Suman Tewary",
@@ -599,7 +599,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Allianz Partners",
       },
       {
-        image: "/voices/implementors-guide-to-ai/karthik-anantharaman.png",
+        image: "/voices/implementors-guide-to-ai/karthik-anantharaman.webp",
         quote:
           "The report should foster a sense of collaboration, encouraging organisations to seriously consider and implement real-time AI solutions.",
         name: "Dr Karthik Anantharaman",
@@ -607,7 +607,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Apollo Hospitals",
       },
       {
-        image: "/voices/implementors-guide-to-ai/nimish-thaker.png",
+        image: "/voices/implementors-guide-to-ai/nimish-thaker.webp",
         quote:
           "Having tailored solutions or tools specifically designed for the furniture industry would be incredibly valuable.",
         name: "Nimish Thaker",
@@ -615,7 +615,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Spacewood",
       },
       {
-        image: "/voices/implementors-guide-to-ai/diptarup-chakraborti.png",
+        image: "/voices/implementors-guide-to-ai/diptarup-chakraborti.webp",
         quote:
           "I believe it's essential to include the social impact of AI on the marketing function and highlight how AI will influence the existing roles.",
         name: "Diptarup Chakraborti",
@@ -623,7 +623,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "MoveInSync",
       },
       {
-        image: "/voices/implementors-guide-to-ai/meera-iyer.png",
+        image: "/voices/implementors-guide-to-ai/meera-iyer.webp",
         quote:
           "Successful AI adoption requires clarity about its relevance, scrutiny of the data powering it, and a strong alignment with your specific business objectives.",
         name: "Meera Iyer",
@@ -631,7 +631,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "SkinQ",
       },
       {
-        image: "/voices/implementors-guide-to-ai/avnish-anand.png",
+        image: "/voices/implementors-guide-to-ai/avnish-anand.webp",
         quote:
           "As more companies adopt AI, the technology will continue to evolve, driving the emergence of new use cases and greater sophistication.",
         name: "Avnish Anand",
@@ -639,14 +639,14 @@ const implementorsGuideToAI: ReportLanding = {
         company: "CaratLane",
       },
       {
-        image: "/voices/implementors-guide-to-ai/madhav-vemuri.png",
+        image: "/voices/implementors-guide-to-ai/madhav-vemuri.webp",
         quote:
           "I expect this report to emphasise the urgency of AI adoption. Businesses must recognise that AI is not a luxury but a necessity for competitiveness.",
         name: "Madhav Vemuri",
         role: "Leader of Industrial Automation",
       },
       {
-        image: "/voices/implementors-guide-to-ai/sanjiv-kumar-jain.png",
+        image: "/voices/implementors-guide-to-ai/sanjiv-kumar-jain.webp",
         quote:
           "Choose with a focus on existing and mature AI technologies, not speculative promises or external pressures.",
         name: "Sanjiv Jain",
@@ -654,7 +654,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Krishna Maruti Group",
       },
       {
-        image: "/voices/implementors-guide-to-ai/manish-kumar.png",
+        image: "/voices/implementors-guide-to-ai/manish-kumar.webp",
         quote:
           "It is recommended to check the effectiveness of available AI tools which are being selected for engineering and project management.",
         name: "Manish Kumar",
@@ -662,7 +662,7 @@ const implementorsGuideToAI: ReportLanding = {
         company: "Engineers India Limited",
       },
       {
-        image: "/voices/implementors-guide-to-ai/hansveen-kaur.png",
+        image: "/voices/implementors-guide-to-ai/hansveen-kaur.webp",
         quote:
           "Ultimately, a customer-centric philosophy, prioritising enhanced experiences and human-AI synergy, is essential for maximising the transformative potential of AI.",
         name: "Hansween Kaur",
@@ -694,7 +694,7 @@ const automationCampaignManagement: ReportLanding = {
   hero: {
     title: "Automation & Campaign Management Handbook for Functional Experts",
     lede: "Explore current campaign management nuances and opportunities tailored to Indian market dynamics",
-    cover: "/covers/automation-campaign-management-hero.png",
+    cover: "/covers/automation-campaign-management-hero.webp",
     coverAlt:
       "Cover of the Automation and Campaign Management Handbook for Functional Experts",
   },
@@ -702,10 +702,10 @@ const automationCampaignManagement: ReportLanding = {
   /* Generated in the site's own system (deep band, tick device, DM Sans,
      the cover mock): the WordPress-era promo tile with its baked-in
      "Download Now" button is retired. */
-  cardImage: "/covers/automation-campaign-management-card.png",
+  cardImage: "/covers/automation-campaign-management-card.webp",
   /* The report's own vertical cover, supplied by the user (5880x8334 source,
      served at 1190 wide). */
-  cardPortrait: "/covers/automation-campaign-management-portrait.png",
+  cardPortrait: "/covers/automation-campaign-management-portrait.webp",
 
   download: {
     jotformId: "243521499246462",
@@ -767,14 +767,14 @@ const automationCampaignManagement: ReportLanding = {
           "Automate, Target, Win in 2024: How Marketing Automation Supercharges Your Campaigns",
         href: "/resources/insights/automation-campaign-management/automate-target-win-in-2024",
         image:
-          "/insights/automation-campaign-management/automate-target-win-in-2024.png",
+          "/insights/automation-campaign-management/automate-target-win-in-2024.webp",
       },
       {
         title:
           "Redefining Marketing Excellence: Highlights from the Marketing Automation Roundtable",
         href: "/resources/events/automation-campaign-management/marketing-automation-roundtable",
         image:
-          "/quick-reads/automation-campaign-management/marketing-automation-roundtable.png",
+          "/quick-reads/automation-campaign-management/marketing-automation-roundtable.webp",
       },
     ],
   },
@@ -843,7 +843,7 @@ const automationCampaignManagement: ReportLanding = {
   voices: {
     items: [
       {
-        image: "/voices/automation-campaign-management/rohit-srivastav.png",
+        image: "/voices/automation-campaign-management/rohit-srivastav.webp",
         quote:
           "It would be highly valuable to include insights into how AI is impacting or enhancing specific aspects of our roles.",
         name: "Rohit Srivastav",
@@ -851,7 +851,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "FleetPanda",
       },
       {
-        image: "/voices/automation-campaign-management/abhishek-fodikar.png",
+        image: "/voices/automation-campaign-management/abhishek-fodikar.webp",
         quote:
           "I think this report should give simple tips on mixing creativity with data, improving campaigns, and making sure you reach the right audience at the right time.",
         name: "Abhishek Fodikar",
@@ -859,7 +859,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Research NXT",
       },
       {
-        image: "/voices/automation-campaign-management/rohit-ladsaria.png",
+        image: "/voices/automation-campaign-management/rohit-ladsaria.webp",
         quote:
           "For the reader, a step by step guide to building a list, integrating it with CRM, their initial campaigns and their next steps of campaigning can be made so they start off small and then gradually pick up pace.",
         name: "Rohit Ladsaria",
@@ -867,7 +867,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "ACS Infotech",
       },
       {
-        image: "/voices/automation-campaign-management/vipasha-sinha.png",
+        image: "/voices/automation-campaign-management/vipasha-sinha.webp",
         quote:
           "Insights into emerging trends, tested tactics, and real-world case studies would be incredibly valuable for readers seeking to refine their marketing strategies and drive results.",
         name: "Vipasha Sinha",
@@ -875,7 +875,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Zoho",
       },
       {
-        image: "/voices/automation-campaign-management/vinod-dangi.png",
+        image: "/voices/automation-campaign-management/vinod-dangi.webp",
         quote:
           "Before introducing any tool, leaders should have a clear corrective plan in place, including being ready for potential challenges with contingency plans.",
         name: "Vinod Dangi",
@@ -883,7 +883,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Sobha Ltd",
       },
       {
-        image: "/voices/automation-campaign-management/varun-kaushik.png",
+        image: "/voices/automation-campaign-management/varun-kaushik.webp",
         quote:
           "I believe one of the most critical factors in marketing automation is knowing precisely what to automate and how to market it effectively. Success requires clear objectives and a deep understanding of your own business needs.",
         name: "Varun Kaushik",
@@ -891,7 +891,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "PolicyBoss",
       },
       {
-        image: "/voices/automation-campaign-management/sunil-barsaiyan.png",
+        image: "/voices/automation-campaign-management/sunil-barsaiyan.webp",
         quote:
           "Having access to best practices and campaign-level insights will undoubtedly enhance our ability to optimise day-to-day operations.",
         name: "Sunil Barsaiyan",
@@ -899,7 +899,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Amity University",
       },
       {
-        image: "/voices/automation-campaign-management/ridhi-malhotra.png",
+        image: "/voices/automation-campaign-management/ridhi-malhotra.webp",
         quote:
           "I'm always curious to learn what's working for other organisations. I'd love to explore insights into how various organisations are generating leads and driving demand in their own ways.",
         name: "Ridhi Malhotra",
@@ -907,7 +907,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "HackerRank",
       },
       {
-        image: "/voices/automation-campaign-management/rahul-poojari.png",
+        image: "/voices/automation-campaign-management/rahul-poojari.webp",
         quote:
           "Including case studies in the report would be incredibly useful. They provide readers with real-world examples and practical insights.",
         name: "Rahul Poojari",
@@ -915,7 +915,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Tata AIG",
       },
       {
-        image: "/voices/automation-campaign-management/praveen-kumar.png",
+        image: "/voices/automation-campaign-management/praveen-kumar.webp",
         quote:
           "It's important to go beyond just sharing information and focus on how that information can be practically applied to solve real challenges.",
         name: "Praveen Kumar",
@@ -923,7 +923,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "IILM",
       },
       {
-        image: "/voices/automation-campaign-management/prasad-pimple.png",
+        image: "/voices/automation-campaign-management/prasad-pimple.webp",
         quote:
           "I'm keen to understand the experiments and strategies currently used across different industries, especially those that have proven successful over time.",
         name: "Prasad Pimple",
@@ -931,7 +931,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Kotak Life",
       },
       {
-        image: "/voices/automation-campaign-management/ojas-kulkarni.png",
+        image: "/voices/automation-campaign-management/ojas-kulkarni.webp",
         quote:
           "The key expectation I have from reports like these is that they provide insights into real-world applications, particularly in the B2B space where I've been working for over two decades.",
         name: "Ojas Kulkarni",
@@ -939,7 +939,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Cedar Consulting",
       },
       {
-        image: "/voices/automation-campaign-management/megha-agarwal.png",
+        image: "/voices/automation-campaign-management/megha-agarwal.webp",
         quote:
           "The most valuable insights for readers will be how personalised marketing strategies driven by customer data have helped us to increase engagement and conversion rates.",
         name: "Megha Agarwal",
@@ -947,7 +947,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "ShopClues",
       },
       {
-        image: "/voices/automation-campaign-management/lijo-mathew.png",
+        image: "/voices/automation-campaign-management/lijo-mathew.webp",
         quote:
           "My expectations from the report are to gain insights into various perspectives from marketers, including new methods and emerging trends.",
         name: "Lijo Mathew",
@@ -955,7 +955,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "The Indian Express",
       },
       {
-        image: "/voices/automation-campaign-management/jyoti-khichar.png",
+        image: "/voices/automation-campaign-management/jyoti-khichar.webp",
         quote:
           "Readers will find value in being able to apply the findings directly to their strategies, projects, or decision-making processes.",
         name: "Jyoti Khichar",
@@ -963,7 +963,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "CK Birla Healthcare Pvt. Ltd.",
       },
       {
-        image: "/voices/automation-campaign-management/anju-singh.png",
+        image: "/voices/automation-campaign-management/anju-singh.webp",
         quote:
           "True digital marketing is much more than just using tools, it's about understanding strategy and effectively connecting with audiences.",
         name: "Anju Singh",
@@ -971,7 +971,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Ashoka University",
       },
       {
-        image: "/voices/automation-campaign-management/anand-mohan.png",
+        image: "/voices/automation-campaign-management/anand-mohan.webp",
         quote:
           "It's always helpful to organise such events and seminars where people from the same or different industries can participate to gain experience about any challenges whose solutions have already been found by someone else.",
         name: "Anand Mohan",
@@ -979,7 +979,7 @@ const automationCampaignManagement: ReportLanding = {
         company: "Laxmi India Finance Private Limited",
       },
       {
-        image: "/voices/automation-campaign-management/amitesh-baranwal.png",
+        image: "/voices/automation-campaign-management/amitesh-baranwal.webp",
         quote:
           "I would like to see a deep dive into the latest trends in digital marketing, particularly around AI and machine learning's role in automation and personalisation.",
         name: "Amitesh Baranwal",
@@ -1021,12 +1021,12 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
   hero: {
     title: "Unlocking the Power of Unified CX",
     lede: "Explore the latest insights, strategies and innovations driving customer centric transformations in Qatar",
-    cover: "/covers/unlocking-the-power-unified-cx-hero.png",
+    cover: "/covers/unlocking-the-power-unified-cx-hero.webp",
     coverAlt: "Cover of the Unlocking the Power of Unified CX report",
   },
 
-  cardImage: "/covers/unlocking-the-power-unified-cx-card.png",
-  cardPortrait: "/covers/unlocking-the-power-unified-cx-portrait.png",
+  cardImage: "/covers/unlocking-the-power-unified-cx-card.webp",
+  cardPortrait: "/covers/unlocking-the-power-unified-cx-portrait.webp",
 
   download: {
     jotformId: "250201862296454",
@@ -1084,7 +1084,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
           "Unified Customer Experience: The Next Frontier for Businesses in Qatar",
         href: "/resources/insights/unlocking-the-power-unified-cx/unified-customer-experience-the-next-frontier-for-businesses-in-qatar",
         image:
-          "/insights/unlocking-the-power-unified-cx/unified-customer-experience-the-next-frontier-for-businesses-in-qatar.png",
+          "/insights/unlocking-the-power-unified-cx/unified-customer-experience-the-next-frontier-for-businesses-in-qatar.webp",
       },
     ],
   },
@@ -1111,7 +1111,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
     items: [
       {
         image:
-          "/voices/unlocking-the-power-unified-cx/vaishnavi-soundarrajan.png",
+          "/voices/unlocking-the-power-unified-cx/vaishnavi-soundarrajan.webp",
         quote:
           "We want to understand how the Qatari market perceives customer experience, and provide businesses in the region with a valuable resource to understand the current state of customer experience.",
         name: "Vaishnavi Soundarrajan",
@@ -1119,7 +1119,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
         company: "Zoho",
       },
       {
-        image: "/voices/unlocking-the-power-unified-cx/asish-chathanath.png",
+        image: "/voices/unlocking-the-power-unified-cx/asish-chathanath.webp",
         quote:
           "I'm particularly interested in understanding how new technologies, especially AI, can transform marketing in the medical industry.",
         name: "Asish Chathanath",
@@ -1127,7 +1127,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
         company: "Marble Medical Hospital",
       },
       {
-        image: "/voices/unlocking-the-power-unified-cx/mohamed-rabie.png",
+        image: "/voices/unlocking-the-power-unified-cx/mohamed-rabie.webp",
         quote:
           "I expect this report to provide actionable insights for startups on implementing and scaling unified CX strategies.",
         name: "Mohamed Rabie",
@@ -1135,7 +1135,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
         company: "Risin Ventures",
       },
       {
-        image: "/voices/unlocking-the-power-unified-cx/ahmed-badr.png",
+        image: "/voices/unlocking-the-power-unified-cx/ahmed-badr.webp",
         quote:
           "Businesses should focus on leveraging AI-powered insights, adopting hyper-personalisation, embracing predictive analytics, and investing in customer-centricity.",
         name: "Ahmed Badr",
@@ -1143,7 +1143,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
         company: "MBK Holding",
       },
       {
-        image: "/voices/unlocking-the-power-unified-cx/harshil-shah.png",
+        image: "/voices/unlocking-the-power-unified-cx/harshil-shah.webp",
         quote:
           "By keeping the customer at the centre and regularly assessing our strategies, we can ensure that we are always evolving to meet their expectations.",
         name: "Harshil Shah",
@@ -1178,13 +1178,13 @@ const navigatingCorporateCommute: ReportLanding = {
   hero: {
     title: "Navigating Corporate Commute for GCCs in India",
     lede: "Benchmark commute maturity across India's global capability centres and reimagine employee transport as a driver of productivity and growth",
-    cover: "/covers/navigating-corporate-commute-for-gccs-in-india-hero.png",
+    cover: "/covers/navigating-corporate-commute-for-gccs-in-india-hero.webp",
     coverAlt:
       "Cover of the Navigating Corporate Commute for GCCs in India report",
   },
 
-  cardImage: "/covers/navigating-corporate-commute-for-gccs-in-india-card.png",
-  cardPortrait: "/covers/navigating-corporate-commute-for-gccs-in-india-portrait.png",
+  cardImage: "/covers/navigating-corporate-commute-for-gccs-in-india-card.webp",
+  cardPortrait: "/covers/navigating-corporate-commute-for-gccs-in-india-portrait.webp",
 
   download: {
     jotformId: "260490193043452",
@@ -1262,7 +1262,7 @@ const navigatingCorporateCommute: ReportLanding = {
     items: [
       {
         image:
-          "/voices/navigating-corporate-commute-for-gccs-in-india/abhishek-patel.png",
+          "/voices/navigating-corporate-commute-for-gccs-in-india/abhishek-patel.webp",
         quote:
           "For readers, the report should enable informed decision-making and help keep our transport program safe, compliant, and future-ready.",
         name: "Abhishek Patel",
@@ -1271,7 +1271,7 @@ const navigatingCorporateCommute: ReportLanding = {
       },
       {
         image:
-          "/voices/navigating-corporate-commute-for-gccs-in-india/aditya-gupta.png",
+          "/voices/navigating-corporate-commute-for-gccs-in-india/aditya-gupta.webp",
         quote:
           "This report highlights that transport operations are not just a logistical function but a critical component of employee well-being, business continuity, and organizational trust.",
         name: "Aditya Gupta",
@@ -1280,7 +1280,7 @@ const navigatingCorporateCommute: ReportLanding = {
       },
       {
         image:
-          "/voices/navigating-corporate-commute-for-gccs-in-india/ashis-jain.png",
+          "/voices/navigating-corporate-commute-for-gccs-in-india/ashis-jain.webp",
         quote:
           "Readers will be able to understand what other industry peers are up to, while also enabling solution providers to design their solutions around customer pain points, challenges, and aspirational wish lists.",
         name: "Ashis Jain",
@@ -1289,7 +1289,7 @@ const navigatingCorporateCommute: ReportLanding = {
       },
       {
         image:
-          "/voices/navigating-corporate-commute-for-gccs-in-india/garvita-sandhu.png",
+          "/voices/navigating-corporate-commute-for-gccs-in-india/garvita-sandhu.webp",
         quote:
           "It should help decision-makers understand how employee commute programs are evolving from traditional models to more technology-enabled",
         name: "Garvita Sandhu",
@@ -1298,7 +1298,7 @@ const navigatingCorporateCommute: ReportLanding = {
       },
       {
         image:
-          "/voices/navigating-corporate-commute-for-gccs-in-india/protick-basu.png",
+          "/voices/navigating-corporate-commute-for-gccs-in-india/protick-basu.webp",
         quote:
           "The report should help leaders understand where they stand today and how employee transport impacts real business outcomes.",
         name: "Protick Basu",
@@ -1333,12 +1333,12 @@ const transformingCxThroughGccs: ReportLanding = {
   hero: {
     title: "Transforming CX through GCCs",
     lede: "How top global brands tech-enable their digital customer experience through the Indian GCC model",
-    cover: "/covers/transforming-cx-through-gccs-hero.png",
+    cover: "/covers/transforming-cx-through-gccs-hero.webp",
     coverAlt: "Cover of the Transforming CX through GCCs eBook",
   },
 
-  cardImage: "/covers/transforming-cx-through-gccs-card.png",
-  cardPortrait: "/covers/transforming-cx-through-gccs-portrait.png",
+  cardImage: "/covers/transforming-cx-through-gccs-card.webp",
+  cardPortrait: "/covers/transforming-cx-through-gccs-portrait.webp",
 
   download: {
     jotformId: "241762483249463",
@@ -1390,7 +1390,7 @@ const transformingCxThroughGccs: ReportLanding = {
           "2024 Outlook on Maturing Digital CX and the Role of Indian GCCs",
         href: "/resources/insights/transforming-cx-through-gccs/indian-gccs-digital-cx-outlook-2024",
         image:
-          "/insights/transforming-cx-through-gccs/indian-gccs-digital-cx-outlook-2024.png",
+          "/insights/transforming-cx-through-gccs/indian-gccs-digital-cx-outlook-2024.webp",
       },
     ],
   },
@@ -1422,7 +1422,7 @@ const transformingCxThroughGccs: ReportLanding = {
       {
         quote:
           "We should ensure that the change is adopted well both in the customer experience ecosystem and within the organization to consider any digital transformation initiative effective",
-        portrait: "/voices/transforming-cx-through-gccs/vineet-dwivedi.png",
+        portrait: "/voices/transforming-cx-through-gccs/vineet-dwivedi.webp",
         name: "Vineet Dwivedi",
         role: "Global Head",
         company: "Alcon Global Services",
@@ -1430,14 +1430,14 @@ const transformingCxThroughGccs: ReportLanding = {
       {
         quote:
           "The hybrid model of in-house capabilities and specialized third-party expertise enables us to navigate the complexities of digital transformation effectively",
-        portrait: "/voices/transforming-cx-through-gccs/sharda-nenwani-gupta.png",
+        portrait: "/voices/transforming-cx-through-gccs/sharda-nenwani-gupta.webp",
         name: "Sharda Nenwani Gupta",
         role: "MD & Global Business Services Head, India",
       },
       {
         quote:
           "From the perspective of improving awareness and customer experience (CX) levels, insurers will focus on expanding their reach through API plug-ins and integrate more self-service options across their digital platforms",
-        portrait: "/voices/transforming-cx-through-gccs/geetanjali-chugh-kothari.png",
+        portrait: "/voices/transforming-cx-through-gccs/geetanjali-chugh-kothari.webp",
         name: "Geetanjali Chugh Kothari",
         role: "CMO",
         company: "Future Generali India Life Insurance",
@@ -1445,7 +1445,7 @@ const transformingCxThroughGccs: ReportLanding = {
       {
         quote:
           "We should evaluate the actual need for something to be automated and not just for the sake of it; otherwise, we will end up automating a bad process",
-        portrait: "/voices/transforming-cx-through-gccs/vivek-veeraraghavan.png",
+        portrait: "/voices/transforming-cx-through-gccs/vivek-veeraraghavan.webp",
         name: "Vivek Veeraraghavan",
         role: "SVP of Digital Transformation APAC",
         company: "Northern Trust",
@@ -1477,12 +1477,12 @@ const cloudComputingNewNormal: ReportLanding = {
   hero: {
     title: "Cloud Computing in the New Normal & Beyond",
     lede: "India Inc's need for cloud computing in 2021 and beyond, a ready reckoner for cloud transformation custodians",
-    cover: "/covers/cloud-computing-new-normal-beyond-hero.png",
+    cover: "/covers/cloud-computing-new-normal-beyond-hero.webp",
     coverAlt: "Cover of the Cloud Computing in the New Normal & Beyond report",
   },
 
-  cardImage: "/covers/cloud-computing-new-normal-beyond-card.png",
-  cardPortrait: "/covers/cloud-computing-new-normal-beyond-portrait.png",
+  cardImage: "/covers/cloud-computing-new-normal-beyond-card.webp",
+  cardPortrait: "/covers/cloud-computing-new-normal-beyond-portrait.webp",
 
   download: {
     jotformId: "211600107593446",
@@ -1549,7 +1549,7 @@ const cloudComputingNewNormal: ReportLanding = {
           "The New Normal Accelerates India Inc.'s Need for Cloud Computing in 2021 and Beyond",
         href: "/resources/insights/cloud-computing-new-normal-beyond/the-new-normal-cloud-computing",
         image:
-          "/insights/cloud-computing-new-normal-beyond/the-new-normal-cloud-computing.png",
+          "/insights/cloud-computing-new-normal-beyond/the-new-normal-cloud-computing.webp",
       },
     ],
   },
@@ -1594,12 +1594,12 @@ const southEastAsiaResponseGuide: ReportLanding = {
   hero: {
     title: "Southeast Asia Response Guide 2021",
     lede: "The Best of Business Strategies In The New Normal",
-    cover: "/covers/south-east-asia-response-guide-hero.png",
+    cover: "/covers/south-east-asia-response-guide-hero.webp",
     coverAlt: "The Southeast Asia Response Guide 2021 open on a tablet",
   },
 
-  cardImage: "/covers/south-east-asia-response-guide-card.png",
-  cardPortrait: "/covers/south-east-asia-response-guide-portrait.png",
+  cardImage: "/covers/south-east-asia-response-guide-card.webp",
+  cardPortrait: "/covers/south-east-asia-response-guide-portrait.webp",
 
   download: {
     jotformId: "211602133570442",
@@ -1643,18 +1643,18 @@ const southEastAsiaResponseGuide: ReportLanding = {
         title: "5 Major Business Rebound Strategies",
         href: "/resources/insights/south-east-asia-response-guide/5-major-business-rebound-strategies",
         image:
-          "/insights/south-east-asia-response-guide/5-major-business-rebound-strategies.png",
+          "/insights/south-east-asia-response-guide/5-major-business-rebound-strategies.webp",
       },
       {
         title: "Key Takeaways from The Best of Business Strategies",
         href: "/resources/insights/south-east-asia-response-guide/key-takeaways-business-strategies",
         image:
-          "/insights/south-east-asia-response-guide/key-takeaways-business-strategies.png",
+          "/insights/south-east-asia-response-guide/key-takeaways-business-strategies.webp",
       },
       {
         title: "Southeast Asia Response Guide 2021, report launch",
         href: "/resources/events/south-east-asia-response-guide/business-strategy-report-launch",
-        image: "/events/business-strategy-report-launch.png",
+        image: "/events/business-strategy-report-launch.webp",
       },
     ],
   },
@@ -1764,13 +1764,13 @@ const aiLedPersonalization: ReportLanding = {
   hero: {
     title: "AI Led Personalization: Strategy and Trends, India 2020",
     lede: "A journey through the pandemic, and into the new normal",
-    cover: "/covers/ai-led-personalization-hero.png",
+    cover: "/covers/ai-led-personalization-hero.webp",
     coverAlt:
       "The AI Led Personalization Strategy and Trends Report, India 2020 on a tablet",
   },
 
-  cardImage: "/covers/ai-led-personalization-card.png",
-  cardPortrait: "/covers/ai-led-personalization-portrait.png",
+  cardImage: "/covers/ai-led-personalization-card.webp",
+  cardPortrait: "/covers/ai-led-personalization-portrait.webp",
 
   download: {
     jotformId: "200151888635458",
@@ -1886,7 +1886,7 @@ const aiLedPersonalization: ReportLanding = {
       card: successStoryCard(
         "ai-led-personalization",
         "netcore",
-        "/success-stories/ai-led-personalization/netcore-card.png",
+        "/success-stories/ai-led-personalization/netcore-card.webp",
       ),
       /* The microsite sets its facts to the right of the client
          testimonial, verbatim on user direction: labels, values, pipes,
@@ -1936,12 +1936,12 @@ const contentMarketingDoneRight: ReportLanding = {
   hero: {
     title: "Content Marketing Done Right",
     lede: "Trends and best practices in Indian content marketing, 2020",
-    cover: "/covers/content-marketing-done-right-hero.png",
+    cover: "/covers/content-marketing-done-right-hero.webp",
     coverAlt: "Cover of the Content Marketing Done Right report",
   },
 
   cardImage: "/covers/content-marketing-done-right-card.png",
-  cardPortrait: "/covers/content-marketing-done-right-portrait.png",
+  cardPortrait: "/covers/content-marketing-done-right-portrait.webp",
 
   download: {
     jotformId: "90447985712467",
@@ -2014,7 +2014,7 @@ const contentMarketingDoneRight: ReportLanding = {
         title: "How to implement a killer Omni-channel marketing strategy",
         href: "/resources/insights/content-marketing-done-right/how-to-implement-a-killer-omni-channel-marketing-strategy",
         image:
-          "/insights/content-marketing-done-right/how-to-implement-a-killer-omni-channel-marketing-strategy.png",
+          "/insights/content-marketing-done-right/how-to-implement-a-killer-omni-channel-marketing-strategy.webp",
       },
     ],
   },
@@ -2072,13 +2072,13 @@ const stateOfConsumerEngagementGcc2019: ReportLanding = {
   hero: {
     title: "State of Consumer Engagement, GCC 2019",
     lede: "A three-dimensional report on B2C consumer engagement in the GCC region",
-    cover: "/covers/state-of-consumer-engagement-gcc-2019-hero.png",
+    cover: "/covers/state-of-consumer-engagement-gcc-2019-hero.webp",
     coverAlt:
       "Cover of the State of Consumer Engagement, GCC 2019 report, in print and on a tablet",
   },
 
   cardImage: "/covers/state-of-consumer-engagement-gcc-2019-card.png",
-  cardPortrait: "/covers/state-of-consumer-engagement-gcc-2019-portrait.png",
+  cardPortrait: "/covers/state-of-consumer-engagement-gcc-2019-portrait.webp",
 
   download: {
     jotformId: "92538569205465",
@@ -2135,7 +2135,7 @@ const stateOfConsumerEngagementGcc2019: ReportLanding = {
     items: [
       {
         image:
-          "/success-stories/state-of-consumer-engagement-gcc-2019/webengage.png",
+          "/success-stories/state-of-consumer-engagement-gcc-2019/webengage.webp",
         quote:
           "We want marketers in the GCC region to refer to this study as a benchmark report for measuring and creating consumer engagement strategies.",
         name: "Avlesh Singh",
@@ -2154,7 +2154,7 @@ const stateOfConsumerEngagementGcc2019: ReportLanding = {
       card: successStoryCard(
         "state-of-consumer-engagement-gcc-2019",
         "webengage",
-        "/success-stories/state-of-consumer-engagement-gcc-2019/webengage-card.png",
+        "/success-stories/state-of-consumer-engagement-gcc-2019/webengage-card.webp",
       ),
     },
   ],
@@ -2185,13 +2185,13 @@ const abmBestPracticesIndia2018: ReportLanding = {
   hero: {
     title: "ABM Best Practices Report: India, 2018",
     lede: "A definitive guide for every B2B marketer",
-    cover: "/covers/abm-best-practices-report-india-2018-hero.png",
+    cover: "/covers/abm-best-practices-report-india-2018-hero.webp",
     coverAlt:
       "Cover of the ABM Best Practices Report: India, 2018, in print and on a tablet",
   },
 
   cardImage: "/covers/abm-best-practices-report-india-2018-card.png",
-  cardPortrait: "/covers/abm-best-practices-report-india-2018-portrait.png",
+  cardPortrait: "/covers/abm-best-practices-report-india-2018-portrait.webp",
 
   download: {
     jotformId: "80661672684465",
@@ -2240,7 +2240,7 @@ const abmBestPracticesIndia2018: ReportLanding = {
           "Account Based Marketing Essentials: Steps to Define your Key Accounts",
         href: "/resources/insights/abm-best-practices-report-india-2018/steps-to-define-your-key-accounts",
         image:
-          "/insights/abm-best-practices-report-india-2018/steps-to-define-your-key-accounts.png",
+          "/insights/abm-best-practices-report-india-2018/steps-to-define-your-key-accounts.webp",
       },
       {
         title: "How to implement an effective Account Based Marketing Strategy",
@@ -2313,13 +2313,13 @@ const b2cMarketingAutomationIndia2017: ReportLanding = {
   hero: {
     title: "B2C Marketing Automation Report: India, 2017",
     lede: "All you need to know about marketing automation solutions",
-    cover: "/covers/b2c-marketing-automation-india-2017-hero.png",
+    cover: "/covers/b2c-marketing-automation-india-2017-hero.webp",
     coverAlt:
       "Cover of the B2C Marketing Automation Report: India, 2017, in print and on a tablet",
   },
 
   cardImage: "/covers/b2c-marketing-automation-india-2017-card.png",
-  cardPortrait: "/covers/b2c-marketing-automation-india-2017-portrait.png",
+  cardPortrait: "/covers/b2c-marketing-automation-india-2017-portrait.webp",
 
   download: {
     jotformId: "81703707306453",
@@ -2405,7 +2405,7 @@ const b2cMarketingAutomationIndia2017: ReportLanding = {
   voices: {
     items: [
       {
-        image: "/success-stories/b2c-marketing-automation-india-2017/netcore.png",
+        image: "/success-stories/b2c-marketing-automation-india-2017/netcore.webp",
         quote:
           "Research NXT is our partner of choice for prospect databases, as the team understands our requirements and enables our campaigns with an accurate database with maximum coverage in our target accounts.",
         name: "Kalpit Jain",
@@ -2440,13 +2440,13 @@ const publishersGuideToSmarterMonetization: ReportLanding = {
   hero: {
     title: "A Publisher's Guide to Smarter Monetization",
     lede: "Ad revenue optimization techniques 2020",
-    cover: "/covers/publishers-guide-to-smarter-monetization-hero.png",
+    cover: "/covers/publishers-guide-to-smarter-monetization-hero.webp",
     coverAlt:
       "Cover of A Publisher's Guide to Smarter Monetization on a tablet",
   },
 
   cardImage: "/covers/publishers-guide-to-smarter-monetization-card.png",
-  cardPortrait: "/covers/publishers-guide-to-smarter-monetization-portrait.png",
+  cardPortrait: "/covers/publishers-guide-to-smarter-monetization-portrait.webp",
 
   download: {
     jotformId: "200331930902443",
@@ -2502,13 +2502,13 @@ const corporateGiftingTrendsIndia2019: ReportLanding = {
   hero: {
     title: "Corporate Gifting Trends Report: India, 2019",
     lede: "Trends in the Indian corporate gifting industry",
-    cover: "/covers/corporate-gifting-trends-india-2019-hero.png",
+    cover: "/covers/corporate-gifting-trends-india-2019-hero.webp",
     coverAlt:
       "Cover of the Corporate Gifting Trends Report: India, 2019 on a tablet",
   },
 
   cardImage: "/covers/corporate-gifting-trends-india-2019-card.png",
-  cardPortrait: "/covers/corporate-gifting-trends-india-2019-portrait.png",
+  cardPortrait: "/covers/corporate-gifting-trends-india-2019-portrait.webp",
 
   download: {
     jotformId: "83171595973469",
@@ -2556,13 +2556,13 @@ const etutoringBestPracticesWhitepaper2016: ReportLanding = {
   hero: {
     title: "eTutoring Best Practices Whitepaper 2016",
     lede: "Best practices, challenges and growth in the e-tutoring industry",
-    cover: "/covers/etutoring-best-practices-whitepaper-2016-hero.png",
+    cover: "/covers/etutoring-best-practices-whitepaper-2016-hero.webp",
     coverAlt:
       "Cover of the E-Tutoring Best Practices Whitepaper on a tablet",
   },
 
   cardImage: "/covers/etutoring-best-practices-whitepaper-2016-card.png",
-  cardPortrait: "/covers/etutoring-best-practices-whitepaper-2016-portrait.png",
+  cardPortrait: "/covers/etutoring-best-practices-whitepaper-2016-portrait.webp",
 
   download: {
     jotformId: "81703041906450",
@@ -2639,19 +2639,19 @@ const implementorsGuideEditions: ReportShelfItem[] = [
   {
     title: "Implementor's Guide to AI: Financial Edition",
     href: "/resources/insights/implementors-guide-to-ai/finance-leaders-transition-from-caution-to-customer-centric-scale",
-    portrait: "/covers/implementors-guide-to-ai-finance-edition-portrait.png",
+    portrait: "/covers/implementors-guide-to-ai-finance-edition-portrait.webp",
   },
   {
     title: "Implementor's Guide to AI: Manufacturing Edition",
     href: "/resources/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale",
     portrait:
-      "/covers/implementors-guide-to-ai-manufacturing-edition-portrait.png",
+      "/covers/implementors-guide-to-ai-manufacturing-edition-portrait.webp",
   },
   {
     title: "Implementor's Guide to AI: Retail & Consumer Goods Edition",
     href: "/resources/insights/implementors-guide-to-ai/retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale",
     portrait:
-      "/covers/implementors-guide-to-ai-retail-consumer-goods-edition-portrait.png",
+      "/covers/implementors-guide-to-ai-retail-consumer-goods-edition-portrait.webp",
   },
 ];
 

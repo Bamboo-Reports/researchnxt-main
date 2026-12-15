@@ -1,7 +1,7 @@
 # Evolving marketing trends in OTT, the use of customer data and AI to predict & personalize engagements
 
 - Source: [https://researchnxt.com/experts-view/divya-dixit-altbalaji-ai-led-personalization/](https://researchnxt.com/experts-view/divya-dixit-altbalaji-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this [Research NXT](https://researchnxt.com/) Interview, [Divya Dixit](https://www.linkedin.com/in/divya-dixit-41673a3/), the SVP – Marketing, Analytics & Direct Revenue at [ALTBalaji,](https://www.altbalaji.com/) talks about her journey within various marketing functions across myriad industries and how she and her team at ALTBalaji have been leveraging customer data along with AI-enabled tools to measure and predictive user expectations to personalize consumer engagement.
 

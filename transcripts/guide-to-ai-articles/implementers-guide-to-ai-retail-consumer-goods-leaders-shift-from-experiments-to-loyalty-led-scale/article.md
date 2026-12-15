@@ -1,7 +1,7 @@
 # Implementer’s Guide to AI: Retail & Consumer Goods Leaders Shift from Experiments to Loyalty-Led Scale
 
 - Source: [https://researchnxt.com/guide-to-ai/implementers-guide-to-ai-retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale/](https://researchnxt.com/guide-to-ai/implementers-guide-to-ai-retail-consumer-goods-leaders-shift-from-experiments-to-loyalty-led-scale/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 253342944388466
 
 ResearchNXT, in partnership with Salesforce, has released the latest edition of the *Implementer’s Guide to AI*, focused this time on the **Retail & Consumer Goods (RCG)** sector. Based on **260+ survey responses and insights from 3 industry experts**, the report uncovers how AI adoption is growing in intention — but still shallow in maturity. The question now is no longer *“should we adopt AI?”* but *“how do we scale it responsibly and turn AI into loyalty and growth?”*
