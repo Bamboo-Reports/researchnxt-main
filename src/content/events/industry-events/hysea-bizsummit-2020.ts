@@ -14,7 +14,7 @@ export const hyseaBizsummit2020: Event = {
   excerpt:
     "HYSEA's first business summit, closing with a panel on 10X marketing that Research NXT's CEO joined alongside Google, Deloitte Digital, L&T Infotech and Cigniti.",
 
-  image: "/events/hysea-bizsummit-2020.png",
+  image: "/events/hysea-bizsummit-2020.webp",
   imageAlt: "HYSEA BizSUMMIT 2020",
 
   body: [
@@ -26,7 +26,7 @@ export const hyseaBizsummit2020: Event = {
     title: "Hysea BizSummit 2020 Glimpse",
     images: [
       { src: "/events/hysea-bizsummit-2020/glimpse-1.jpeg", alt: "" },
-      { src: "/events/hysea-bizsummit-2020/glimpse-2.png", alt: "" },
+      { src: "/events/hysea-bizsummit-2020/glimpse-2.webp", alt: "" },
       { src: "/events/hysea-bizsummit-2020/glimpse-3.jpeg", alt: "" },
       { src: "/events/hysea-bizsummit-2020/glimpse-4.jpeg", alt: "" },
       { src: "/events/hysea-bizsummit-2020/glimpse-5.jpeg", alt: "" },
@@ -54,14 +54,14 @@ export const hyseaBizsummit2020: Event = {
       name: "Subhendu Pattnaik",
       role: "SVP & Global Head Marketing",
       company: "Cigniti Technologies",
-      image: "/events/speakers/industry-events/subhendu-pattnaik.png",
+      image: "/events/speakers/industry-events/subhendu-pattnaik.webp",
       linkedIn: "https://www.linkedin.com/in/subhendupattnaik/",
     },
     {
       name: "Satinder Juneja",
       role: "Head Corporate Marketing",
       company: "L&T Infotech Ltd.",
-      image: "/events/speakers/industry-events/satinder-juneja.png",
+      image: "/events/speakers/industry-events/satinder-juneja.webp",
       linkedIn: "https://www.linkedin.com/in/satinder11/",
     },
     {
@@ -75,7 +75,7 @@ export const hyseaBizsummit2020: Event = {
       name: "Santosh Abraham",
       role: "CEO",
       company: "Research NXT",
-      image: "/events/speakers/industry-events/santosh-abraham.png",
+      image: "/events/speakers/industry-events/santosh-abraham.webp",
       linkedIn: "https://www.linkedin.com/in/santoshabraham/",
     },
   ],

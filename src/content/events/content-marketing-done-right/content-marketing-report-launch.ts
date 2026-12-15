@@ -14,7 +14,7 @@ export const contentMarketingReportLaunch: Event = {
   excerpt:
     "Research NXT teamed up with NASSCOM as Associate Partner for MarTech Confluence 2019, and launched the Content Marketing Done Right report there.",
 
-  image: "/events/content-marketing-report-launch.png",
+  image: "/events/content-marketing-report-launch.webp",
   imageAlt:
     "Content Marketing Done Right report launch at NASSCOM MarTech Summit 2019",
 
@@ -30,7 +30,7 @@ export const contentMarketingReportLaunch: Event = {
       title: "Research NXT's report launch at NASSCOM MarTech 2019",
       videoId: "xXwLZXt3uRw",
       poster:
-        "/events/content-marketing-report-launch/session-report-launch.png",
+        "/events/content-marketing-report-launch/session-report-launch.webp",
     },
   ],
 

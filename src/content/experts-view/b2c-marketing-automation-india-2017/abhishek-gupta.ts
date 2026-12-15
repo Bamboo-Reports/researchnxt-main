@@ -18,7 +18,7 @@ export const abhishekGupta: ExpertInterview = {
     company: "Edelweiss Financial Services",
   },
 
-  thumbnail: "/experts/abhishek-gupta-b2c-mas.png",
+  thumbnail: "/experts/abhishek-gupta-b2c-mas.webp",
   thumbnailAlt:
     "Abhishek Gupta, Senior Vice President and Head of Marketing at Edelweiss Financial Services",
 

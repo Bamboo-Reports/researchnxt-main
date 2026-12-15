@@ -18,7 +18,7 @@ export const abhrajitDe: ExpertInterview = {
     company: "Genus Power Infrastructure",
   },
 
-  thumbnail: "/experts/abhrajit-de.png",
+  thumbnail: "/experts/abhrajit-de.webp",
   thumbnailAlt:
     "Abhrajit De, Senior Vice President and Head of Information Systems at Genus Power Infrastructure",
 

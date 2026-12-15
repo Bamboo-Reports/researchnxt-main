@@ -18,7 +18,7 @@ export const lijoMathew: ExpertInterview = {
     company: "The Indian Express",
   },
 
-  thumbnail: "/experts/lijo-mathew.png",
+  thumbnail: "/experts/lijo-mathew.webp",
   thumbnailAlt:
     "Lijo Mathew, Deputy Manager of Online Campaigns at The Indian Express",
 

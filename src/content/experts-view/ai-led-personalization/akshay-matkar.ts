@@ -18,7 +18,7 @@ export const akshayMatkar: ExpertInterview = {
     company: "Candere",
   },
 
-  thumbnail: "/experts/akshay-matkar-candere.png",
+  thumbnail: "/experts/akshay-matkar-candere.webp",
   thumbnailAlt: "Akshay Matkar, Head of Marketing at Candere",
 
   intro: [

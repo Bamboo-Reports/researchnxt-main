@@ -16,7 +16,7 @@ export const manufacturingLeaders: Insight = {
     "The manufacturing, automotive and energy edition: six in ten organisations use AI, one in ten have scaled it, and data silos are the reason for the gap.",
 
   thumbnail:
-    "/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale.png",
+    "/insights/implementors-guide-to-ai/manufacturing-automotive-energy-leaders-move-from-pilots-to-scale.webp",
   thumbnailAlt:
     "Implementor's Guide to AI, the manufacturing, automotive and energy edition",
 

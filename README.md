@@ -64,7 +64,7 @@ The rules that follow from this:
 - **Images follow the URL**: `public/insights/<project>/<article>.webp`.
   (`public/experts/` predates this and is flat, with a company suffix where two
   projects carry the same person.)
-- **Commit large images as WebP.** Run anything over about 500 KB through
+- **Commit large images as WebP.** Run any PNG over about 100 KB through
   `node scripts/convert-to-webp.mjs <file>` (quality 90, same pixel
   dimensions), point the reference at the `.webp`, and delete the original.
   Next.js resizes images when it serves them, so these files mostly cost repo

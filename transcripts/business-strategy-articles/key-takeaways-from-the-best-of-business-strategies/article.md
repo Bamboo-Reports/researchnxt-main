@@ -2,7 +2,7 @@
 
 - Source: [https://researchnxt.com/business-strategy/key-takeaways-from-the-best-of-business-strategies/](https://researchnxt.com/business-strategy/key-takeaways-from-the-best-of-business-strategies/)
 - Published: 2021-07-05
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Infographic: [infographic.png](./infographic.png)
 - Download form: Jotform 211602133570442
 

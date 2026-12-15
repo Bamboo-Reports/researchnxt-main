@@ -1,7 +1,7 @@
 # HDFC Bank’s digital transformation & customer experience journey amid the pandemic
 
 - Source: [https://researchnxt.com/experts-view/ravi-santhanam-cmo-hdfcbank-ai-led-personalization/](https://researchnxt.com/experts-view/ravi-santhanam-cmo-hdfcbank-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 *In this discussion, [Ravi Santhanam](https://www.linkedin.com/in/ravi-santhanam-089b065/), Chief Marketing Officer at [HDFC Bank](https://www.hdfcbank.com/) shared their approach to personalizing the customer experience, what it means for HDFC bank to be contextual and relevant in their customer interactions, and why the use of analytics and machine learning is critical for marketers today. Ravi also shared important insights into the consumer banking experience and the impact and response to the pandemic.*
 

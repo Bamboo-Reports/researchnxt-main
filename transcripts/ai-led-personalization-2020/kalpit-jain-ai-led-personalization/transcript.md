@@ -1,7 +1,7 @@
 # Kalpit Jain, on embracing contextual engagement and personalization at scale.
 
 - Source: [https://researchnxt.com/experts-view/kalpit-jain-ai-led-personalization/](https://researchnxt.com/experts-view/kalpit-jain-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, [Kalpit Jain](https://linkedin.com/in/kalpitjain), the Group CEO of [Netcore](http://netcore.co.in/), talks about how the marketing world has evolved to embrace contextual engagement and personalization significantly. He also mentions how this pandemic made businesses focus on investing in marketing technology tools to create better customer journey programs to retain their consumers.
 

@@ -18,7 +18,7 @@ export const sunilBarsaiyan: ExpertInterview = {
     company: "Amity University",
   },
 
-  thumbnail: "/experts/sunil-barsaiyan.png",
+  thumbnail: "/experts/sunil-barsaiyan.webp",
   thumbnailAlt:
     "Dr Sunil Barsaiyan, Associate Director of Digital Marketing at Amity University",
 

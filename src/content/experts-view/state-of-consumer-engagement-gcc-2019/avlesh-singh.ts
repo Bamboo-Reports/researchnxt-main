@@ -16,7 +16,7 @@ export const avleshSingh: ExpertInterview = {
     company: "WebEngage",
   },
 
-  thumbnail: "/experts/avlesh-singh.png",
+  thumbnail: "/experts/avlesh-singh.webp",
   thumbnailAlt: "Avlesh Singh, Co-founder and CEO of WebEngage",
 
   intro: [

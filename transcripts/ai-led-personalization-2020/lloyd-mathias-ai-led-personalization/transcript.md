@@ -1,7 +1,7 @@
 # Lloyd Mathias on the positive side of AI and the importance of data privacy
 
 - Source: [https://researchnxt.com/experts-view/lloyd-mathias-ai-led-personalization/](https://researchnxt.com/experts-view/lloyd-mathias-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, [Lloyd Mathias](https://linkedin.com/in/lloyd-mathias), Angel Investor, Business & Marketing Strategist, talks about his journey as a marketing leader across big-name brands, the significant change MarTech has brought to core marketing why marketers should safeguard and ethically use consumer data. Additionally, he discusses the advent and usage of AI in marketing and how marketers can now tweak every element of communication-based on consumer preferences.
 

@@ -14,7 +14,7 @@ export const theFourWavesOfAI: Insight = {
     "A whitepaper that breaks AI's evolution into four waves, from predictive analytics to autonomous agents, with a glossary of the terms leaders keep meeting.",
 
   thumbnail:
-    "/insights/implementors-guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders.png",
+    "/insights/implementors-guide-to-ai/the-four-waves-of-ai-a-ready-guide-for-business-leaders.webp",
   thumbnailAlt: "The Four Waves of AI, a practical guide for business leaders",
 
   jotformId: "251140437587458",

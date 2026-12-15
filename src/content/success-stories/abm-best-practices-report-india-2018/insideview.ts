@@ -58,7 +58,7 @@ export const insideview: SuccessStory = {
       role: "VP Marketing",
       company: "Zycus",
       image:
-        "/success-stories/abm-best-practices-report-india-2018/diptarup-chakraborti.png",
+        "/success-stories/abm-best-practices-report-india-2018/diptarup-chakraborti.webp",
       href: "/resources/experts-view/abm-best-practices-report-india-2018/diptarup-chakraborti",
     },
     {
@@ -68,7 +68,7 @@ export const insideview: SuccessStory = {
       role: "Head of Marketing",
       company: "LTI",
       image:
-        "/success-stories/abm-best-practices-report-india-2018/satinder-juneja.png",
+        "/success-stories/abm-best-practices-report-india-2018/satinder-juneja.webp",
       href: "/resources/experts-view/abm-best-practices-report-india-2018/satinder-juneja",
     },
   ],

@@ -1,7 +1,7 @@
 # How Seniority used data to achieve a 20% revenue share from private label products
 
 - Source: [https://researchnxt.com/experts-view/ayush-agarwal-seniority-rpg-ai-led-personalization/](https://researchnxt.com/experts-view/ayush-agarwal-seniority-rpg-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, [Ayush Agarwal](https://linkedin.com/in/agrawalayush) talks about the insights that led to the launch of [Seniority.in](http://www.seniority.in/) and the challenge of getting senior people to shop online and discover new products. Agarwal describes how Seniority makes use of advanced AI-driven tools to target specific ads to different buyers, and why personalization of the customer experience is key. We discuss how advanced analytics helps Seniority launch private label products as a key revenue strategy, and Agarwal also talks about their response to the COVID-19 disruption and its impact on the business.
 

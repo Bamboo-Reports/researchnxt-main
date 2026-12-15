@@ -18,7 +18,7 @@ export const itiMehrotra: ExpertInterview = {
     company: "5paisa Capital",
   },
 
-  thumbnail: "/experts/iti-mehrotra.png",
+  thumbnail: "/experts/iti-mehrotra.webp",
   thumbnailAlt:
     "Iti Mehrotra, Head of Marketing and Strategic Alliances at 5paisa Capital",
 

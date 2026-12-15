@@ -16,7 +16,7 @@ export const mollyKapoor: ExpertInterview = {
     company: "Birla Sun Life",
   },
 
-  thumbnail: "/experts/molly-kapoor.png",
+  thumbnail: "/experts/molly-kapoor.webp",
   thumbnailAlt: "Molly Kapoor, Head of Marketing at Birla Sun Life",
 
   intro: [

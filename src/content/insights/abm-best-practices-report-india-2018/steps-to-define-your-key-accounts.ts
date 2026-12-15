@@ -14,7 +14,7 @@ export const stepsToDefineYourKeyAccounts: Insight = {
     "All the customised content in the world will not deliver pipeline if you are focusing on the wrong account. How to compile a target list, and what to weigh while shortlisting.",
 
   thumbnail:
-    "/insights/abm-best-practices-report-india-2018/steps-to-define-your-key-accounts.png",
+    "/insights/abm-best-practices-report-india-2018/steps-to-define-your-key-accounts.webp",
   thumbnailAlt: "Steps to define your key target accounts",
 
   jotformId: "200772027851452",

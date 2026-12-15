@@ -18,7 +18,7 @@ export const tvNaarayan: ExpertInterview = {
     company: "PayPal India",
   },
 
-  thumbnail: "/experts/tv-naarayan.png",
+  thumbnail: "/experts/tv-naarayan.webp",
   thumbnailAlt: "TV Naarayan, Head of Marketing at PayPal India",
 
   intro: [

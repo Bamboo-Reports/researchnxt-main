@@ -14,7 +14,7 @@ export const howToImplementAKillerOmniChannelMarketingStrategy: Insight = {
     "For a consumer, shopping is one experience regardless of channel. Building a unified message across every channel, and the factors that decide whether it works.",
 
   thumbnail:
-    "/insights/content-marketing-done-right/how-to-implement-a-killer-omni-channel-marketing-strategy.png",
+    "/insights/content-marketing-done-right/how-to-implement-a-killer-omni-channel-marketing-strategy.webp",
   thumbnailAlt: "How to implement a killer omni-channel marketing strategy",
 
   jotformId: "200772027851452",

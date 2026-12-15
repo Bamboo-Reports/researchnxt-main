@@ -1,7 +1,7 @@
 # Implementer’s Guide to AI: Manufacturing, Automotive & Energy Leaders Move from Pilots to Scale
 
 - Source: [https://researchnxt.com/guide-to-ai/implementers-guide-to-ai-manufacturing-automotive-energy-leaders-move-from-pilots-to-scale/](https://researchnxt.com/guide-to-ai/implementers-guide-to-ai-manufacturing-automotive-energy-leaders-move-from-pilots-to-scale/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 - Download form: Jotform 253070747406456
 
 **ResearchNXT**, in partnership with **Salesforce**, has released the latest edition of the *Implementer’s Guide to AI*, focused on **Manufacturing, Automotive, and Energy enterprises**. Based on insights from **400+ survey responses and 5 expert interviews**, the report explores how AI adoption is shifting from experimentation to scaled execution — and what’s still holding transformation back.

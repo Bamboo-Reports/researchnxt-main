@@ -18,7 +18,7 @@ export const aiIsTheFutureAndTheFutureIsNow: Insight = {
     "A preview of the Implementor's Guide to AI, and of where Indian businesses stand on adoption, ethics and readiness.",
 
   thumbnail:
-    "/insights/implementors-guide-to-ai/ai-is-the-future-and-the-future-is-now.png",
+    "/insights/implementors-guide-to-ai/ai-is-the-future-and-the-future-is-now.webp",
   thumbnailAlt: "Implementor's Guide to AI, a preview of the handbook",
 
   jotformId: "252512579059463",

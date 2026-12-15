@@ -18,7 +18,7 @@ export const karthikAnantharaman: ExpertInterview = {
     company: "Apollo Hospitals",
   },
 
-  thumbnail: "/experts/karthik-anantharaman.png",
+  thumbnail: "/experts/karthik-anantharaman.webp",
   thumbnailAlt:
     "Dr. Karthik Anantharaman, Vice President of International Sales & Marketing at Apollo Hospitals",
 

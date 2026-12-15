@@ -18,7 +18,7 @@ export const akshayMatkar: ExpertInterview = {
     company: "Pressto",
   },
 
-  thumbnail: "/experts/akshay-matkar.png",
+  thumbnail: "/experts/akshay-matkar.webp",
   thumbnailAlt: "Akshay Matkar, Chief Growth Officer at Pressto",
 
   intro: [

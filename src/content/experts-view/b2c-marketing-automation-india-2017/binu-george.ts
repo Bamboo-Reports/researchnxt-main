@@ -16,7 +16,7 @@ export const binuGeorge: ExpertInterview = {
     company: "Asianet Cable Services",
   },
 
-  thumbnail: "/experts/binu-george.png",
+  thumbnail: "/experts/binu-george.webp",
   thumbnailAlt: "Binu George, Executive Vice President at Asianet Cable Services",
 
   intro: [

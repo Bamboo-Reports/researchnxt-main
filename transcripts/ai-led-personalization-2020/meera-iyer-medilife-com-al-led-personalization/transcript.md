@@ -1,7 +1,7 @@
 # Meera Iyer on harnessing the power of AI to boost cross-selling at Medlife.com
 
 - Source: [https://researchnxt.com/experts-view/meera-iyer-medilife-com-al-led-personalization/](https://researchnxt.com/experts-view/meera-iyer-medilife-com-al-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, [Meera Iyer](https://www.linkedin.com/in/meeraiyer/), the CMO of [Medlife.com](https://www.medlife.com/), talks about her journey and use case with AI in marketing over the last 15 years. She also shares how Medlife has been enabling the senior citizens in their buying journey and the various initiatives she and her team at Medlife have initiated to approach the healthcare scene holistically.
 

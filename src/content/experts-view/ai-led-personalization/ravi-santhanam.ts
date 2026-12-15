@@ -18,7 +18,7 @@ export const raviSanthanam: ExpertInterview = {
     company: "HDFC Bank",
   },
 
-  thumbnail: "/experts/ravi-santhanam.png",
+  thumbnail: "/experts/ravi-santhanam.webp",
   thumbnailAlt: "Ravi Santhanam, Chief Marketing Officer at HDFC Bank",
 
   intro: [

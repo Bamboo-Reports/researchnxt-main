@@ -18,7 +18,7 @@ export const devangMehta: ExpertInterview = {
     company: "Blue Star Diamonds",
   },
 
-  thumbnail: "/experts/devang-mehta.png",
+  thumbnail: "/experts/devang-mehta.webp",
   thumbnailAlt: "Devang Mehta, Chief Information Officer at Blue Star Diamonds",
 
   intro: [

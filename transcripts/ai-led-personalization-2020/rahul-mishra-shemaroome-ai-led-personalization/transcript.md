@@ -1,7 +1,7 @@
 # How ShemarooME is carving its identity in the crowded OTT space
 
 - Source: [https://researchnxt.com/experts-view/rahul-mishra-shemaroome-ai-led-personalization/](https://researchnxt.com/experts-view/rahul-mishra-shemaroome-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 [Rahul Mishra](https://linkedin.com/in/rahulmishra), Head of Marketing & Communications at [ShemarooME](https://www.shemaroome.com/) part of Shemaroo Entertainment, speaks to Research NXT about marketing in the OTT streaming media space. We discussed the shift in terms of customer experience and personalization and the impact of technology on marketers. Rahul explains Shemaroo’s go to market strategy for its OTT platform ShemarooMe. He discusses the importance of using technology to make customers experience better and talks about the need to develop a brand association in a battle for customer attention. He also shares how Shemaroo has tried to develop deeper relationships and be empathetic to customer needs amid a surge in usage, due to the lockdown.
 

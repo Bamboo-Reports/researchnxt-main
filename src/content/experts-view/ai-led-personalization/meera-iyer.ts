@@ -18,7 +18,7 @@ export const meeraIyer: ExpertInterview = {
     company: "Medlife.com",
   },
 
-  thumbnail: "/experts/meera-iyer-medlife.png",
+  thumbnail: "/experts/meera-iyer-medlife.webp",
   thumbnailAlt: "Meera Iyer, Chief Marketing Officer of Medlife.com",
 
   intro: [

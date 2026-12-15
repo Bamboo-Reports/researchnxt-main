@@ -17,7 +17,7 @@ export const nasscomTechnologyLeadershipForum2019: Event = {
   excerpt:
     "NASSCOM's flagship three-day forum on the business of tech, with more than 1,700 delegates, where Research NXT was an Ecosystem Partner.",
 
-  image: "/events/nasscom-technology-leadership-forum-2019.png",
+  image: "/events/nasscom-technology-leadership-forum-2019.webp",
   imageAlt: "Research NXT at NASSCOM Technology & Leadership Forum 2019",
 
   body: [

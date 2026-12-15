@@ -18,7 +18,7 @@ export const riteshBhatnagar: ExpertInterview = {
     company: "U2opia Mobile / Woo",
   },
 
-  thumbnail: "/experts/ritesh-bhatnagar.png",
+  thumbnail: "/experts/ritesh-bhatnagar.webp",
   thumbnailAlt:
     "Ritesh Bhatnagar, Chief Marketing Officer at U2opia Mobile and Woo",
 

@@ -1,7 +1,7 @@
 # leveraging the cloud to empower the mobile workforce culture in the new normal.
 
 - Source: [https://researchnxt.com/cloud-computing/arup-choudhury-thoughts-on-cloud-computing/](https://researchnxt.com/cloud-computing/arup-choudhury-thoughts-on-cloud-computing/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Arup Choudhury, CIO at Eveready Industries India Limited talks to us about leveraging cloud technologies for both the frontend and the backend workforce. He also gives us valuable insights into how businesses in the manufacturing sector should go about while trying to transition to a cloud environment to ensure critical success factors.
 

@@ -1,7 +1,7 @@
 # Ritesh Bhatnagar on building a secure online community with AI & ML
 
 - Source: [https://researchnxt.com/experts-view/ritesh-bhatnagar-utopia-mobile-woo-al-led-personalization/](https://researchnxt.com/experts-view/ritesh-bhatnagar-utopia-mobile-woo-al-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, Ritesh Bhatnagar, the Chief Marketing Officer at U2opia Mobile/WOO and Business Head Content and Ad-Tech platform talks about his journey from being an advertiser to a salesperson to currently being a new age marketer and P&L owner.
 

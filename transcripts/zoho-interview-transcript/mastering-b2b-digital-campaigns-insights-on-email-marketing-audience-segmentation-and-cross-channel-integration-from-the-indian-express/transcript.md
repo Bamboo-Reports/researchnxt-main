@@ -1,7 +1,7 @@
 # Mastering B2B Digital Campaigns: Insights on Email Marketing, Audience Segmentation, and Cross-Channel Integration from The Indian Express
 
 - Source: [https://researchnxt.com/campaign-management/mastering-b2b-digital-campaigns-insights-on-email-marketing-audience-segmentation-and-cross-channel-integration-from-the-indian-express/](https://researchnxt.com/campaign-management/mastering-b2b-digital-campaigns-insights-on-email-marketing-audience-segmentation-and-cross-channel-integration-from-the-indian-express/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Lijo Mathew, Deputy manager of Online Campaigns at The Indian Express, discusses his journey in marketing with a background in business development and digital marketing, gaining experience through various roles in different industries. His career has spanned business development, marketing research, demand generation, and now online campaign management at The Indian Express.
 

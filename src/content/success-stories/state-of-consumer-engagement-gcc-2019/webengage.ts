@@ -52,7 +52,7 @@ export const webengage: SuccessStory = {
       role: "Lead eCommerce Product Owner",
       company: "eXtra (United Electronics Co.)",
       image:
-        "/success-stories/state-of-consumer-engagement-gcc-2019/shahin-riaz.png",
+        "/success-stories/state-of-consumer-engagement-gcc-2019/shahin-riaz.webp",
     },
     {
       quote:
@@ -61,7 +61,7 @@ export const webengage: SuccessStory = {
       role: "Group CRM Lead, eCommerce",
       company: "M. H. Alshaya Co.",
       image:
-        "/success-stories/state-of-consumer-engagement-gcc-2019/devam-saxena.png",
+        "/success-stories/state-of-consumer-engagement-gcc-2019/devam-saxena.webp",
     },
   ],
 

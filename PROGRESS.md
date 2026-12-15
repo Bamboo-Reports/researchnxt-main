@@ -21,10 +21,18 @@ Done:
   across folders (`experts/` vs `voices/`). Smaller PNGs that share a name
   with a converted one keep `.png`, correctly. Every changed line differs only
   in its extension. `PROGRESS.md` was left as a historical log.
+- Second batch, same method: the 134 remaining PNGs over 100 KB, minus 3
+  transcript graphics where WebP saved 8% or less or grew the file (two
+  `business-strategy-articles` infographics and the
+  `the-new-normal-accelerate-india-incs-need-for-cloud-computing` thumbnail),
+  which stay PNG. 131 files went from about 34 MB to under 10 MB, with 185
+  references in 92 files rewritten. Tracked files are now 120 MB. What is
+  left: 213 small PNGs (6 MB, mostly logos), 109 JPGs (15 MB, kept because
+  re-encoding a lossy format gains little), and SVG/SVGZ vectors.
 - `src/app/solutions/[slug]/page.tsx`: the one dynamically built path,
   `/hero-backgrounds/${slug}.png`, now ends `.webp`. The whole
   `hero-backgrounds/` folder was converted (all over 500 KB).
-- Verified: lint clean, build passes (183 pages), all 364 local image paths
+- Verified after each batch: lint clean, build passes (183 pages), all 364 local image paths
   in the built pages exist, and no image link in the static report
   html/css or the transcript markdown that worked on main is broken now.
 
@@ -37,7 +45,8 @@ Open items:
   personalization report (`public/resources/reports-whitepapers/
   ai-led-personalization/report/`) links 126 `.svg` files that exist only as
   `.svgz`, plus 29 raster links that were already broken on main.
-- Not yet done: moving `transcripts/` (now smaller) out of the repo, deleting
+- Not yet done: pushing the branch and opening its PR, moving
+  `transcripts/` (now smaller) out of the repo, deleting
   likely unused images (`public/solutions/*-banner.webp`, `public/hero2.jpg`,
   `public/resources/banners/experts-view-interview.webp`), and the history
   rewrite to shrink `.git`.

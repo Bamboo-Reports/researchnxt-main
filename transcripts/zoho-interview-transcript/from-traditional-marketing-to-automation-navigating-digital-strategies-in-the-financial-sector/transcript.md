@@ -1,7 +1,7 @@
 # From Traditional Marketing to Automation: Navigating Digital Strategies in the Financial Sector
 
 - Source: [https://researchnxt.com/campaign-management/from-traditional-marketing-to-automation-navigating-digital-strategies-in-the-financial-sector/](https://researchnxt.com/campaign-management/from-traditional-marketing-to-automation-navigating-digital-strategies-in-the-financial-sector/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview with Research NXT, Anand Mohan, Marketing Manager at Laxmi India Finance, offers insights into his professional journey, highlighting how personal experiences shaped a career in digital marketing. The conversation delves into strategies used for customer acquisition, engagement, and compliance, emphasising the role of automation and personalisation in improving customer experiences.
 

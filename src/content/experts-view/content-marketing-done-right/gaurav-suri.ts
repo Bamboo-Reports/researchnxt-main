@@ -16,7 +16,7 @@ export const gauravSuri: ExpertInterview = {
     company: "UTI Mutual Fund",
   },
 
-  thumbnail: "/experts/gaurav-suri-uti.png",
+  thumbnail: "/experts/gaurav-suri-uti.webp",
   thumbnailAlt: "Gaurav Suri, Head of Marketing at UTI Mutual Fund",
 
   intro: [

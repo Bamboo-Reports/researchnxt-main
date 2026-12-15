@@ -1,7 +1,7 @@
 # How the use of AI and ML led 5paisa.com to become a 100% digital platform, with 3X improvement in customer acquisition
 
 - Source: [https://researchnxt.com/experts-view/iti-mehrotra-5paisa-com-ai-led-personalization/](https://researchnxt.com/experts-view/iti-mehrotra-5paisa-com-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this [Research NXT](https://researchnxt.com/) Interview, [Iti Mehrotra](https://linkedin.com/in/itimehrotra), the Head of Marketing and Strategic Alliances at [5paisa Capital Ltd (5paisa.com)](https://www.5paisa.com/)[,](https://www.5paisa.com/) discusses how they used AI and ML to become a 100% digital platform with no branch or RM network, and achieved a massive scale in such a short period.
 

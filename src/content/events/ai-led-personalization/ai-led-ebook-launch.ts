@@ -49,7 +49,7 @@ export const aiLedEbookLaunch: Event = {
   reportBand: {
     title: "AI Led Personalization",
     subtitle: "Strategy & Trends Report, India 2020",
-    artwork: "/covers/ai-led-personalization-hero.png",
+    artwork: "/covers/ai-led-personalization-hero.webp",
     artworkAlt:
       "The AI Led Personalization Strategy and Trends Report, India 2020, on a tablet",
     /* The same four facts the source states, in its own words. */

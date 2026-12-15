@@ -1,7 +1,7 @@
 # Personalisation Beyond the Basics: How Kotak Life Engages Customers
 
 - Source: [https://researchnxt.com/campaign-management/personalisation-beyond-the-basics-how-kotak-life-engages-customers/](https://researchnxt.com/campaign-management/personalisation-beyond-the-basics-how-kotak-life-engages-customers/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this interview, Prasad Pimple, Executive Vice President & Head of Digital Business Unit at Kotak Life, highlights his professional journey and strategies as a digital marketing leader at Kotak Life, focusing on the approach to digital transformation, personalisation, and multi-channel marketing in the insurance industry. He also explores how AI, automation, and CRM systems drive customer engagement and campaign optimisation.
 

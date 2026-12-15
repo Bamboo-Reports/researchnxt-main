@@ -18,7 +18,7 @@ export const rohitSrivastav: ExpertInterview = {
     company: "Netcore Solutions",
   },
 
-  thumbnail: "/experts/rohit-srivastav-netcore.png",
+  thumbnail: "/experts/rohit-srivastav-netcore.webp",
   thumbnailAlt: "Rohit Srivastav, Head of Growth at Netcore Solutions",
 
   intro: [

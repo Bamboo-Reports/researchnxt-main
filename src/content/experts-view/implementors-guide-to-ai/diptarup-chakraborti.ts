@@ -18,7 +18,7 @@ export const diptarupChakraborti: ExpertInterview = {
     company: "MoveInSync",
   },
 
-  thumbnail: "/experts/diptarup-chakraborti.png",
+  thumbnail: "/experts/diptarup-chakraborti.webp",
   thumbnailAlt: "Diptarup Chakraborti, Chief Marketing Officer at MoveInSync",
 
   intro: [

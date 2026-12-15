@@ -14,7 +14,7 @@ export const keyTakeawaysBusinessStrategies: Insight = {
     "The five takeaways from the Southeast Asia guide, from AI and digital transformation through to data-driven marketing.",
 
   thumbnail:
-    "/insights/south-east-asia-response-guide/key-takeaways-business-strategies.png",
+    "/insights/south-east-asia-response-guide/key-takeaways-business-strategies.webp",
   thumbnailAlt:
     "Top 5 takeaways from The Best of Business Strategies for Southeast Asia in the New Normal guide",
 

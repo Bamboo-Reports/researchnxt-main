@@ -18,7 +18,7 @@ export const arupChoudhury: ExpertInterview = {
     company: "Eveready Industries India",
   },
 
-  thumbnail: "/experts/arup-choudhury.png",
+  thumbnail: "/experts/arup-choudhury.webp",
   thumbnailAlt:
     "Arup Choudhury, Chief Information Officer at Eveready Industries India",
 

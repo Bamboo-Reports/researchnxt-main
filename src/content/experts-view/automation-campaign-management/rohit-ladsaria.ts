@@ -18,7 +18,7 @@ export const rohitLadsaria: ExpertInterview = {
     company: "ACS Infotech",
   },
 
-  thumbnail: "/experts/rohit-ladsaria.png",
+  thumbnail: "/experts/rohit-ladsaria.webp",
   thumbnailAlt: "Rohit Ladsaria, Software Product Manager at ACS Infotech",
 
   intro: [

@@ -1,7 +1,7 @@
 # Rohit Srivastav on maintaining a delicate balance between marketing science and art for business growth
 
 - Source: [https://researchnxt.com/experts-view/rohit-srivastav-netcore-ai-led-personalization/](https://researchnxt.com/experts-view/rohit-srivastav-netcore-ai-led-personalization/)
-- Thumbnail: [thumbnail.png](./thumbnail.png)
+- Thumbnail: [thumbnail.webp](./thumbnail.webp)
 
 In this Research NXT Interview, [Rohit Srivastav,](http://inkedin.com/in/rohitsrivastav) the Head of Growth at [Netcore Solutions](http://netcore.co.in/), talks about his observations on the evolution of online-first brands’ digital journeys. He also mentions how this pandemic expediated the digital route for brands and the importance of maintaining the delicate balance between marketing science and art.
 
