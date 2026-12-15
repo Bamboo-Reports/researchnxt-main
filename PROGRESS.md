@@ -2,7 +2,51 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
+
+## Vulnerable dependencies patched, 2026-12-15
+
+Branch `chore/patch-vulnerable-deps`. Fixes every package in the Hostinger
+scan summarised below:
+
+- `next` and `eslint-config-next`: `^16.3.3` became `~16.4.6`. The tilde is
+  deliberate: a caret resolved to 16.5.1, a minor release we have not tested
+  on the Hostinger build host, so this stays on the 16.4 patch line. 16.4.6
+  covers every Next.js advisory in the scan (highest fix needed: 16.4.5).
+- `npm audit fix` updated the transitive packages: sharp 0.35.6,
+  source-map-js 1.3.0, cross-spawn 7.1.2, zod 4.6.7, brace-expansion 1.1.22
+  and 5.1.4, minimatch 11.0.13 (plus 3.1.5 elsewhere in the tree).
+- `npm update flatted js-yaml`: flatted 3.6.1, js-yaml 4.3.3. npm audit did
+  not flag these, but Hostinger's scanner does; both stay within their
+  parents' existing ranges.
+
+Verified: `npm audit` reports 0 vulnerabilities, `npm run lint` is clean, and
+`npm run build` passes on Next.js 16.4.6 (webpack, 183 static pages).
+Remaining: push, open the PR, merge, redeploy on Hostinger, then rescan in
+hPanel to confirm the count drops to 0. npm also warns that the
+`unrs-resolver` postinstall script is not covered by allowScripts. That
+warning is unrelated to this change and lint works without the script.
+
+### Hostinger vulnerability scan, 2026-12-15
+
+The hPanel Node.js vulnerability scan (2026-12-14 17:31) flags 35 issues
+(4 critical, 13 high, 17 moderate, 1 unknown), all "Requires manual patching". What ships at runtime:
+
+- `next` 16.3.4 (direct dependency, `^16.3.3`): 3 critical RCEs (use cache
+  typed arrays, Image Optimization with SVG, next/og), 1 high (Server Actions
+  DoS) and 14 moderate (cache poisoning and leaks, Image Optimization SSRF,
+  HttpOnly cookie exposure). All are fixed by **16.4.5**.
+- `sharp` 0.35.4 (optional dep of next, image optimization): high, librsvg.
+  Fix 0.35.5.
+- `source-map-js` 1.2.1 (via next's postcss): high DoS. Fix 1.2.2.
+
+Dev and lint only (all marked `"dev": true` in the lockfile): cross-spawn 7.0.6
+(1 critical, 2 high, Windows only), js-yaml, flatted (3 issues), zod (from
+eslint-plugin-react-hooks), brace-expansion 1.1.18 and 5.0.9 (6 issues),
+minimatch 10.2.5 (2 moderate; fix is the 11.x major).
+
+Nothing in this scan is patched on the live site until the branch above is
+deployed.
 
 ## Prospect Database retired as a solution, 2026-12-14
 
