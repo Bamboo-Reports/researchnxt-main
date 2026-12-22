@@ -117,11 +117,19 @@
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* Read by script (SeasonalSnowfall paints a canvas), so `static` keeps it in the
+   build even though no utility class uses it. Paler than the brand blue, so a
+   flake drifting over text doesn't read as a stray full stop. */
+@theme static {
+  --color-snow: #b5d6ee;
+}
+
 /* Semantic stacking order. Never arbitrary values like 999. */
 :root {
   --z-raised: 10;
   --z-dropdown: 30;
   --z-sticky: 40;
+  --z-snow: 45;
   --z-sheet: 60;
   --z-skip: 70;
 }

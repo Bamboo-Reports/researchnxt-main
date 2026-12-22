@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
 import { Footer } from "@/components/layout/footer";
 import { MotionPreference } from "@/components/motion/motion-preference";
+import { SeasonalSnowfall } from "@/components/motion/seasonal-snowfall";
 import { Navbar } from "@/components/layout/navbar";
 import { site } from "@/config/site";
 import "./globals.css";
@@ -104,6 +105,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
+        <SeasonalSnowfall />
       </body>
     </html>
   );
