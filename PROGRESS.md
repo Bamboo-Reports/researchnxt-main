@@ -2,7 +2,25 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-12-15
+Last updated: 2026-12-22
+
+## Seasonal snowfall, 2026-12-22
+
+Ported from bamboo-reports-web (branch `feat/seasonal-snowfall`, not merged
+there as of its local main). On branch `feat/seasonal-snowfall` here.
+
+- `src/components/motion/seasonal-snowfall.tsx`, mounted in the root layout:
+  light snow on every page from 20 to 31 December, decided by the visitor's
+  browser date. Off for reduced motion, ignores the pointer, sits above the
+  sticky bars and below the mobile menu (`--z-snow: 45`). Same flake settings
+  and colour as Bamboo Reports; the colour is the `--color-snow` token.
+- `react-snowfall` ^2.4.0 added to `package.json`. The lockfile entries (it and
+  `react-fast-compare`) were copied from the Bamboo Reports lockfile.
+- Verified 2026-12-22: `npm install` done, lint clean, `npm run build` passes,
+  and the homepage on the dev server shows moving flakes with no console
+  errors. Reduced motion, phone widths and the mobile menu were not checked.
+- Remaining: merge the PR, then upload a new zip to Hostinger. For it to show this
+  season that has to happen before 31 December.
 
 ## Image weight: large PNGs converted to WebP, 2026-12-15
 

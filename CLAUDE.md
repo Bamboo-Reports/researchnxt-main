@@ -64,8 +64,8 @@ library.
 - **Nav and site identity live in `src/config/`** — `nav.ts` and `site.ts` are
   the single source of truth for the navbar, footer, address and socials.
 - **Server components by default.** The navbar, the two forms, the form anchor
-  bar (`FormAnchorBar`), the two motion
-  components (`Reveal`, `FigureValue`), the two scrolling rails
+  bar (`FormAnchorBar`), the three motion
+  components (`Reveal`, `FigureValue`, `SeasonalSnowfall`), the two scrolling rails
   (`QuoteCarousel`, `ReportCardRail`), the three hero components
   (`HeroQuestions`, `HeroIntro`, `HeroField`) and `VideoEmbed`, which keeps a
   YouTube recording a poster until it is clicked, are the only client
