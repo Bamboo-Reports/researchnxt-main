@@ -32,7 +32,7 @@ import { og } from "@/lib/og";
  * Landing page template for a single report, mirroring the structure of the
  * live WordPress microsites: hero with the cover and the download form,
  * description, chapters, quick reads, expert insights by AI maturity stage,
- * sponsor credits. Every report in `content/resources.ts` gets its own page
+ * sponsor credits. Every report in `content/resources/` gets its own page
  * here; only the data differs.
  *
  * The page runs on `tight` bands throughout rather than the site's `default`
