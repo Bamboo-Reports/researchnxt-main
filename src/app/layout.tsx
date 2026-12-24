@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
+import { CookieBanner } from "@/components/consent/cookie-banner";
 import { Footer } from "@/components/layout/footer";
 import { MotionPreference } from "@/components/motion/motion-preference";
 import { SeasonalSnowfall } from "@/components/motion/seasonal-snowfall";
@@ -106,6 +107,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <SeasonalSnowfall />
+        <CookieBanner />
       </body>
     </html>
   );

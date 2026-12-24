@@ -11,10 +11,17 @@ Entries before December 2026 are in `docs/progress-archive.md`.
 On branch `feat/privacy-and-site-basics`, from main after PR #18. Not merged or
 deployed.
 
-- No cookie banner, on user direction: the site sets no cookies and has no
-  tracking. To keep that true, the LinkedIn post (marketing automation
-  roundtable) and the two SlideShare decks (HYSEA 2020, content marketing
-  launch) now load on click through `src/components/media/embed-gate.tsx`.
+- Google Analytics is back, on user direction, behind an Accept/Reject banner
+  (`src/components/consent/`, `src/lib/consent.ts`,
+  `src/lib/google-analytics.ts`, `src/config/analytics.ts`). Property
+  "researchnxt.com - GA4" (G-DKGKDF0VHH), which had received nothing since about
+  10 September 2026. Nothing is requested from Google before Accept, and it runs
+  only on the host researchnxt.com. The answer is kept in localStorage for 12
+  months; "Cookie settings" in the footer reopens the banner, and rejecting
+  there removes the `_ga` cookies. Advertising uses are always refused.
+- The LinkedIn post (marketing automation roundtable) and the two SlideShare
+  decks (HYSEA 2020, content marketing launch) load on click through
+  `src/components/media/embed-gate.tsx`.
 - The contact and application forms carry a line with their purpose and a link
   to the policy (`privacy-note.tsx`).
 - `next.config.mjs`: security headers on every response, `X-Powered-By` off, and
@@ -25,15 +32,22 @@ deployed.
   form fields, job applications, services used and cookies. The effective date
   should be the day it goes live. It gives no retention period, and any other
   tool that receives the form data still has to be named.
-- Google Analytics: property "researchnxt.com - GA4" (G-DKGKDF0VHH) exists but
-  has received nothing since about 10 September 2026; this site never carried
-  its tag. Not added. It would need a consent banner first.
+- Open, in the GA admin: the property's public tag config has automatic
+  collection of user-provided data (email, phone, address from forms) switched
+  on. The policy does not cover it, so it should be switched off there before
+  this deploys. Google Signals is also on there, but the site's tag refuses it.
 - researchnxt.com already serves this Next.js site, on an older build that still
   has the Jotform iframes, whose captchas have been removed. Deploying main
   fixes that.
-- Verified: lint clean. Not run: a build, or a check of the headers, redirect,
-  embeds and forms in a browser. After deploying, check that www redirects once
-  and does not loop.
+- Verified: lint and `npm run build` pass. On a local production server: the
+  headers, the www redirect (the apex host does not redirect), both icons, the
+  LinkedIn embed after a click, no SlideShare request before one, the contact
+  form's note, and the banner's reject, accept, reopen and withdraw paths, on
+  desktop and at phone width.
+- Not verified: real data arriving in GA, which only the live host can show. No
+  form was submitted. After deploying, accept the banner and check GA's Realtime
+  report, moving between pages to see each one counted, and check that www
+  redirects once and does not loop.
 
 ## Repository tidy-up, 2026-12-24
 

@@ -1,3 +1,4 @@
+import { CookieSettingsButton } from "@/components/consent/cookie-settings-button";
 import { Container } from "@/components/ui/container";
 import { RemixIcon } from "@/components/ui/remix-icon";
 import { footerNav, legalNav } from "@/config/nav";
@@ -100,6 +101,9 @@ export function Footer() {
                 />
               </li>
             ))}
+            <li>
+              <CookieSettingsButton className="cursor-pointer transition-colors duration-200 hover:text-ink" />
+            </li>
           </ul>
         </div>
       </Container>

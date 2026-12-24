@@ -102,6 +102,7 @@ export const privacyPolicy: LegalDocument = {
       ],
       list: [
         "Jotform: Receives and stores what you submit through our contact, job application and report download forms, including any files you attach.",
+        "Google Analytics: Counts visits and shows us which pages are used, only if you accept analytics cookies.",
         "YouTube and Wistia: Host the videos on our website.",
         "LinkedIn and SlideShare: Host some of the posts and presentations shown on our event pages.",
         "Bamboo Reports: Our sister website, which delivers many of our report downloads.",
@@ -110,9 +111,10 @@ export const privacyPolicy: LegalDocument = {
     {
       heading: "Cookies",
       paragraphs: [
-        "Cookies are small files placed on your device. Our website does not set cookies of its own, and we do not use analytics or advertising cookies.",
+        "Cookies are small files placed on your device. We use Google Analytics cookies (named _ga and _ga_ followed by an ID) to count visits and see which pages are useful. They are set only if you accept them in our cookie banner, and they last for up to 12 months after your last visit. We do not use advertising cookies.",
+        "Your answer to the banner is saved in your browser for 12 months. You can change it at any time through Cookie settings at the bottom of every page. If you reject or withdraw, Google Analytics does not run and its cookies are removed.",
         "Videos, posts and presentations hosted by other companies load only when you choose to view them. When you do, or when you submit a form, the company providing that service may set its own cookies under its own policy.",
-        "You can block or delete cookies in your browser settings. If we start using cookies ourselves, we will update this policy and ask for your consent where the law requires it.",
+        "You can also block or delete cookies in your browser settings. Our website works without them.",
       ],
     },
     {
