@@ -17,7 +17,7 @@ export const combineYourSocialMediaAndContentMarketing: Insight = {
     "/insights/content-marketing-done-right/combine-your-social-media-and-content-marketing.jpg",
   thumbnailAlt: "Combining social media and content marketing",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "Private communication mediums have come a long way since the origin of smoke signals and pigeon mail, but the essential value has persisted as the same: human connection. Fast forward a few decades and human connection has become so effortlessly obtainable through social media channels that it is practically intolerable to go a few hours without a new blog, tweet or post.",

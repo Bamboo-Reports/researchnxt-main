@@ -23,7 +23,7 @@ export const artificialIntelligenceIn2020: Insight = {
     "/insights/ai-led-personalization/artificial-intelligence-what-can-business-professionals-expect-in-2020.jpg",
   thumbnailAlt: "Artificial intelligence in 2020",
 
-  jotformId: "200772027851452",
+  jotformId: "200151888635458",
 
   body: [
     "There is no doubt that artificial intelligence is the future of the world, and it will eventually seep into our lives in all sorts of ways. AI will drive the economy of tomorrow, and if properly harnessed it can generate enormous prosperity for humanity and take us all to the next level. In short, AI is being used to create an upgraded world.",

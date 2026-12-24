@@ -5,6 +5,8 @@ export const site = {
   description:
     "Research NXT offers custom engagement solutions based on high-quality research to business and marketing leaders.",
   email: "enquiry@researchnxt.com",
+  /** Job applications and questions about roles. */
+  careersEmail: "hr@researchnxt.com",
   address: {
     lines: [
       "91 Springboard Sky Loft, Creaticity Mall",

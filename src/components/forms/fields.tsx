@@ -15,13 +15,14 @@ const control =
   /* Mouse focus keeps the quiet accent underline; keyboard focus keeps the
      global ring on top of it rather than suppressing it, so the only control
      on the site does not have the weakest focus treatment. */
-  "hover:border-ink-muted focus:border-accent focus:shadow-[inset_0_-1px_0_0_var(--color-accent)]";
+  "aria-invalid:border-danger hover:border-ink-muted focus:border-accent focus:shadow-[inset_0_-1px_0_0_var(--color-accent)]";
 
 export function Field({
   label,
   htmlFor,
   required,
   hint,
+  error,
   className,
   children,
 }: {
@@ -29,6 +30,9 @@ export function Field({
   htmlFor: string;
   required?: boolean;
   hint?: string;
+  /** Replaces the hint. Point the control's `aria-describedby` at
+      `${htmlFor}-error`, or `${htmlFor}-hint` for the hint. */
+  error?: string;
   className?: string;
   children: React.ReactNode;
 }) {
@@ -43,7 +47,15 @@ export function Field({
         ) : null}
       </label>
       {children}
-      {hint ? <p className="text-xs text-ink-muted">{hint}</p> : null}
+      {error ? (
+        <p id={`${htmlFor}-error`} className="text-sm text-danger">
+          {error}
+        </p>
+      ) : hint ? (
+        <p id={`${htmlFor}-hint`} className="text-xs text-ink-muted">
+          {hint}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -87,5 +99,97 @@ export function Checkbox({
       />
       <span>{label}</span>
     </label>
+  );
+}
+
+/** Attachments. `types` are bare extensions, such as "pdf". */
+export function FileInput({
+  types,
+  className,
+  ...props
+}: Omit<React.ComponentProps<"input">, "type" | "accept"> & { types: readonly string[] }) {
+  return (
+    <input
+      type="file"
+      accept={types.map((type) => `.${type}`).join(",")}
+      className={cn(
+        "w-full cursor-pointer py-1.5 text-sm text-ink-soft file:mr-4 file:h-11 file:cursor-pointer file:rounded-full file:border file:border-solid file:border-line-strong file:bg-transparent file:px-5 file:text-sm file:font-semibold file:text-ink hover:file:border-ink",
+        className,
+      )}
+      {...props}
+    />
+  );
+}
+
+/** One choice from a short list, all options visible. */
+export function RadioGroup({
+  id,
+  name,
+  label,
+  options,
+  required,
+  error,
+  onChange,
+  "aria-describedby": describedBy,
+}: {
+  id: string;
+  name: string;
+  label: string;
+  options: readonly string[];
+  required?: boolean;
+  error?: string;
+  onChange?: (value: string) => void;
+  "aria-describedby"?: string;
+}) {
+  return (
+    <fieldset
+      id={id}
+      role="radiogroup"
+      aria-required={required}
+      aria-invalid={error ? true : undefined}
+      aria-describedby={describedBy}
+    >
+      <legend className="text-sm font-semibold text-ink">
+        {label}
+        {required ? (
+          <span className="ml-1 text-accent" aria-hidden="true">
+            *
+          </span>
+        ) : null}
+      </legend>
+      <div className="mt-1.5 flex flex-wrap gap-x-8">
+        {options.map((option) => (
+          <label
+            key={option}
+            className="flex min-h-11 cursor-pointer items-center gap-2.5 text-base text-ink"
+          >
+            <input
+              type="radio"
+              name={name}
+              value={option}
+              onChange={() => onChange?.(option)}
+              className="size-4.5 shrink-0 accent-accent"
+            />
+            {option}
+          </label>
+        ))}
+      </div>
+      {error ? (
+        <p id={`${id}-error`} className="mt-1.5 text-sm text-danger">
+          {error}
+        </p>
+      ) : null}
+    </fieldset>
+  );
+}
+
+/** Off screen and out of the tab order, so only scripts fill it.
+    `useJotformForm` reads it by this name. */
+export function Honeypot({ id }: { id: string }) {
+  return (
+    <div aria-hidden="true" className="absolute -left-[9999px]">
+      <label htmlFor={id}>Leave this field empty</label>
+      <input id={id} name="contact_ref" tabIndex={-1} autoComplete="off" />
+    </div>
   );
 }

@@ -17,7 +17,7 @@ export const evolutionOfContentMarketingInIndia: Insight = {
     "/insights/content-marketing-done-right/evolution-of-content-marketing-in-india.jpg",
   thumbnailAlt: "Evolution of content marketing in India",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "Marketing has been using content throughout the entirety of its history in order to drive customer attention to their campaigns and their related elements. However, the fact that the product or service for which the advertising is usually done prioritised the former to get the point across about why the consumer should buy the same was the norm for quite some time. In the world of today, this focus has shifted greatly: **digital marketing** is now customer focused, and the product or service acquires a secondary form of importance in the content itself.",

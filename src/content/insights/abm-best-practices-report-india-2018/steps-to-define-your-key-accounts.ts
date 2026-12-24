@@ -17,7 +17,7 @@ export const stepsToDefineYourKeyAccounts: Insight = {
     "/insights/abm-best-practices-report-india-2018/steps-to-define-your-key-accounts.webp",
   thumbnailAlt: "Steps to define your key target accounts",
 
-  jotformId: "200772027851452",
+  jotformId: "80661672684465",
 
   body: [
     "There is no denying the fact that understanding your buyers helps you to sell more. The more you know about them and their needs, the easier it is to identify opportunities to sell and resell.",

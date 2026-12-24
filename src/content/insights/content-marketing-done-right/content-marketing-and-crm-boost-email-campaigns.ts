@@ -17,7 +17,7 @@ export const contentMarketingAndCrmBoostEmailCampaigns: Insight = {
     "/insights/content-marketing-done-right/content-marketing-and-crm-boost-email-campaigns.jpg",
   thumbnailAlt: "Content marketing and CRM as the keys to boost email campaigns",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "In today's age, CRM, or customer relationship management, is arguably the most significant part of the day-to-day workings of any company. Customers give any company its value, recognition and reputation. CRM requires planning the future course of action to keep aligned with the company's path. This has to be done with the strategic management of an organisation's relationships with current, as well as potential future, customers.",
