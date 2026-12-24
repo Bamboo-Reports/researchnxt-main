@@ -21,6 +21,13 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
+/** The line above a form's submit button; the form supplies the purpose. */
+export const privacyNote = {
+  lead: "Read our",
+  link: "privacy policy",
+  href: "/privacy-policy",
+} as const;
+
 export const privacyPolicy: LegalDocument = {
   slug: "privacy-policy",
   // Matches the nav's sentence-case links so visitors land on the heading

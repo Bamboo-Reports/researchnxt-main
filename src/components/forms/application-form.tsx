@@ -5,6 +5,7 @@ import { Button, TrailingArrow } from "@/components/ui/button";
 import { site } from "@/config/site";
 import { applicationForm, openings } from "@/content/careers";
 import { Field, FileInput, Honeypot, Input, RadioGroup, Select } from "./fields";
+import { PrivacyNote } from "./privacy-note";
 import {
   checkFiles,
   isEmail,
@@ -206,6 +207,8 @@ export function ApplicationForm() {
           </a>
         </p>
       ) : null}
+
+      <PrivacyNote purpose={applicationForm.privacy} />
 
       <div>
         <Button type="submit" size="lg" className="group" disabled={status === "sending"}>

@@ -49,6 +49,7 @@ export const contactForm = {
     fileType: "One of these files is a type we cannot accept.",
     fileSize: "Each file must be 10 MB or smaller.",
   },
+  privacy: "We use these details to respond to your enquiry.",
   submit: "Send enquiry",
   sending: "Sending…",
   sent: {
