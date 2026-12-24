@@ -31,10 +31,11 @@ change to URLs, copy or design intended.
   prerendered pages is identical, the only 2 missing are the `/design` previews;
   all 212 redirects and the rewrite are identical; the compiled CSS lost only
   rules from the removed code.
-- Not verified: the four paginated library pages (events, insights, experts
-  view, reports) render on request, so the build comparison does not cover
-  them. They compile and type-check; page 1 and page 2 of each still need a look
-  in a browser.
+- Also verified against a local `npm run start`, since the four paginated
+  library pages render on request: every page of events, insights, reports and
+  experts view lists each item exactly once with the right title and canonical;
+  out-of-range and non-numeric page numbers clamp; paging one experts view
+  section keeps the others. Checked from the returned HTML, not by eye.
 - A `.next` folder from before this branch can fail the build's type check on
   the deleted `/design` pages. Deleting `.next/dev/types` fixes it.
 
