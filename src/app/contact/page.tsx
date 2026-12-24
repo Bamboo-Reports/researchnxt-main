@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { JotformEmbed } from "@/components/forms/jotform-embed";
+import { ContactForm } from "@/components/forms/contact-form";
 import { PageHero } from "@/components/layout/page-hero";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
@@ -77,12 +77,8 @@ export default function ContactPage() {
               </Detail>
             </aside>
 
-            <div className="border-t-2 border-ink pt-8">
-              {/* Enquiries land through Jotform, not a local form. */}
-              <JotformEmbed
-                formId="92022271643449"
-                title="Business enquiry form"
-              />
+            <div className="relative border-t-2 border-ink pt-8">
+              <ContactForm />
             </div>
           </div>
         </Container>

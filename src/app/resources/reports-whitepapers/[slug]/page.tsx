@@ -7,7 +7,6 @@ import { ExpertInsightsTabs } from "@/components/expert-insights-tabs";
 import { ReportCard } from "@/components/report-card";
 import { ReportCardGrid } from "@/components/report-card-grid";
 import { DownloadForm } from "@/components/forms/download-form";
-import { JotformEmbed } from "@/components/forms/jotform-embed";
 import { Logo } from "@/components/layout/logo";
 import { FigureValue } from "@/components/motion/figure-value";
 import { Reveal } from "@/components/motion/reveal";
@@ -19,6 +18,7 @@ import { Container } from "@/components/ui/container";
 import { Emphasised } from "@/components/ui/emphasis";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { getDownloadForm } from "@/content/download-forms";
 import {
   getReportLanding,
   reportLandings,
@@ -490,8 +490,8 @@ export default async function ReportLandingPage({ params }: Params) {
 
           The two columns are sized and centred as a pair rather than letting
           the cover float in a 1fr column, which left a lot of dead width at
-          desktop. The Jotform iframe is a fixed 539px and sets the band's
-          height, so the padding stays tight around it. */}
+          desktop. The form sets the band's height, so the padding stays tight
+          around it. */}
       <Section spacing="none" className="hero-wash border-b border-line">
         <Container className="py-8 sm:py-10">
           {/* No breadcrumb here: the report landings read as microsites, and
@@ -516,20 +516,7 @@ export default async function ReportLandingPage({ params }: Params) {
               className="anim-rise scroll-mt-32"
               style={delay(160)}
             >
-              {/* The form sits directly on the hero wash: no panel, no
-                  heading. The embed carries its own title and framing. */}
-              {report.download.jotformId ? (
-                <JotformEmbed
-                  formId={report.download.jotformId}
-                  title="Report download form"
-                />
-              ) : (
-                <DownloadForm
-                  report={report.hero.title}
-                  submitLabel={report.download.submitLabel}
-                  consent={report.download.consent}
-                />
-              )}
+              <DownloadForm form={getDownloadForm(report.download.jotformId)} />
             </div>
           </div>
         </Container>

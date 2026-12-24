@@ -2,7 +2,172 @@
 
 Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, now hosted on Hostinger (staging: lightgrey-weasel-803291.hostingersite.com); the earlier Netlify target and netlify.toml are legacy.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-24
+
+## Jotform emails on the 19 report forms, 2026-12-24
+
+Changed in Jotform on user direction, so already live on the current site too.
+
+- Notification 1 now goes only to enquiry@researchnxt.com. Before: abhishekf@ on
+  253070747406456, 253342944388466, 253343061174450, 251140437587458,
+  243521499246462, 260490193043452 and 81703707306453; abm@ on 200151888635458,
+  211602133570442, 83171595973469, 200331930902443 and 80661672684465; martech@
+  on 90447985712467, 92538569205465 and 81703041906450; autor@ on
+  252512579059463, 250201862296454 and 241762483249463; santosh@ on
+  211600107593446.
+- Autoresponder 1 uses the contact form's template: subject "Thanks for
+  downloading <report>", sender Research NXT, reply-to enquiry@researchnxt.com,
+  signed "The Research NXT team", with a button to the report. The titles are the
+  site's own. The button link is a third copy of the delivery link, after the
+  Jotform thank-you page and `src/content/download-forms/`.
+- Fixed on the way: six forms (field `FNAME`) greeted with a literal
+  "{firstName}"; 83171595973469 and 81703707306453 named the 2019 content
+  marketing report; 251140437587458 said "downloading the I"; 200151888635458
+  had no link to its report.
+- Verified by reopening all 19 and comparing every setting. Not verified: a
+  delivered email.
+
+## Report downloads: one native form for all 19 Jotforms, 2026-12-24
+
+On branch `feat/native-forms-static-hero`, not merged or deployed. Replaces every remaining Jotform iframe: 15 report, 24
+insight, 111 expert interview and 1 event page. `jotform-embed.tsx` and its
+skeleton CSS are deleted; no page embeds a Jotform any more.
+
+- `src/components/forms/download-form.tsx` (client) renders whichever fields a
+  form has. Settings per Jotform are in `src/content/download-forms/`: field
+  names, required consent, consent wording, dropdowns and the delivery link.
+  Pages pass `getDownloadForm(jotformId)`, which throws on an unknown id. A new
+  report needs an entry there. The old placeholder form and its unused
+  `submitLabel` and `consent` copy in `resources.ts` are gone.
+- Each report keeps its own Jotform; only their emails changed (below). Consent
+  wording is verbatim, including the Salesforce text's "and you that you have".
+  Consent is optional on 8 of the 19, as it is on the Jotforms.
+- Delivery links were read from each form's thank-you page. The site now opens
+  them itself, so changing one in Jotform also means changing it here. 18 are
+  PDFs on bambooreports.io; 200151888635458 opens the web report on this site.
+- `submitToJotform` has a `redirects` option, since these forms never send
+  `submission-completed`: any reply counts as sent, plus a separate check that
+  Jotform is reachable. An entry Jotform rejects would still show as sent.
+- Free email addresses are refused (`src/lib/free-email.ts`, Jotform's own
+  list), as the Jotforms do, except on corporate gifting (83171595973469).
+- Verified: a script compared all 19 configs with the hosted forms (fields,
+  required flags, options, consent values, email rule), 0 differences; each PDF
+  link answers with the matching file name; pages load with the new form and no
+  iframe; intercepted submits on all four templates post the right fields and
+  open the right link; failure, honeypot and validation paths; contact and
+  careers still work after the shared changes. Lint clean.
+- Real test, with approval: one entry (TEST / Please ignore) on 200151888635458
+  arrived with every field and the consent, and the web report opened. It can be
+  deleted in Jotform. `npm run build` passes, types included, 183 pages.
+- Not verified: a real PDF download after a submit, and delivery of the emails.
+- Fixed earlier on user approval: 10 insights used 200772027851452, the older
+  "AI Led Personalization" form, so 7 content marketing and 2 ABM articles
+  offered the wrong report. Nothing on the site uses that form any more.
+- Seen in Jotform, not changed: the Google Sheets integration on 200151888635458
+  is disabled.
+
+## Careers: native application form, 2026-12-24
+
+On branch `feat/native-forms-static-hero`, not merged or deployed. Replaces the Jotform iframe on `/careers`, the same way
+as contact (below).
+
+- `src/components/forms/application-form.tsx` (client), copy and options in
+  `applicationForm` in `src/content/careers.ts`. `RadioGroup`, `FileInput` and
+  `Honeypot` were added to `fields.tsx`. The section now has the contact page's
+  two-column layout.
+- Posts to Jotform 242812511285048, "[RNXT] Job Application Leads". The options
+  and each opening's title must match that form's dropdowns, so a new opening
+  has to be added in both places.
+- Follow-ups as on the Jotform: working "Yes" asks experience and notice period,
+  "No" asks how soon they can join.
+- hr@researchnxt.com (`site.careersEmail`) is the address shown on the page and
+  in the failure message, on user direction.
+- Jotform emails, on user direction: Notification 1 goes only to
+  hr@researchnxt.com (anam.k@ removed). Autoresponder 1 was created in the
+  contact one's style: "Thanks for applying to Research NXT", reply-to
+  hr@researchnxt.com. Both already apply to the live site.
+- The Jotform's hCaptcha was removed on 2026-12-24 with the user's approval;
+  every other question, option and condition is unchanged, as are the 938
+  entries. The live site embeds the same form, so it has no captcha there until
+  this deploys.
+- Verified with intercepted submits, nothing sent: required fields, bad email,
+  wrong file type, both follow-up paths, the posted field names, the thank-you
+  and failure messages. Lint clean.
+- Not verified: a real application, and delivery of either email.
+
+## Contact: native form posting to Jotform, 2026-12-24
+
+On branch `feat/native-forms-static-hero`, not merged or deployed. Replaces the Jotform iframe on `/contact`, following the
+Bamboo Reports approach (a native form posting to Jotform's submit address, no
+API key).
+
+- `src/components/forms/contact-form.tsx` (client), copy in
+  `src/content/contact.ts`, POST in `src/lib/jotform-submit.ts`. `Field` gained an
+  `error` prop, and `--color-danger` was added for form errors.
+- Posts to the original Jotform, 92022271643449 "[RNXT] Business Enquiry Form",
+  so its 46 entries stay in one place. On user direction its reCAPTCHA and
+  preview widgets were removed on 2026-12-24; nothing else on it changed. The
+  live site embeds the same form, so it has no captcha there until this deploys.
+- The copy built first, 263568959706073 "(Website)", is no longer used by the
+  code. It is still enabled in Jotform and holds one test entry.
+- Spam checks replacing the captcha: a honeypot, a 3 second minimum fill time,
+  and Jotform's own honeypot and token.
+- Success is shown only on Jotform's `submission-completed` message, not on the
+  frame's `load`, which also fires for error pages.
+- `contactForm.interests` must match the Jotform dropdown. It still lists
+  "Prospect Database", which is no longer a solution on the site.
+- Verified: lint clean; one real test entry (TEST / Please ignore, with a text
+  attachment) arrived on the copy with every field; the network-failure, confirmation,
+  honeypot and validation paths were checked with simulated replies.
+- Autoresponder 1 on the original was rewritten on 2026-12-24 (it was a short
+  plain-text note, subject "Thank You | We have received your Business Enquiry",
+  sender "Business Enquiries", reply-to business-inquiries@researchnxt.com), in the
+  style of the Bamboo Reports one: sender name Research NXT, reply-to
+  enquiry@researchnxt.com, logo rendered from `public/logo.svg` to PNG and hosted
+  in Jotform (email apps do not show SVG). It leaves out the visitor's answers on purpose, so
+  that without a captcha it cannot be used to relay spam.
+- Notification 1 on the original goes only to enquiry@researchnxt.com, on user
+  direction; it used to go to three individual team addresses.
+- Not verified: a real entry from the new page into the original form, and
+  delivery of either email.
+- Submit, error and spam-check logic now lives in
+  `src/components/forms/use-jotform-form.ts`, shared with careers.
+
+## Homepage hero: static, left-aligned, dark over an office photo, 2026-12-24
+
+On branch `feat/native-forms-static-hero`, not merged or deployed. User direction: no animation in the homepage hero, and
+the same alignment as the Bamboo Reports home hero.
+
+- Removed the word-by-word GSAP entrance (`hero-intro.tsx` deleted), the slow
+  image drift and its CSS, and the homepage's page-load rise (`anim-rise` on
+  `main`). Other pages keep their entrance.
+- Copy is left-aligned to the page grid; the wording is unchanged.
+- New background: `public/hero-office-wide.webp` (2560x1295), converted from a
+  Gemini-generated office photo the user supplied. From 1024px it fills the band
+  under ink veils from the left and the foot; below that it sits under the copy
+  on a solid ink band, so text never covers the people. `.hero-photo` in
+  `globals.css` replaces `.hero-veil`.
+- Dark on user direction, like Bamboo's: `bg-ink`, white copy, payoff line and
+  link hovers in `text-accent-on-dark` (pale blue; the user disliked the mid
+  blue, and a soft orange is on offer but would bend the no-orange-text rule), white focus ring via `.on-dark`. Other page heroes
+  stay light.
+- The bottom 10% of the photo was cropped off, on user direction, which removes
+  Gemini's sparkle mark at every width. `public/hero-updated.webp` (the sunset)
+  is now unused but kept.
+- Spacing and button size (large, with arrow) matched to the live
+  bambooreports.com hero, compared side by side at the same window width.
+- Solutions row added on the hero's foot, after Bamboo's capabilities row (user
+  asked for it on 2026-12-24, reversing its earlier removal). Links and labels come
+  from `solutionsNav`; the one-line descriptions are new copy in
+  `heroSolutions` (`src/content/home.ts`) and need the user's approval. From
+  1024px it sits on the photo itself, as Bamboo's does. The What we do band further
+  down lists the same three solutions and was left as is.
+- Height matched on desktop: 692.1px on both at a 1536px window. Phones and tablets
+  are not matched, since the photo sits under the copy there.
+- The seasonal snowfall still passes over the hero until 31 December.
+- `gsap` is now used only by the unused `hero-field.tsx` / `hero-questions.tsx`.
+- Verified: lint clean; checked on the running dev server at 1536, 1300, 1045,
+  820 and 390px widths. No production build run.
 
 ## Seasonal snowfall, 2026-12-22
 
@@ -19,7 +184,7 @@ there as of its local main). On branch `feat/seasonal-snowfall` here.
 - Verified 2026-12-22: `npm install` done, lint clean, `npm run build` passes,
   and the homepage on the dev server shows moving flakes with no console
   errors. Reduced motion, phone widths and the mobile menu were not checked.
-- Remaining: merge the PR, then upload a new zip to Hostinger. For it to show this
+- Merged to `main` (PR #16). Remaining: upload a new zip to Hostinger. For it to show this
   season that has to happen before 31 December.
 
 ## Image weight: large PNGs converted to WebP, 2026-12-15

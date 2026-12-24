@@ -1,136 +1,184 @@
 "use client";
 
-// TODO(phase-c): wire to a real backend and serve the actual report file.
-// Nothing here submits anywhere — onSubmit is intercepted and acknowledged
-// inline so the flow can be reviewed without a provider. The company-size
-// options are stand-ins until the real form's ranges are confirmed.
+import { Button, TrailingArrow } from "@/components/ui/button";
+import { site } from "@/config/site";
+import { companySizes, defaultCountry, downloadFormCopy } from "@/content/download-forms/copy";
+import { countries } from "@/content/download-forms/countries";
+import type { DownloadFieldName, DownloadFormConfig } from "@/content/download-forms/types";
+import { cn } from "@/lib/cn";
+import { isFreeEmail } from "@/lib/free-email";
+import { Checkbox, Field, Honeypot, Input, Select } from "./fields";
+import { isEmail, phoneDigits, useJotformForm, type FormErrors } from "./use-jotform-form";
 
-import Link from "next/link";
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import type { ConsentSegment } from "@/content/resources";
-import { Checkbox, Field, Input, Select } from "./fields";
+type Name = DownloadFieldName | "consent";
 
-const sizeOptions = ["1-50", "51-200", "201-1,000", "1,001-5,000", "5,000+"];
+const TEXT_FIELDS = {
+  firstName: { autoComplete: "given-name" },
+  lastName: { autoComplete: "family-name" },
+  jobTitle: { autoComplete: "organization-title" },
+  company: { autoComplete: "organization" },
+  email: { type: "email", autoComplete: "email" },
+  phone: { type: "tel", autoComplete: "tel" },
+  city: { autoComplete: "address-level2" },
+} as const;
 
-export function DownloadForm({
-  report,
-  submitLabel,
-  consent,
-}: {
-  /** Report title, used to namespace field ids. */
-  report: string;
-  submitLabel: string;
-  consent: ConsentSegment[];
-}) {
-  const [submitted, setSubmitted] = useState(false);
+/** The same on every Jotform that asks for them. */
+const OPTIONAL: readonly Name[] = ["phone", "companySize", "country"];
 
-  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    setSubmitted(true);
+const { labels, errors: messages } = downloadFormCopy;
+
+function validate(form: DownloadFormConfig, values: Record<Name, string>) {
+  const errors: FormErrors<Name> = {};
+  for (const name of Object.keys(form.fields) as DownloadFieldName[]) {
+    if (name === "phone" || name === "companySize" || name === "country") continue;
+    if (!values[name]) errors[name] = messages[name];
   }
+  if (values.email && !isEmail(values.email)) errors.email = messages.emailInvalid;
+  else if (form.workEmailOnly && isFreeEmail(values.email)) errors.email = messages.emailFree;
+  if (values.phone && phoneDigits(values.phone).length < 7) errors.phone = messages.phoneInvalid;
+  if (form.consent.required && !values.consent) errors.consent = messages.consent;
+  return errors;
+}
 
-  if (submitted) {
+function toJotform(form: DownloadFormConfig, values: Record<Name, string>) {
+  const entry: Record<string, string> = {};
+  for (const name of Object.keys(form.fields) as DownloadFieldName[]) {
+    const field = form.fields[name];
+    if (field) entry[field] = name === "phone" ? phoneDigits(values[name]) : values[name];
+  }
+  if (values.consent) entry[form.consent.field] = form.consent.value;
+  return entry;
+}
+
+/**
+ * The report download form, in the site's own design. Entries land in the
+ * report's own Jotform, which keeps sending its emails; the report is then
+ * opened from here, since Jotform's redirect ends in a hidden frame.
+ */
+export function DownloadForm({ form }: { form: DownloadFormConfig }) {
+  const fieldNames = Object.keys(form.fields) as DownloadFieldName[];
+  const { errors, status, sentRef, handleSubmit, field } = useJotformForm<Name>({
+    formId: form.id,
+    idPrefix: "download",
+    names: [...fieldNames, "consent"],
+    validate: (values) => validate(form, values),
+    toJotform: (values) => toJotform(form, values),
+    redirects: true,
+    // A file leaves this page in place; a web report replaces it.
+    onSent: () => window.location.assign(form.delivery.url),
+  });
+
+  const copy = downloadFormCopy[form.delivery.kind];
+  const panel = "rounded-lg border border-line bg-surface p-6";
+
+  if (status === "sent") {
     return (
-      <div role="status" className="flex flex-col gap-3 border-t border-line pt-6">
-        <h2 className="text-title font-display-soft">
-          We have got it. Thanks for reaching out
-        </h2>
-        <p className="text-sm leading-relaxed text-ink-soft">
-          A member of the Research NXT team will send the report to your inbox
-          within 24 hours on business days.
-        </p>
+      <div
+        ref={sentRef}
+        tabIndex={-1}
+        role="status"
+        className={cn(panel, "flex flex-col items-start gap-3 outline-none")}
+      >
+        <h2 className="text-title font-display-soft">{copy.sentTitle}</h2>
+        <p className="leading-relaxed text-ink-soft">{copy.sentBody}</p>
+        {/* A plain link: Next's router cannot follow a download. */}
+        <a
+          href={form.delivery.url}
+          className="mt-2 inline-flex min-h-11 items-center font-semibold text-accent underline underline-offset-4"
+        >
+          {copy.again}
+        </a>
       </div>
     );
   }
 
-  const id = (field: string) =>
-    `${report.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${field}`;
+  const paired = fieldNames.filter((name) => name !== "question");
+
+  const control = (name: DownloadFieldName) => {
+    const required = !OPTIONAL.includes(name);
+    if (name === "companySize") {
+      return (
+        <Select {...field(name)} defaultValue="">
+          <option value="">{downloadFormCopy.selectPlaceholder}</option>
+          {companySizes.map((option) => (
+            <option key={option}>{option}</option>
+          ))}
+        </Select>
+      );
+    }
+    if (name === "country") {
+      return (
+        <Select {...field(name)} defaultValue={defaultCountry} autoComplete="country-name">
+          <option value="">{downloadFormCopy.selectPlaceholder}</option>
+          {countries.map((option) => (
+            <option key={option}>{option}</option>
+          ))}
+        </Select>
+      );
+    }
+    if (name === "question") {
+      return (
+        <Select {...field(name)} defaultValue={form.question?.defaultValue ?? ""} aria-required>
+          <option value="" disabled>
+            {downloadFormCopy.selectPlaceholder}
+          </option>
+          {form.question?.options.map((option) => (
+            <option key={option}>{option}</option>
+          ))}
+        </Select>
+      );
+    }
+    return <Input {...field(name)} {...TEXT_FIELDS[name]} aria-required={required} />;
+  };
+
+  const label = (name: DownloadFieldName) => {
+    if (name === "question") return form.question?.label ?? "";
+    if (name === "email" && form.workEmailOnly) return labels.workEmail;
+    return labels[name];
+  };
+
+  const row = (name: DownloadFieldName, className?: string) => (
+    <Field
+      key={name}
+      label={label(name)}
+      htmlFor={`download-${name}`}
+      required={!OPTIONAL.includes(name)}
+      error={errors[name]}
+      className={className}
+    >
+      {control(name)}
+    </Field>
+  );
 
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-      <div className="grid gap-5 sm:grid-cols-2">
-        <Field label="First name" htmlFor={id("first-name")} required>
-          <Input
-            id={id("first-name")}
-            name="firstName"
-            autoComplete="given-name"
-            required
-          />
-        </Field>
-
-        <Field label="Last name" htmlFor={id("last-name")} required>
-          <Input
-            id={id("last-name")}
-            name="lastName"
-            autoComplete="family-name"
-            required
-          />
-        </Field>
-
-        <Field label="Job title" htmlFor={id("job-title")} required>
-          <Input
-            id={id("job-title")}
-            name="jobTitle"
-            autoComplete="organization-title"
-            required
-          />
-        </Field>
-
-        <Field label="Company" htmlFor={id("company")} required>
-          <Input
-            id={id("company")}
-            name="company"
-            autoComplete="organization"
-            required
-          />
-        </Field>
-
-        <Field label="Work email" htmlFor={id("email")} required>
-          <Input
-            id={id("email")}
-            name="email"
-            type="email"
-            autoComplete="email"
-            required
-          />
-        </Field>
-
-        <Field label="Phone" htmlFor={id("phone")}>
-          <Input id={id("phone")} name="phone" type="tel" autoComplete="tel" />
-        </Field>
-
-        <Field label="Company size" htmlFor={id("size")}>
-          <Select id={id("size")} name="size" defaultValue="">
-            <option value="" disabled>
-              Please select
-            </option>
-            {sizeOptions.map((option) => (
-              <option key={option} value={option}>
-                {option}
-              </option>
-            ))}
-          </Select>
-        </Field>
-
-        <Field label="Country" htmlFor={id("country")}>
-          <Input
-            id={id("country")}
-            name="country"
-            autoComplete="country-name"
-            defaultValue="India"
-          />
-        </Field>
+    <form
+      noValidate
+      onSubmit={handleSubmit}
+      aria-label={downloadFormCopy.name}
+      className={cn(panel, "relative flex flex-col gap-4")}
+    >
+      <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2">
+        {/* With an odd count the company takes a full row, so no gap is left. */}
+        {paired.map((name) =>
+          row(
+            name,
+            name === "company" && paired.length % 2 === 1 ? "sm:col-span-2" : undefined,
+          ),
+        )}
       </div>
 
-      <Checkbox
-        name="consent"
-        required
-        label={
-          <>
-            {consent.map((segment) =>
-              segment.href ? (
-                segment.external ? (
+      {form.question ? row("question") : null}
+
+      <div>
+        <Checkbox
+          {...field("consent")}
+          value="yes"
+          aria-required={form.consent.required}
+          label={
+            <>
+              {form.consent.segments.map((segment) =>
+                segment.href ? (
+                  // A new tab, so reading the policy does not lose the entries.
                   <a
                     key={segment.text}
                     href={segment.href}
@@ -142,25 +190,39 @@ export function DownloadForm({
                     <span className="sr-only"> (opens in a new tab)</span>
                   </a>
                 ) : (
-                  <Link
-                    key={segment.text}
-                    href={segment.href}
-                    className="text-accent underline underline-offset-2"
-                  >
-                    {segment.text}
-                  </Link>
-                )
-              ) : (
-                segment.text
-              ),
-            )}
-          </>
-        }
-      />
-
-      <div className="pt-1">
-        <Button type="submit">{submitLabel}</Button>
+                  segment.text
+                ),
+              )}
+              {form.consent.required ? (
+                <span className="ml-1 text-accent" aria-hidden="true">
+                  *
+                </span>
+              ) : null}
+            </>
+          }
+        />
+        {errors.consent ? (
+          <p id="download-consent-error" className="mt-1.5 text-sm text-danger">
+            {errors.consent}
+          </p>
+        ) : null}
       </div>
+
+      <Honeypot id="download-ref" />
+
+      {status === "failed" ? (
+        <p role="alert" className="text-sm leading-relaxed text-danger">
+          {downloadFormCopy.failed}{" "}
+          <a href={`mailto:${site.email}`} className="font-semibold underline underline-offset-2">
+            {site.email}
+          </a>
+        </p>
+      ) : null}
+
+      <Button type="submit" size="lg" className="group w-full" disabled={status === "sending"}>
+        {status === "sending" ? downloadFormCopy.sending : copy.submit}
+        {status === "sending" ? null : <TrailingArrow />}
+      </Button>
     </form>
   );
 }

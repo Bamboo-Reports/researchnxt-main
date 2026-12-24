@@ -17,7 +17,7 @@ export const howToImplementAnEffectiveAbmStrategy: Insight = {
     "/insights/abm-best-practices-report-india-2018/how-to-implement-an-effective-abm-strategy.jpg",
   thumbnailAlt: "How to implement an effective account based marketing strategy",
 
-  jotformId: "200772027851452",
+  jotformId: "80661672684465",
 
   body: [
     "The concept of **Account Based Marketing (ABM)** emerged in the early 2000s, but it has recently attracted marketers' attention with its effectiveness. The growth in decision making, team size and the misalignment of sales and marketing efforts have led to the need for an ABM strategy in B2B organisations.",

@@ -17,7 +17,7 @@ export const howToImplementAKillerOmniChannelMarketingStrategy: Insight = {
     "/insights/content-marketing-done-right/how-to-implement-a-killer-omni-channel-marketing-strategy.webp",
   thumbnailAlt: "How to implement a killer omni-channel marketing strategy",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "For a consumer, shopping is one experience, regardless of channel. It does not matter whether they are buying a product online or from a brick and mortar store. These consumers expect to be able to show up from any location and at any time of the day. As a company it is very important to create a seamless experience for their customers. It has become more important than ever for any kind of marketer to devise a strategy for how they will create a unified message for their consumers across all channels.",

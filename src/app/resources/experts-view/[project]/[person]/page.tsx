@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { DownloadForm } from "@/components/forms/download-form";
 import { FormAnchorBar } from "@/components/forms/form-anchor-bar";
-import { JotformEmbed } from "@/components/forms/jotform-embed";
 import { Reveal } from "@/components/motion/reveal";
 import { ReportCardRail } from "@/components/report-card-rail";
 import { Container } from "@/components/ui/container";
@@ -19,6 +18,7 @@ import {
   getProjectInterviews,
   interviewHref,
 } from "@/content/experts-view";
+import { getDownloadForm } from "@/content/download-forms";
 import { downloadBar, getReportLanding } from "@/content/resources";
 import { delay, step } from "@/lib/motion";
 import { og } from "@/lib/og";
@@ -95,7 +95,6 @@ export default async function ExpertInterviewPage({ params }: Params) {
     ? `/resources/reports-whitepapers/${report.slug}`
     : undefined;
   const jotformId = report?.download.jotformId ?? projectMeta.jotformId;
-  const showForm = Boolean(report ?? jotformId);
 
   const others = getProjectInterviews(project).filter(
     (item) => item.slug !== interview.slug,
@@ -224,27 +223,14 @@ export default async function ExpertInterviewPage({ params }: Params) {
               </div>
             </article>
 
-            {/* The form sits on the page with no panel and no heading of its
-                own: the embed carries its own title and framing. */}
-            {showForm ? (
+            {jotformId ? (
               <aside className="lg:sticky lg:top-32 lg:self-start">
                 <div
                   id="download"
                   className="anim-rise scroll-mt-32"
                   style={delay(160)}
                 >
-                  {jotformId ? (
-                    <JotformEmbed
-                      formId={jotformId}
-                      title="Report download form"
-                    />
-                  ) : report ? (
-                    <DownloadForm
-                      report={report.hero.title}
-                      submitLabel={report.download.submitLabel}
-                      consent={report.download.consent}
-                    />
-                  ) : null}
+                  <DownloadForm form={getDownloadForm(jotformId)} />
                 </div>
               </aside>
             ) : null}
@@ -252,7 +238,7 @@ export default async function ExpertInterviewPage({ params }: Params) {
         </Container>
       </Section>
 
-      {showForm ? (
+      {jotformId ? (
         <FormAnchorBar target="download" cta={downloadBar.cta} />
       ) : null}
 

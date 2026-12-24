@@ -3,7 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FormAnchorBar } from "@/components/forms/form-anchor-bar";
-import { JotformEmbed } from "@/components/forms/jotform-embed";
+import { DownloadForm } from "@/components/forms/download-form";
 import { Reveal } from "@/components/motion/reveal";
 import { ReportCardRail } from "@/components/report-card-rail";
 import { StatsBento } from "@/components/stats-band";
@@ -19,6 +19,7 @@ import {
   insights,
   insightsLibrary,
 } from "@/content/insights";
+import { getDownloadForm } from "@/content/download-forms";
 import { downloadBar } from "@/content/resources";
 import { delay, step } from "@/lib/motion";
 import { og } from "@/lib/og";
@@ -193,18 +194,13 @@ export default async function InsightPage({ params }: Params) {
               ))}
             </article>
 
-            {/* The form sits on the page with no panel and no heading of its
-                own: the embed carries its own title and framing. */}
             <aside className="lg:sticky lg:top-32 lg:self-start">
               <div
                 id="download"
                 className="anim-rise scroll-mt-32"
                 style={delay(160)}
               >
-                <JotformEmbed
-                  formId={insight.jotformId}
-                  title="Report download form"
-                />
+                <DownloadForm form={getDownloadForm(insight.jotformId)} />
               </div>
             </aside>
           </div>

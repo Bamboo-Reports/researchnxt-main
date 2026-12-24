@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { JotformEmbed } from "@/components/forms/jotform-embed";
+import { DownloadForm } from "@/components/forms/download-form";
 import { VideoEmbed } from "@/components/media/video-embed";
 import { Reveal } from "@/components/motion/reveal";
 import { Container } from "@/components/ui/container";
@@ -12,6 +12,7 @@ import { Section } from "@/components/ui/section";
 import { SocialIcon } from "@/components/ui/social-icon";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { getDownloadForm } from "@/content/download-forms";
 import type { Event as EventRecord } from "@/content/events";
 import { eventHref, events, eventsLibrary, getEvent } from "@/content/events";
 import { getExpertInterview, interviewHref } from "@/content/experts-view";
@@ -420,18 +421,13 @@ export default async function EventPage({ params }: Params) {
                     </dl>
                   ) : null}
 
-                  {/* No panel and no heading of its own, as on the interview
-                    pages: the embed carries its own title and framing. */}
                   {event.jotformId ? (
                     <div
                       id="download"
                       className="anim-rise scroll-mt-32"
                       style={delay(160)}
                     >
-                      <JotformEmbed
-                        formId={event.jotformId}
-                        title="Handbook download form"
-                      />
+                      <DownloadForm form={getDownloadForm(event.jotformId)} />
                     </div>
                   ) : null}
                 </aside>

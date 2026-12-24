@@ -118,13 +118,6 @@ export type ReportCardItem = {
   image?: string;
 };
 
-/** A run of consent text; segments with an `href` render as links. */
-export type ConsentSegment = {
-  text: string;
-  href?: string;
-  external?: boolean;
-};
-
 export type ReportLanding = {
   slug: string;
   /**
@@ -159,16 +152,8 @@ export type ReportLanding = {
    */
   cardPortrait?: string;
 
-  /**
-   * The hero download form. The real form is a Jotform embed: set `jotformId`
-   * and the template renders it instead of the interim placeholder form.
-   * TODO(phase-c): set the Jotform id once the form exists.
-   */
-  download: {
-    jotformId?: string;
-    submitLabel: string;
-    consent: ConsentSegment[];
-  };
+  /** The hero download form, configured in `content/download-forms`. */
+  download: { jotformId: string };
 
   /** Body paragraphs; `**` marks bold emphasis. */
   description: string[];
@@ -329,23 +314,7 @@ const implementorsGuideToAI: ReportLanding = {
   cardImage: "/covers/implementors-guide-to-ai-card.png",
   cardPortrait: "/covers/implementors-guide-to-ai-portrait.webp",
 
-  download: {
-    jotformId: "252512579059463",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree to have your contact information, including email, passed on to Salesforce for the purpose of following up on your interests, and that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: " and the " },
-      {
-        text: "Salesforce Privacy Statement",
-        href: "https://www.salesforce.com/company/privacy/",
-        external: true,
-      },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "252512579059463" },
 
   description: [
     "The **Implementor's Guide to AI** is a practical handbook crafted to empower businesses on their journey to adopting and scaling AI.",
@@ -707,23 +676,7 @@ const automationCampaignManagement: ReportLanding = {
      served at 1190 wide). */
   cardPortrait: "/covers/automation-campaign-management-portrait.webp",
 
-  download: {
-    jotformId: "243521499246462",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree to have your contact information, including email, passed on to Zoho for the purpose of following up on your interests, and that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: " and the " },
-      {
-        text: "Zoho Privacy Policy",
-        href: "https://www.zoho.com/privacy.html",
-        external: true,
-      },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "243521499246462" },
 
   description: [
     "The **Automation and Campaign Management Handbook for Functional Experts** is a comprehensive guide designed to empower businesses to streamline their marketing campaigns.",
@@ -1028,23 +981,7 @@ const unlockingThePowerUnifiedCX: ReportLanding = {
   cardImage: "/covers/unlocking-the-power-unified-cx-card.webp",
   cardPortrait: "/covers/unlocking-the-power-unified-cx-portrait.webp",
 
-  download: {
-    jotformId: "250201862296454",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree to have your contact information, including email, passed on to Zoho for the purpose of following up on your interests, and that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: " and the " },
-      {
-        text: "Zoho Privacy Policy",
-        href: "https://www.zoho.com/privacy.html",
-        external: true,
-      },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "250201862296454" },
 
   description: [
     "**Unlocking the Power of Unified Customer Experience** is a practical handbook designed to empower businesses in Qatar to create seamless and consistent customer experiences across touchpoints.",
@@ -1186,17 +1123,7 @@ const navigatingCorporateCommute: ReportLanding = {
   cardImage: "/covers/navigating-corporate-commute-for-gccs-in-india-card.webp",
   cardPortrait: "/covers/navigating-corporate-commute-for-gccs-in-india-portrait.webp",
 
-  download: {
-    jotformId: "260490193043452",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree to have your contact information, including email, passed on to Routematic for the purpose of following up on your interests, and that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "260490193043452" },
 
   description: [
     "For India's Global Capability Centers, employee commute has become a complex ecosystem that influences operational efficiency, talent retention, and the bottom line. Too often, it remains siloed between HR, Facilities, and Finance, treated as a costly necessity instead of a strategic asset.",
@@ -1340,17 +1267,7 @@ const transformingCxThroughGccs: ReportLanding = {
   cardImage: "/covers/transforming-cx-through-gccs-card.webp",
   cardPortrait: "/covers/transforming-cx-through-gccs-portrait.webp",
 
-  download: {
-    jotformId: "241762483249463",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "241762483249463" },
 
   description: [
     "Are you a global enterprise looking to upgrade your Digital CX game through the India shared service centers?",
@@ -1484,17 +1401,7 @@ const cloudComputingNewNormal: ReportLanding = {
   cardImage: "/covers/cloud-computing-new-normal-beyond-card.webp",
   cardPortrait: "/covers/cloud-computing-new-normal-beyond-portrait.webp",
 
-  download: {
-    jotformId: "211600107593446",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "211600107593446" },
 
   description: [
     "As we are inching into the industry 4.0 revolution, it's hard to imagine businesses without Cloud Computing. On top of that, these uncertain times have certainly exposed the edge that cloud-enabled business had over the rest.",
@@ -1601,17 +1508,7 @@ const southEastAsiaResponseGuide: ReportLanding = {
   cardImage: "/covers/south-east-asia-response-guide-card.webp",
   cardPortrait: "/covers/south-east-asia-response-guide-portrait.webp",
 
-  download: {
-    jotformId: "211602133570442",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "211602133570442" },
 
   description: [
     "This eBook titled **The Best of Business Strategies In The New Normal** is an outcome of our discussions with business leaders across prominent industries and business functions from the Southeast Asian region.",
@@ -1772,17 +1669,7 @@ const aiLedPersonalization: ReportLanding = {
   cardImage: "/covers/ai-led-personalization-card.webp",
   cardPortrait: "/covers/ai-led-personalization-portrait.webp",
 
-  download: {
-    jotformId: "200151888635458",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "200151888635458" },
 
   description: [
     "**AI Led Personalization: Strategy and Trends, India 2020**, produced by Research NXT in association with Netcore, is based on interviews and discussions with marketing leaders from B2C businesses across India.",
@@ -1943,17 +1830,7 @@ const contentMarketingDoneRight: ReportLanding = {
   cardImage: "/covers/content-marketing-done-right-card.png",
   cardPortrait: "/covers/content-marketing-done-right-portrait.webp",
 
-  download: {
-    jotformId: "90447985712467",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "90447985712467" },
 
   description: [
     "Content marketing continues to have a very impactful influence on the decision to purchase a company's product or services. Marketers are increasingly using content marketing tactics, along with technology, to better engage with their buyers to educate, update, and guide them.",
@@ -2080,17 +1957,7 @@ const stateOfConsumerEngagementGcc2019: ReportLanding = {
   cardImage: "/covers/state-of-consumer-engagement-gcc-2019-card.png",
   cardPortrait: "/covers/state-of-consumer-engagement-gcc-2019-portrait.webp",
 
-  download: {
-    jotformId: "92538569205465",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "92538569205465" },
 
   description: [
     "New-age consumers are evolving from being informed and aware buyers to being designers and creators of their user journeys. This massive shift is underway owing to consumers' access to sophisticated digital technologies and on-demand data on products, services, brands, markets, and trends, for both the present and the predicted future.",
@@ -2193,17 +2060,7 @@ const abmBestPracticesIndia2018: ReportLanding = {
   cardImage: "/covers/abm-best-practices-report-india-2018-card.png",
   cardPortrait: "/covers/abm-best-practices-report-india-2018-portrait.webp",
 
-  download: {
-    jotformId: "80661672684465",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "80661672684465" },
 
   description: [
     "In this report, we identified what you need to know to make the most of your ABM efforts, and where you can find further opportunities for competitive advantage.",
@@ -2321,17 +2178,7 @@ const b2cMarketingAutomationIndia2017: ReportLanding = {
   cardImage: "/covers/b2c-marketing-automation-india-2017-card.png",
   cardPortrait: "/covers/b2c-marketing-automation-india-2017-portrait.webp",
 
-  download: {
-    jotformId: "81703707306453",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "81703707306453" },
 
   description: [
     "A report that tracked the implementation and adoption of B2C marketing automation in India.",
@@ -2448,17 +2295,7 @@ const publishersGuideToSmarterMonetization: ReportLanding = {
   cardImage: "/covers/publishers-guide-to-smarter-monetization-card.png",
   cardPortrait: "/covers/publishers-guide-to-smarter-monetization-portrait.webp",
 
-  download: {
-    jotformId: "200331930902443",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "200331930902443" },
 
   description: [
     "Monetization through ads can be tricky and time-consuming. With new products and services being advertised in the market daily, it can get difficult to create an effective strategy to drive maximum revenues.",
@@ -2510,17 +2347,7 @@ const corporateGiftingTrendsIndia2019: ReportLanding = {
   cardImage: "/covers/corporate-gifting-trends-india-2019-card.png",
   cardPortrait: "/covers/corporate-gifting-trends-india-2019-portrait.webp",
 
-  download: {
-    jotformId: "83171595973469",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "83171595973469" },
 
   description: [
     "The gifting industry in India has registered strong growth over the past decade, thanks to consumers' rising income levels and ambitions. Of the overall industry, the corporate sector enjoys the lion's share.",
@@ -2564,17 +2391,7 @@ const etutoringBestPracticesWhitepaper2016: ReportLanding = {
   cardImage: "/covers/etutoring-best-practices-whitepaper-2016-card.png",
   cardPortrait: "/covers/etutoring-best-practices-whitepaper-2016-portrait.webp",
 
-  download: {
-    jotformId: "81703041906450",
-    submitLabel: "Get the full report",
-    consent: [
-      {
-        text: "By submitting this form, you agree that you have read and agree to the ",
-      },
-      { text: "Research NXT Privacy Policy", href: "/privacy-policy" },
-      { text: "." },
-    ],
-  },
+  download: { jotformId: "81703041906450" },
 
   description: [
     "One of the fastest growing eLearning industries, yet shrinking in terms of the number of companies. **The number of e-tutoring companies has gone down from 450 plus companies in 2010 to less than 250 companies in 2015.**",

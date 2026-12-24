@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { JotformEmbed } from "@/components/forms/jotform-embed";
+import { ApplicationForm } from "@/components/forms/application-form";
 import { PageHero } from "@/components/layout/page-hero";
 import { Reveal } from "@/components/motion/reveal";
 import { RuledHeading } from "@/components/ui/ruled-heading";
 import { Container } from "@/components/ui/container";
 import { Button, TrailingArrow } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
+import { site } from "@/config/site";
 import { careersBands, careersHero, openings } from "@/content/careers";
 import { step } from "@/lib/motion";
 
@@ -57,15 +58,25 @@ export default function CareersPage() {
 
       <Section id="application" className="scroll-mt-28" surface="subtle" bordered spacing="default">
         <Container>
-          <div className="flex flex-col gap-12">
-            <h2 className="text-center text-headline font-display-soft">
-              {careersBands.apply}
-            </h2>
-            {/* Applications land through Jotform, not a local form. */}
-            <JotformEmbed
-              formId="242812511285048"
-              title="Job application form"
-            />
+          <div className="grid gap-12 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
+            <div className="flex flex-col gap-4">
+              <h2 className="text-headline font-display-soft">
+                {careersBands.apply}
+              </h2>
+              <p className="max-w-[45ch] leading-relaxed text-ink-soft">
+                {careersBands.applyBody}{" "}
+                <a
+                  href={`mailto:${site.careersEmail}`}
+                  className="font-semibold text-accent transition-colors duration-200 hover:text-accent-hover"
+                >
+                  {site.careersEmail}
+                </a>
+              </p>
+            </div>
+
+            <div className="relative border-t-2 border-ink pt-8">
+              <ApplicationForm />
+            </div>
           </div>
         </Container>
       </Section>

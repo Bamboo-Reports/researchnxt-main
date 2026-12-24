@@ -17,7 +17,7 @@ export const howContentMarketingImpactsYourSeoStrategy: Insight = {
     "/insights/content-marketing-done-right/how-content-marketing-impacts-your-seo-strategy.jpg",
   thumbnailAlt: "How content marketing impacts your SEO strategy",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "A perfect blend of content marketing and SEO strategies could give an overwhelming click-through rate. The overriding factor is to maintain that perfect blend, in keeping with current trends and scenarios. It is important to consider various marketing tools while framing SEO strategies for results better than expected.",

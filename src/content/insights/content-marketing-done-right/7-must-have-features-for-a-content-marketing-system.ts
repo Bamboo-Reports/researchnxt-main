@@ -17,7 +17,7 @@ export const sevenMustHaveFeaturesForAContentMarketingSystem: Insight = {
     "/insights/content-marketing-done-right/7-must-have-features-for-a-content-marketing-system.jpg",
   thumbnailAlt: "Seven must-have features for a content marketing system",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "While implementing a content marketing strategy, it does not matter if you are getting started or an established player. Your website is vital for the plan. Creating good content takes more time than it seems, so you should have a time-saving process at your end to get it distributed and published. This is when the content management system, or CMS, comes in.",

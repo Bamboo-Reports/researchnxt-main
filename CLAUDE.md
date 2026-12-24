@@ -42,7 +42,8 @@ library.
   `#0073b6` so accent text clears WCAG AA on the tinted bands.
 - **No navy drench surfaces.** The `deep` tokens and component variants were
   removed on user direction; saturated moments use `bg-accent` with white
-  text. The only navy in the codebase is `bg-bamboo-navy`, reserved for the
+  text. The one dark band is the homepage hero (`bg-ink` under a photo, accent
+  line in `text-accent-on-dark`), also on user direction. The only navy in the codebase is `bg-bamboo-navy`, reserved for the
   cross-brand Bamboo Reports announcement strip.
 - **Brand orange is `bg-signal`, never text.** It is the single signal mark:
   section tick, active nav underline, required-field marker. It fails contrast
@@ -63,15 +64,16 @@ library.
   modules so copy edits never touch markup.
 - **Nav and site identity live in `src/config/`** — `nav.ts` and `site.ts` are
   the single source of truth for the navbar, footer, address and socials.
-- **Server components by default.** The navbar, the two forms, the form anchor
+- **Server components by default.** The navbar, the three forms, the form anchor
   bar (`FormAnchorBar`), the three motion
   components (`Reveal`, `FigureValue`, `SeasonalSnowfall`), the two scrolling rails
-  (`QuoteCarousel`, `ReportCardRail`), the three hero components
-  (`HeroQuestions`, `HeroIntro`, `HeroField`) and `VideoEmbed`, which keeps a
+  (`QuoteCarousel`, `ReportCardRail`), the two hero components
+  (`HeroQuestions`, `HeroField`, both currently unused) and `VideoEmbed`, which keeps a
   YouTube recording a poster until it is clicked, are the only client
   components.
-- **GSAP is in the stack for authored motion** (`HeroIntro` owns the hero
-  entrance timeline). Content must stay visible by default: GSAP animates
+- **GSAP is in the stack for authored motion** (currently only in the
+  unused hero components; the homepage hero is static on user direction).
+  Content must stay visible by default: GSAP animates
   FROM hidden states only when `data-motion="on"`, never hides content in
   CSS awaiting a script. CSS keyframes remain the tool for ambient loops.
 - Run `npm run lint` before considering work done; `src/` must be warning-free.

@@ -17,7 +17,7 @@ export const bestPracticesForYour2019ContentMarketingStrategy: Insight = {
     "/insights/content-marketing-done-right/best-practices-for-your-2019-content-marketing-strategy.jpg",
   thumbnailAlt: "Best practices for a 2019 content marketing strategy",
 
-  jotformId: "200772027851452",
+  jotformId: "90447985712467",
 
   body: [
     "As the **digital marketing** industry is constantly shifting, so is the need for content marketing as an essential baseline niche of it. Frankly speaking, content is the medium through which brands can hope to properly establish a relationship with their consumer audience. And as demographics and attitudes are constantly shifting, there is a need to look at the most relevant best practices for the year 2019. From **website content** to other more recently popularised media representations, all of them are shaking up the entire industry in very short intervals.",
