@@ -56,37 +56,40 @@ export function EmbedGate({
   return (
     <div
       className={cn(
-        "relative flex w-full items-center justify-center overflow-hidden rounded-lg border border-line bg-surface-muted",
+        "relative flex w-full justify-center overflow-hidden rounded-lg border border-line bg-surface-muted",
+        poster ? "items-end" : "items-center",
         className,
       )}
     >
       {poster ? (
-        <>
-          <Image
-            src={poster}
-            alt=""
-            fill
-            priority
-            sizes="(min-width: 1024px) 48rem, 100vw"
-            className="object-cover"
-          />
-          <span aria-hidden="true" className="absolute inset-0 bg-ink/70" />
-        </>
+        <Image
+          src={poster}
+          alt=""
+          fill
+          priority
+          sizes="(min-width: 1024px) 48rem, 100vw"
+          className="object-cover"
+        />
       ) : null}
+      {/* Over a poster the controls sit in a strip along the bottom, since the
+          artwork carries its own title. */}
       <div
         className={cn(
-          "relative flex flex-col items-center gap-4 p-6 text-center",
-          poster ? "on-dark text-white" : "text-ink-soft",
+          "relative flex flex-col items-center text-center",
+          poster
+            ? "on-dark w-full gap-2 bg-ink/85 p-3 text-xs text-white sm:flex-row sm:gap-5 sm:px-6 sm:py-4 sm:text-left sm:text-sm sm:leading-relaxed"
+            : "gap-3 p-6 text-sm leading-relaxed text-ink-soft",
         )}
       >
         <Button
           type="button"
           onClick={() => setLoaded(true)}
           aria-label={`${cta}: ${title}`}
+          className="shrink-0"
         >
           {cta}
         </Button>
-        <p className="max-w-[36ch] text-sm leading-relaxed">{note}</p>
+        <p className="max-w-[40ch]">{note}</p>
       </div>
     </div>
   );
