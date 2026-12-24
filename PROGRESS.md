@@ -6,9 +6,38 @@ Last updated: 2026-12-24
 
 Entries before December 2026 are in `docs/progress-archive.md`.
 
+## Privacy and site basics, 2026-12-24
+
+On branch `feat/privacy-and-site-basics`, from main after PR #18. Not merged or
+deployed.
+
+- No cookie banner, on user direction: the site sets no cookies and has no
+  tracking. To keep that true, the LinkedIn post (marketing automation
+  roundtable) and the two SlideShare decks (HYSEA 2020, content marketing
+  launch) now load on click through `src/components/media/embed-gate.tsx`.
+- The contact and application forms carry a line with their purpose and a link
+  to the policy (`privacy-note.tsx`).
+- `next.config.mjs`: security headers on every response, `X-Powered-By` off, and
+  a permanent redirect from www.researchnxt.com to researchnxt.com.
+- Added `public/favicon.ico` and `src/app/apple-icon.png`, both from
+  `icon.svg`.
+- Privacy policy revised in its own commit, a DRAFT needing the user's approval:
+  form fields, job applications, services used and cookies. The effective date
+  should be the day it goes live. It gives no retention period, and any other
+  tool that receives the form data still has to be named.
+- Google Analytics: property "researchnxt.com - GA4" (G-DKGKDF0VHH) exists but
+  has received nothing since about 10 September 2026; this site never carried
+  its tag. Not added. It would need a consent banner first.
+- researchnxt.com already serves this Next.js site, on an older build that still
+  has the Jotform iframes, whose captchas have been removed. Deploying main
+  fixes that.
+- Verified: lint clean. Not run: a build, or a check of the headers, redirect,
+  embeds and forms in a browser. After deploying, check that www redirects once
+  and does not loop.
+
 ## Repository tidy-up, 2026-12-24
 
-On branch `refactor/tidy-up`, one commit per step, not merged or deployed. No
+Merged to main in PR #18, one commit per step. Deploy not recorded. No
 change to URLs, copy or design intended.
 
 - Removed: the unused `hero-field.tsx` and `hero-questions.tsx` with their CSS,
