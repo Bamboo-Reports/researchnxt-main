@@ -14,6 +14,13 @@ import {
   getPerspectiveInterviews,
   interviewHref,
 } from "@/content/experts-view";
+import {
+  countPages,
+  pageItems,
+  resolvePage,
+  type LibraryPageProps,
+  type SearchParams,
+} from "@/lib/library-pager";
 import { step } from "@/lib/motion";
 import type { ExpertInterview } from "@/content/experts-view";
 
@@ -26,26 +33,15 @@ import type { ExpertInterview } from "@/content/experts-view";
  * where they were. A section with no interviews yet is not rendered.
  */
 
-type SearchParams = Record<string, string | string[] | undefined>;
-type Params = { searchParams: Promise<SearchParams> };
-
 const PER_PAGE = 6;
 const PATH = "/resources/experts-view";
-
-/** Clamps whatever arrived in a page param to a real page number. */
-function resolvePage(raw: string | string[] | undefined, totalPages: number) {
-  const value = Array.isArray(raw) ? raw[0] : raw;
-  const parsed = Number.parseInt(value ?? "1", 10);
-  if (!Number.isFinite(parsed)) return 1;
-  return Math.min(Math.max(parsed, 1), totalPages);
-}
 
 /** Every section's page param, resolved and clamped against its own length. */
 function resolveSections(searchParams: SearchParams) {
   return expertPerspectives
     .map((perspective) => {
       const interviews = getPerspectiveInterviews(perspective.id);
-      const totalPages = Math.max(1, Math.ceil(interviews.length / PER_PAGE));
+      const totalPages = countPages(interviews.length, PER_PAGE);
       const current = resolvePage(searchParams[perspective.param], totalPages);
       return { ...perspective, interviews, totalPages, current };
     })
@@ -71,7 +67,7 @@ function buildHref(searchParams: SearchParams, param: string, page: number) {
 
 export async function generateMetadata({
   searchParams,
-}: Params): Promise<Metadata> {
+}: LibraryPageProps): Promise<Metadata> {
   const params = await searchParams;
   const sections = resolveSections(params);
   const paged = sections.filter((section) => section.current > 1);
@@ -124,7 +120,7 @@ function InterviewCard({
   );
 }
 
-export default async function ExpertsViewPage({ searchParams }: Params) {
+export default async function ExpertsViewPage({ searchParams }: LibraryPageProps) {
   const params = await searchParams;
   const sections = resolveSections(params);
 
@@ -148,8 +144,11 @@ export default async function ExpertsViewPage({ searchParams }: Params) {
       ) : null}
 
       {sections.map((section, index) => {
-        const start = (section.current - 1) * PER_PAGE;
-        const interviews = section.interviews.slice(start, start + PER_PAGE);
+        const interviews = pageItems(
+          section.interviews,
+          section.current,
+          PER_PAGE,
+        );
 
         return (
           <Section

@@ -67,15 +67,14 @@ library.
 - **Server components by default.** The navbar, the three forms, the form anchor
   bar (`FormAnchorBar`), the three motion
   components (`Reveal`, `FigureValue`, `SeasonalSnowfall`), the two scrolling rails
-  (`QuoteCarousel`, `ReportCardRail`), the two hero components
-  (`HeroQuestions`, `HeroField`, both currently unused) and `VideoEmbed`, which keeps a
+  (`QuoteCarousel`, `ReportCardRail`) and `VideoEmbed`, which keeps a
   YouTube recording a poster until it is clicked, are the only client
   components.
-- **GSAP is in the stack for authored motion** (currently only in the
-  unused hero components; the homepage hero is static on user direction).
-  Content must stay visible by default: GSAP animates
-  FROM hidden states only when `data-motion="on"`, never hides content in
-  CSS awaiting a script. CSS keyframes remain the tool for ambient loops.
+- **Large page templates are split into bands.** The report landing's live in
+  `src/components/report-landing/`, the event page's in `src/components/event/`;
+  the page file decides which bands run and in what order.
+- **Redirects live in `src/config/redirects.mjs`**, which `next.config.mjs`
+  imports.
 - Run `npm run lint` before considering work done; `src/` must be warning-free.
 
 ## Phase markers

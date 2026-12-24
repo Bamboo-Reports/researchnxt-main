@@ -1,24 +1,21 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DownloadForm } from "@/components/forms/download-form";
-import { VideoEmbed } from "@/components/media/video-embed";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { ClientStoryBand } from "@/components/event/client-story-band";
+import { EventBlocks } from "@/components/event/event-blocks";
+import { QuotesBand } from "@/components/event/quotes-band";
+import { ReportBand } from "@/components/event/report-band";
+import { SessionsBand } from "@/components/event/sessions-band";
+import { SpeakersBand } from "@/components/event/speakers-band";
+import { WriteUpBand } from "@/components/event/write-up-band";
 import { Reveal } from "@/components/motion/reveal";
 import { Container } from "@/components/ui/container";
-import { Emphasised } from "@/components/ui/emphasis";
-import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
-import { SocialIcon } from "@/components/ui/social-icon";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { Breadcrumbs } from "@/components/breadcrumbs";
-import { getDownloadForm } from "@/content/download-forms";
-import type { Event as EventRecord } from "@/content/events";
 import { eventHref, events, eventsLibrary, getEvent } from "@/content/events";
-import { getExpertInterview, interviewHref } from "@/content/experts-view";
 import { getInsightProject } from "@/content/insights";
-import { getSuccessStory, successStoryHref } from "@/content/success-stories";
-import { delay, step } from "@/lib/motion";
+import { step } from "@/lib/motion";
 import { og } from "@/lib/og";
 
 /**
@@ -29,152 +26,6 @@ import { og } from "@/lib/og";
  */
 
 type Params = { params: Promise<{ project: string; event: string }> };
-
-/**
- * A speaker's initials, for the disc that stands in where a source page
- * published no portrait. Honorifics are dropped so "Dr Ulrich Spiesshofer"
- * reads US rather than DU.
- */
-const HONORIFICS = new Set([
-  "dr",
-  "dr.",
-  "mr",
-  "mr.",
-  "ms",
-  "ms.",
-  "mrs",
-  "mrs.",
-  "prof",
-  "prof.",
-]);
-
-function initials(name: string) {
-  const words = name
-    .split(/\s+/)
-    .filter((word) => word && !HONORIFICS.has(word.toLowerCase()));
-  const first = words[0]?.[0] ?? "";
-  const last = words.length > 1 ? (words[words.length - 1][0] ?? "") : "";
-  return (first + last).toUpperCase();
-}
-
-type Speaker = NonNullable<EventRecord["speakers"]>[number];
-type SpeakerGroup = { title?: string; items: Speaker[] };
-type SpeakersProps = { groups: SpeakerGroup[]; project: string };
-
-/** The name, carrying the LinkedIn profile where the event sets one, as
-    every speaker variant renders it. */
-function SpeakerNameLink({ speaker }: { speaker: Speaker }) {
-  if (!speaker.linkedIn) {
-    return (
-      <span className="text-base font-semibold text-ink">{speaker.name}</span>
-    );
-  }
-  return (
-    <a
-      href={speaker.linkedIn}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="group flex items-center gap-2 text-base font-semibold text-ink transition-colors duration-200 [transition-timing-function:var(--ease-out-quart)] hover:text-accent"
-    >
-      {speaker.name}
-      <SocialIcon
-        label="LinkedIn"
-        className="size-3.5 shrink-0 opacity-70 transition-opacity duration-200 group-hover:opacity-100"
-      />
-      <span className="sr-only">on LinkedIn (opens in a new tab)</span>
-    </a>
-  );
-}
-
-/** The way through to a speaker's published interview, where one exists. */
-function SpeakerInterviewLink({
-  project,
-  speaker,
-}: {
-  project: string;
-  speaker: Speaker;
-}) {
-  const interview = speaker.interview
-    ? getExpertInterview(project, speaker.interview)
-    : undefined;
-  if (!interview) return null;
-  return (
-    <Link
-      href={interviewHref(interview)}
-      className="mt-1 self-start text-sm font-semibold text-accent hover:text-accent-hover"
-    >
-      Read the interview
-    </Link>
-  );
-}
-
-/** Group subheading, shared by every speaker variant. */
-function SpeakerGroupTitle({ title }: { title?: string }) {
-  if (!title) return null;
-  return (
-    <h3 className="mb-6 text-headline font-display-soft text-ink">{title}</h3>
-  );
-}
-
-/** The speaker cards: each on a white bordered tile, three across, the
-    panel as a plate of cards. Chosen from a four-way variant review. */
-function SpeakersTiles({ groups, project }: SpeakersProps) {
-  return (
-    <>
-      {groups.map((group, groupIndex) => (
-        <div
-          key={group.title ?? "all"}
-          className={groupIndex > 0 ? "mt-12" : undefined}
-        >
-          <SpeakerGroupTitle title={group.title} />
-          <Reveal
-            as="ul"
-            className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
-          >
-            {group.items.map((speaker, index) => (
-              <li
-                key={speaker.name}
-                style={step(index)}
-                className="flex items-start gap-4 rounded-md border border-line bg-surface p-5"
-              >
-                {speaker.image ? (
-                  <Image
-                    src={speaker.image}
-                    alt=""
-                    width={112}
-                    height={112}
-                    loading="lazy"
-                    sizes="56px"
-                    className="size-14 shrink-0 rounded-full border border-line object-cover"
-                  />
-                ) : (
-                  <span
-                    aria-hidden="true"
-                    className="flex size-14 shrink-0 items-center justify-center rounded-full border border-line bg-surface-muted text-sm font-semibold text-ink-muted"
-                  >
-                    {initials(speaker.name)}
-                  </span>
-                )}
-                <span className="flex min-w-0 flex-col gap-0.5">
-                  <SpeakerNameLink speaker={speaker} />
-                  <span className="text-sm leading-relaxed text-ink-soft">
-                    {speaker.role}
-                  </span>
-                  {speaker.company ? (
-                    <span className="text-sm font-semibold leading-relaxed text-ink-muted">
-                      {speaker.company}
-                    </span>
-                  ) : null}
-                  <SpeakerInterviewLink project={project} speaker={speaker} />
-                </span>
-              </li>
-            ))}
-          </Reveal>
-        </div>
-      ))}
-    </>
-  );
-}
 
 export function generateStaticParams() {
   return events.map((event) => ({
@@ -201,47 +52,10 @@ export default async function EventPage({ params }: Params) {
   const event = getEvent(project, slug);
   if (!event) notFound();
 
-  /* An event with recordings leads with them: the poster stills are the
-     artwork, so the banner is dropped and the write-up follows the sessions
-     rather than preceding them. Everything else keeps the write-up band. */
-  const hasSessions = Boolean(event.sessions?.length);
-  const introBody = hasSessions ? undefined : event.body;
-
-  /* The write-up band's left column. Where it is empty the facts stand on
-     their own, so they run the full width rather than leaving a column of
-     air beside them. */
-  const hasPiece = Boolean(event.video || !hasSessions || introBody?.length);
-  const hasAside = Boolean(event.facts?.length || event.jotformId);
-  const intro = hasPiece || hasAside;
-
-  /* The client story band, where the event names one. Resolved here so the
-     band is dropped whole if the story record is ever renamed away. */
-  const clientStory = event.clientStory;
-  const story = clientStory
-    ? getSuccessStory(project, clientStory.story)
-    : undefined;
-
   const programme = getInsightProject(project);
   const reportHref = programme?.reportSlug
     ? `/resources/reports-whitepapers/${programme.reportSlug}`
     : undefined;
-
-  /* Speakers under the headings the source files them under, in the order
-     those headings first appear. An event that groups nobody comes back as a
-     single untitled set, which renders exactly as it did before grouping
-     existed. */
-  const speakerGroups: {
-    title?: string;
-    items: NonNullable<typeof event.speakers>;
-  }[] = [];
-  for (const speaker of event.speakers ?? []) {
-    const last = speakerGroups[speakerGroups.length - 1];
-    if (last && last.title === speaker.group) {
-      last.items.push(speaker);
-    } else {
-      speakerGroups.push({ title: speaker.group, items: [speaker] });
-    }
-  }
 
   return (
     <main id="main">
@@ -273,362 +87,18 @@ export default async function EventPage({ params }: Params) {
         </Container>
       </Section>
 
-      {/* The write-up band, and only where there is a write-up. An event whose
-          record is its recordings and its speakers goes straight from the
-          title to the sessions rather than opening on a banner with nothing
-          under it. */}
-      {intro ? (
-        <Section spacing="default">
-          <Container>
-            {/* Two columns whenever there is anything to park beside the piece,
-              on the interview pages' measurements so the two read as one
-              template. With no piece the facts take the width instead. */}
-            <div
-              className={
-                !hasPiece
-                  ? "grid gap-12"
-                  : hasAside
-                    ? "grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,23rem)] lg:gap-16"
-                    : "grid gap-12"
-              }
-            >
-              {hasPiece ? (
-                <div className="flex flex-col gap-8">
-                  {/* Where a recap has a highlights reel it opens with it, in
-                  place of the banner, which is the order the source uses.
-                  Not lazy here: above the fold, it is the first thing. */}
-                  {event.video && "linkedInPost" in event.video ? (
-                    <iframe
-                      src={`https://www.linkedin.com/embed/feed/update/${event.video.linkedInPost}?compact=1`}
-                      title={event.video.caption}
-                      allowFullScreen
-                      className="anim-rise aspect-[71/45] w-full rounded-lg border border-line"
-                    />
-                  ) : event.video ? (
-                    <div className="anim-rise">
-                      <VideoEmbed
-                        videoId={event.video.youTubeId}
-                        poster={event.video.poster ?? event.image}
-                        title={event.video.caption}
-                      />
-                    </div>
-                  ) : (
-                    <Image
-                      src={event.image}
-                      alt={event.imageAlt}
-                      width={1280}
-                      height={583}
-                      priority
-                      className="anim-rise aspect-video w-full rounded-lg border border-line object-cover"
-                    />
-                  )}
-                  {introBody?.length ? (
-                    <div className="flex flex-col gap-5">
-                      {introBody.map((block) =>
-                        typeof block === "string" ? (
-                          <p
-                            key={block}
-                            className="text-base leading-relaxed text-ink-soft"
-                          >
-                            <Emphasised text={block} />
-                          </p>
-                        ) : "heading" in block ? (
-                          <h2
-                            key={block.heading}
-                            className="mt-4 text-title font-display-soft text-ink"
-                          >
-                            {block.heading}
-                          </h2>
-                        ) : "image" in block ? (
-                          <Image
-                            key={block.image}
-                            src={block.image}
-                            alt={block.alt}
-                            width={2048}
-                            height={1152}
-                            loading="lazy"
-                            sizes="(min-width: 1024px) 34rem, (min-width: 640px) 60vw, 100vw"
-                            className="my-2 aspect-video w-full rounded-md border border-line object-cover"
-                          />
-                        ) : (
-                          <ul
-                            key={block.list.join("")}
-                            className="flex flex-col gap-3"
-                          >
-                            {block.list.map((item) => (
-                              <li
-                                key={item}
-                                className="flex gap-3 text-base leading-relaxed text-ink-soft"
-                              >
-                                <span
-                                  aria-hidden="true"
-                                  className="mt-2.5 h-1 w-3 shrink-0 rounded-[1px] bg-signal"
-                                />
-                                <span>
-                                  <Emphasised text={item} />
-                                </span>
-                              </li>
-                            ))}
-                          </ul>
-                        ),
-                      )}
-                    </div>
-                  ) : null}
-                </div>
-              ) : null}
+      <WriteUpBand event={event} />
 
-              {/* The column beside the piece: the event's own facts where the
-                source lists them, and the download form where it has one.
-                A conference participation has neither, so the aside is
-                dropped and the body runs the full width. */}
-              {hasAside ? (
-                <aside
-                  className={
-                    hasPiece
-                      ? "flex flex-col gap-10 lg:sticky lg:top-32 lg:self-start"
-                      : "flex flex-col gap-10"
-                  }
-                >
-                  {event.facts?.length ? (
-                    /* Stacked beside a piece, spread across the width when
-                       they stand alone. */
-                    <dl
-                      className={
-                        hasPiece
-                          ? "flex flex-col"
-                          : "grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-4"
-                      }
-                    >
-                      {event.facts.map((fact, index) => (
-                        <div
-                          key={fact.label}
-                          className={
-                            hasPiece
-                              ? `flex flex-col gap-1 py-4 ${
-                                  index > 0 ? "border-t border-line" : "pt-0"
-                                }`
-                              : "flex flex-col gap-1 border-t border-line pt-4"
-                          }
-                        >
-                          <dt className="text-sm font-semibold text-ink-muted">
-                            {fact.label}
-                          </dt>
-                          <dd className="text-base leading-relaxed text-ink">
-                            {fact.value}
-                          </dd>
-                        </div>
-                      ))}
-                    </dl>
-                  ) : null}
-
-                  {event.jotformId ? (
-                    <div
-                      id="download"
-                      className="anim-rise scroll-mt-32"
-                      style={delay(160)}
-                    >
-                      <DownloadForm form={getDownloadForm(event.jotformId)} />
-                    </div>
-                  ) : null}
-                </aside>
-              ) : null}
-            </div>
-          </Container>
-        </Section>
-      ) : null}
-
-      {/* The programme as it ran. The opening session leads at full width
-          because it is the keynote and the source page gives it the same
-          weight; the rest sit three up beneath it. */}
       {event.sessions?.length ? (
-        <Section bordered spacing="tight">
-          <Container>
-            <SectionHeading
-              eyebrow="From the day"
-              title="Watch the sessions"
-              className="mb-10"
-            />
-            <Reveal
-              as="ul"
-              className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3"
-            >
-              {event.sessions.map((session, index) => {
-                /* The opening session runs the width of the band with its
-                   label set beside it, so the row that follows reads as the
-                   rest of the programme rather than as four equal clips.
-                   A lone recording has no row to lead, so it stacks instead:
-                   the film at the reading measure with its name under it,
-                   rather than a caption stranded in an empty right column. */
-                const only = event.sessions?.length === 1;
-                const lead = index === 0 && !only;
-
-                return (
-                  <li
-                    key={session.videoId}
-                    style={step(index)}
-                    className={
-                      only
-                        ? "mx-auto flex w-full max-w-4xl flex-col gap-4 lg:col-span-3"
-                        : lead
-                          ? "grid items-center gap-6 lg:col-span-3 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-10"
-                          : "flex flex-col gap-4"
-                    }
-                  >
-                    <VideoEmbed
-                      videoId={session.videoId}
-                      poster={session.poster}
-                      title={`${session.kind}: ${session.title}`}
-                    />
-                    <div className="flex flex-col gap-1">
-                      <span className="text-sm font-semibold text-ink-muted">
-                        {session.kind}
-                      </span>
-                      <span
-                        className={
-                          lead || only
-                            ? "text-title font-display-soft text-ink"
-                            : "text-base leading-relaxed text-ink"
-                        }
-                      >
-                        {session.title}
-                      </span>
-                    </div>
-                  </li>
-                );
-              })}
-            </Reveal>
-
-            {/* The write-up sits here rather than above, because the
-                recordings are what the page leads with. */}
-            {hasSessions && event.body?.length ? (
-              <div className="mt-10 flex flex-col gap-5 border-t border-line pt-8">
-                {event.body.map((block) =>
-                  typeof block === "string" ? (
-                    <p
-                      key={block}
-                      className="text-base leading-relaxed text-ink-soft"
-                    >
-                      <Emphasised text={block} />
-                    </p>
-                  ) : "heading" in block ? (
-                    <h3
-                      key={block.heading}
-                      className="mt-4 text-title font-display-soft text-ink"
-                    >
-                      {block.heading}
-                    </h3>
-                  ) : "image" in block ? (
-                    <Image
-                      key={block.image}
-                      src={block.image}
-                      alt={block.alt}
-                      width={2048}
-                      height={1152}
-                      loading="lazy"
-                      sizes="(min-width: 1024px) 34rem, (min-width: 640px) 60vw, 100vw"
-                      className="my-2 aspect-video w-full rounded-md border border-line object-cover"
-                    />
-                  ) : (
-                    <ul
-                      key={block.list.join("")}
-                      className="flex flex-col gap-3"
-                    >
-                      {block.list.map((item) => (
-                        <li
-                          key={item}
-                          className="flex gap-3 text-base leading-relaxed text-ink-soft"
-                        >
-                          <span
-                            aria-hidden="true"
-                            className="mt-2.5 h-1 w-3 shrink-0 rounded-[1px] bg-signal"
-                          />
-                          <span>
-                            <Emphasised text={item} />
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  ),
-                )}
-              </div>
-            ) : null}
-          </Container>
-        </Section>
+        <SessionsBand event={event} sessions={event.sessions} />
       ) : null}
 
-      {/* What the interviewees said, as the source runs it beside the
-          recording: the quote carries the card, the attribution sits under
-          it, and the whole card is the way into the full interview. */}
       {event.quotes?.length ? (
-        <Section surface="subtle" bordered spacing="tight">
-          <Container>
-            <SectionHeading
-              eyebrow="From the interviews"
-              title="What the leaders said"
-              className="mb-10"
-            />
-            <Reveal as="ul" className="grid gap-6 md:grid-cols-2">
-              {event.quotes.map((quote, index) => {
-                const interview = getExpertInterview(
-                  event.project,
-                  quote.interview,
-                );
-                if (!interview) return null;
-
-                return (
-                  <li key={quote.interview} style={step(index)}>
-                    <Link
-                      href={interviewHref(interview)}
-                      className="flex h-full flex-col gap-5 rounded-lg border border-line bg-surface p-6 transition-colors duration-200 [transition-timing-function:var(--ease-out-quart)] hover:border-accent sm:p-8"
-                    >
-                      <span
-                        aria-hidden="true"
-                        className="h-1 w-8 rounded-[1px] bg-signal"
-                      />
-                      <blockquote className="text-title font-display-soft leading-snug text-ink">
-                        {quote.text}
-                      </blockquote>
-                      <span className="mt-auto flex items-center gap-4">
-                        {quote.image ? (
-                          <Image
-                            src={quote.image}
-                            alt=""
-                            width={112}
-                            height={112}
-                            loading="lazy"
-                            sizes="56px"
-                            className="size-14 shrink-0 rounded-full border border-line object-cover"
-                          />
-                        ) : null}
-                        <span className="flex flex-col gap-0.5">
-                          <span className="text-base font-semibold text-ink">
-                            {quote.name}
-                          </span>
-                          <span className="text-sm leading-relaxed text-ink-soft">
-                            {quote.role}
-                          </span>
-                          <span className="mt-1 text-sm font-semibold text-accent">
-                            Read the full interview
-                          </span>
-                        </span>
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </Reveal>
-          </Container>
-        </Section>
+        <QuotesBand quotes={event.quotes} project={event.project} />
       ) : null}
 
       {event.speakers?.length ? (
-        <Section surface="subtle" bordered spacing="tight">
-          <Container>
-            <SectionHeading title="Who spoke" className="mb-10" />
-            <SpeakersTiles groups={speakerGroups} project={event.project} />
-
-          </Container>
-        </Section>
+        <SpeakersBand speakers={event.speakers} project={event.project} />
       ) : null}
 
       {/* Photographs from the day, below the speakers so the record of who
@@ -666,50 +136,7 @@ export default async function EventPage({ params }: Params) {
         <Section surface="subtle" bordered spacing="tight">
           <Container>
             <div className="flex flex-col gap-5">
-              {event.bodyAfterSpeakers.map((block) =>
-                typeof block === "string" ? (
-                  <p
-                    key={block}
-                    className="text-base leading-relaxed text-ink-soft"
-                  >
-                    <Emphasised text={block} />
-                  </p>
-                ) : "list" in block ? (
-                  <ul key={block.list.join("")} className="flex flex-col gap-3">
-                    {block.list.map((item) => (
-                      <li
-                        key={item}
-                        className="flex gap-3 text-base leading-relaxed text-ink-soft"
-                      >
-                        <span
-                          aria-hidden="true"
-                          className="mt-2.5 h-1 w-3 shrink-0 rounded-[1px] bg-signal"
-                        />
-                        <span>
-                          <Emphasised text={item} />
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                ) : "heading" in block ? (
-                  <h2
-                    key={block.heading}
-                    className="text-headline font-display-soft text-ink"
-                  >
-                    {block.heading}
-                  </h2>
-                ) : (
-                  <Image
-                    key={block.image}
-                    src={block.image}
-                    alt={block.alt}
-                    width={1280}
-                    height={720}
-                    loading="lazy"
-                    className="w-full rounded-lg border border-line object-cover"
-                  />
-                ),
-              )}
+              <EventBlocks blocks={event.bodyAfterSpeakers} closing />
             </div>
           </Container>
         </Section>
@@ -746,114 +173,12 @@ export default async function EventPage({ params }: Params) {
         </Section>
       ) : null}
 
-      {/* The report the event launched. Copy at left on the reading measure,
-          the cover mockup at right, which is the order the source panel uses
-          and the one the report landings already follow. */}
       {event.reportBand && reportHref ? (
-        <Section bordered spacing="tight">
-          <Container>
-            <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-              <div className="anim-rise flex flex-col gap-6">
-                <SectionHeading
-                  title={event.reportBand.title}
-                  lede={event.reportBand.subtitle}
-                  size="headline"
-                />
-                {event.reportBand.facts?.length ? (
-                  <ul className="flex flex-col gap-3">
-                    {event.reportBand.facts.map((fact) => (
-                      <li
-                        key={fact.label}
-                        className="flex gap-3 text-base leading-relaxed text-ink-soft"
-                      >
-                        <span
-                          aria-hidden="true"
-                          className="mt-2.5 h-1 w-3 shrink-0 rounded-[1px] bg-signal"
-                        />
-                        <span>
-                          <span className="font-semibold text-ink">
-                            {fact.label}
-                          </span>
-                          , {fact.value}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                ) : null}
-                <div className="pt-1">
-                  <Button href={reportHref}>Read the full report</Button>
-                </div>
-              </div>
-
-              <Image
-                src={event.reportBand.artwork}
-                alt={event.reportBand.artworkAlt}
-                width={768}
-                height={912}
-                loading="lazy"
-                sizes="(min-width: 1024px) 28rem, 70vw"
-                className="anim-rise mx-auto w-full max-w-sm lg:justify-self-end"
-                style={delay(120)}
-              />
-            </div>
-          </Container>
-        </Section>
+        <ReportBand report={event.reportBand} href={reportHref} />
       ) : null}
 
-      {/* The client half of the engagement, on the report landing's own
-          measurements so the two pages carry one band: the microsite's
-          testimonial artwork and the CTA at left, the engagement facts at
-          right. */}
-      {clientStory && story ? (
-        <Section bordered spacing="tight">
-          <Container>
-            <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
-              <div className="anim-rise flex flex-col gap-5">
-                <SectionHeading title="Client success story" size="headline" />
-                <Link
-                  href={successStoryHref(story)}
-                  className="group block max-w-[32rem] overflow-hidden rounded-lg border border-line transition-colors duration-200 [transition-timing-function:var(--ease-out-quart)] hover:border-accent"
-                >
-                  <Image
-                    src={clientStory.card}
-                    alt={story.title}
-                    width={1024}
-                    height={576}
-                    loading="lazy"
-                    sizes="(min-width: 1024px) 32rem, 100vw"
-                    className="aspect-video w-full object-cover"
-                  />
-                </Link>
-                <div className="pt-1">
-                  <Button href={successStoryHref(story)} variant="secondary">
-                    Read the story
-                  </Button>
-                </div>
-              </div>
-
-              {/* Verbatim from the source, pipes, capitals and en dash
-                  included, as the report landing carries them. */}
-              <dl
-                className="anim-rise grid gap-x-8 gap-y-5 sm:grid-cols-2"
-                style={delay(120)}
-              >
-                {clientStory.facts.map((fact) => (
-                  <div
-                    key={fact.label}
-                    className="flex flex-col gap-1 border-t border-line pt-4"
-                  >
-                    <dt className="text-sm font-semibold text-ink-muted">
-                      {fact.label}
-                    </dt>
-                    <dd className="text-base leading-relaxed text-ink">
-                      {fact.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </Container>
-        </Section>
+      {event.clientStory ? (
+        <ClientStoryBand clientStory={event.clientStory} project={project} />
       ) : null}
     </main>
   );

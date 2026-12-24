@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/page-hero";
@@ -8,6 +7,7 @@ import { TrailingArrow } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { reportShelf, reportsLibrary } from "@/content/resources";
+import { createLibraryPager, type LibraryPageProps } from "@/lib/library-pager";
 import { step } from "@/lib/motion";
 
 /**
@@ -17,46 +17,20 @@ import { step } from "@/lib/motion";
  * at three shelf rows per view.
  */
 
-type SearchParams = Record<string, string | string[] | undefined>;
-type Params = { searchParams: Promise<SearchParams> };
+const pager = createLibraryPager({
+  path: "/resources/reports-whitepapers",
+  items: reportShelf,
+  perPage: 12,
+  title: reportsLibrary.title,
+  description: reportsLibrary.lede,
+});
 
-const PER_PAGE = 12;
-const PATH = "/resources/reports-whitepapers";
-
-const totalPages = Math.max(1, Math.ceil(reportShelf.length / PER_PAGE));
-
-/** Clamps whatever arrived in the page param to a real page number. */
-function resolvePage(raw: string | string[] | undefined) {
-  const value = Array.isArray(raw) ? raw[0] : raw;
-  const parsed = Number.parseInt(value ?? "1", 10);
-  if (!Number.isFinite(parsed)) return 1;
-  return Math.min(Math.max(parsed, 1), totalPages);
+export function generateMetadata({ searchParams }: LibraryPageProps) {
+  return pager.metadata(searchParams);
 }
 
-/** Page 1 canonicalises to the bare path, so there is no `?page=1` URL. */
-function pageHref(page: number) {
-  return page > 1 ? `${PATH}?page=${page}` : PATH;
-}
-
-export async function generateMetadata({
-  searchParams,
-}: Params): Promise<Metadata> {
-  const current = resolvePage((await searchParams).page);
-
-  return {
-    title:
-      current > 1
-        ? `${reportsLibrary.title}, page ${current}`
-        : reportsLibrary.title,
-    description: reportsLibrary.lede,
-    alternates: { canonical: pageHref(current) },
-  };
-}
-
-export default async function ReportsWhitepapersPage({ searchParams }: Params) {
-  const current = resolvePage((await searchParams).page);
-  const start = (current - 1) * PER_PAGE;
-  const page = reportShelf.slice(start, start + PER_PAGE);
+export default async function ReportsWhitepapersPage({ searchParams }: LibraryPageProps) {
+  const { current, items: page } = await pager.resolve(searchParams);
 
   return (
     <main id="main">
@@ -129,8 +103,8 @@ export default async function ReportsWhitepapersPage({ searchParams }: Params) {
           <Pagination
             label="Reports pages"
             current={current}
-            totalPages={totalPages}
-            href={pageHref}
+            totalPages={pager.totalPages}
+            href={pager.href}
           />
         </Container>
       </Section>

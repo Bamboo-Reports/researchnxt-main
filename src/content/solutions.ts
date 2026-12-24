@@ -6,7 +6,7 @@ import type { SolutionPage } from "./types";
  *   /account-intelligence/  /research-based-marketing/
  * GCC Intelligence is represented by an external Bamboo Reports link below.
  * Prospect Database was retired; its addresses redirect to Account
- * Intelligence (see next.config.mjs).
+ * Intelligence (see config/redirects.mjs).
  */
 
 const accountIntelligence: SolutionPage = {

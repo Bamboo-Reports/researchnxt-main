@@ -56,7 +56,8 @@ The rules that follow from this:
   folder per project (`src/content/insights/<project>/<article>.ts`,
   `src/content/experts-view/<project>/<person>.ts`), and where the same name
   appears in two projects the registry aliases the import rather than renaming
-  the route.
+  the route. Report landings have no project level, so they are one file each:
+  `src/content/resources/<report>.ts`.
 - **Do not repeat the project in the leaf slug.** The source article
   "Implementor's Guide to AI: Finance Leaders …" is
   `/resources/insights/implementors-guide-to-ai/finance-leaders-…`, not
@@ -74,8 +75,8 @@ The rules that follow from this:
   `/resources/success-stories` and `/resources/reports-whitepapers`, each a
   grid. The intermediate `/resources/<library>/<project>` has no page of its
   own.
-- **A moved WordPress URL gets an explicit redirect** in `next.config.mjs`,
-  listed one by one. Content prefixes are never redirected as a rule while some
+- **A moved WordPress URL gets an explicit redirect** in
+  `src/config/redirects.mjs`, listed one by one. Content prefixes are never redirected as a rule while some
   of their pages still have no target here.
 
 Each project registry (`insightProjects`, `expertProjects`) is the single
