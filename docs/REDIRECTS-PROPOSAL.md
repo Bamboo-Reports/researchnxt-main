@@ -1,7 +1,7 @@
 # Redirect proposal, WordPress to Next
 
 Review sheet for the old URLs in `hosted-routes.md` that had no redirect in
-`next.config.mjs`.
+`src/config/redirects.mjs`.
 
 **Status: complete apart from the three terms pages.** 39 of the rows in this
 sheet are live in the redirect map, which now carries 210 rules in total; the
@@ -12,7 +12,7 @@ rest of the sheet is deliberately left to 404.
 | | Count |
 |---|---:|
 | Canonical old URLs in `hosted-routes.md` | 496 |
-| Redirected in `next.config.mjs` | 207 |
+| Redirected in `src/config/redirects.mjs` | 207 |
 | Left to 404 on your instruction, including the 191 archives | 262 |
 | Download pages, excluded from this sheet at the start | 22 |
 | Query-string URLs that need no rule, section 15 | 2 |
@@ -33,7 +33,7 @@ this sheet is a lost interview.
 
 Legend for the last column:
 
-- **Done** means the rule is live in `next.config.mjs`. These were the "Safe" rows, the old page and the new page being the same content. Nothing left to do on them.
+- **Done** means the rule is live in `src/config/redirects.mjs`. These were the "Safe" rows, the old page and the new page being the same content. Nothing left to do on them.
 - **Dropped** means you decided the URL should be left to 404. No rule, deliberately.
 - **Judgment** means there is a reasonable nearest page but it is not the same content.
 - **Decide** means there is no equivalent on the new site at all, and the proposal is my suggestion only.
@@ -56,7 +56,7 @@ Legend for the last column:
 | `/pd-datasheet-download` | `/solutions/account-intelligence` | Done. Prospect Database was retired. |
 | `/solutions/prospect-database` | `/solutions/account-intelligence` | Done. The retired solution page. |
 | `/thank-you-for-early-access-req` | *(none)* | **Dropped** on your instruction, left to 404. |
-| `/survey-terms`, `/survey-terms-conditions` | *(none)* | Decide. Already flagged in `next.config.mjs`: the terms pages were pulled, so there is no honest target. Leaving them to 404 is the current position. |
+| `/survey-terms`, `/survey-terms-conditions` | *(none)* | Decide. Already flagged in `src/config/redirects.mjs`: the terms pages were pulled, so there is no honest target. Leaving them to 404 is the current position. |
 | `/raffle-terms-conditions` | *(none)* | Decide. Same as above, Zoho Qatar raffle terms. |
 
 ## 2. Report and microsite landings (14)
@@ -241,5 +241,5 @@ target while the terms content stays pulled, so they 404 today. That is a
 content decision rather than a redirect one.
 
 Every other URL in `hosted-routes.md` is either redirected or deliberately left
-to 404, and each deliberate gap carries a NOTE comment in `next.config.mjs`
+to 404, and each deliberate gap carries a NOTE comment in `src/config/redirects.mjs`
 saying why, so the holes in those prefixes do not read as oversights later.
