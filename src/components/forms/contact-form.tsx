@@ -4,6 +4,7 @@ import { Button, TrailingArrow } from "@/components/ui/button";
 import { site } from "@/config/site";
 import { contactForm } from "@/content/contact";
 import { Field, FileInput, Honeypot, Input, Select, Textarea } from "./fields";
+import { PrivacyNote } from "./privacy-note";
 import {
   checkFiles,
   isEmail,
@@ -131,6 +132,8 @@ export function ContactForm() {
           </a>
         </p>
       ) : null}
+
+      <PrivacyNote purpose={contactForm.privacy} />
 
       <div>
         <Button type="submit" size="lg" className="group" disabled={status === "sending"}>

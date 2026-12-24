@@ -1,9 +1,11 @@
 import Image from "next/image";
 import { DownloadForm } from "@/components/forms/download-form";
+import { EmbedGate } from "@/components/media/embed-gate";
 import { VideoEmbed } from "@/components/media/video-embed";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { getDownloadForm } from "@/content/download-forms";
+import { embeds } from "@/content/embeds";
 import type { Event as EventRecord } from "@/content/events";
 import { delay } from "@/lib/motion";
 import { EventBlocks } from "./event-blocks";
@@ -45,15 +47,17 @@ export function WriteUpBand({ event }: { event: EventRecord }) {
           {hasPiece ? (
             <div className="flex flex-col gap-8">
               {/* Where a recap has a highlights reel it opens with it, in
-              place of the banner, which is the order the source uses.
-              Not lazy here: above the fold, it is the first thing. */}
+              place of the banner, which is the order the source uses. */}
               {event.video && "linkedInPost" in event.video ? (
-                <iframe
-                  src={`https://www.linkedin.com/embed/feed/update/${event.video.linkedInPost}?compact=1`}
-                  title={event.video.caption}
-                  allowFullScreen
-                  className="anim-rise aspect-[71/45] w-full rounded-lg border border-line"
-                />
+                <div className="anim-rise">
+                  <EmbedGate
+                    src={`https://www.linkedin.com/embed/feed/update/${event.video.linkedInPost}?compact=1`}
+                    title={event.video.caption}
+                    {...embeds.linkedIn}
+                    poster={event.image}
+                    className="aspect-[71/45]"
+                  />
+                </div>
               ) : event.video ? (
                 <div className="anim-rise">
                   <VideoEmbed

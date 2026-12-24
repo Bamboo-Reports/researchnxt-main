@@ -78,7 +78,8 @@ export type Event = {
    *
    * A LinkedIn highlights reel stays an embed rather than a self-hosted file
    * because the post is where the video actually lives, and re-uploading it
-   * would fork the view count and the comments away from the original. A
+   * would fork the view count and the comments away from the original. It
+   * loads on click, through `EmbedGate`, because LinkedIn sets cookies. A
    * YouTube recording stays a poster until it is clicked, through
    * `VideoEmbed`, so the player is not pulled in on every visit.
    *

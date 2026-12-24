@@ -86,6 +86,7 @@ export const applicationForm = {
     fileType: "Attach your resume as a PDF or Word document.",
     fileSize: "Each file must be 10 MB or smaller.",
   },
+  privacy: "We use these details and your resume to consider your application.",
   submit: "Send application",
   sending: "Sending…",
   sent: {

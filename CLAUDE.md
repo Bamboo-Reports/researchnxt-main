@@ -67,9 +67,15 @@ library.
 - **Server components by default.** The navbar, the three forms, the form anchor
   bar (`FormAnchorBar`), the three motion
   components (`Reveal`, `FigureValue`, `SeasonalSnowfall`), the two scrolling rails
-  (`QuoteCarousel`, `ReportCardRail`) and `VideoEmbed`, which keeps a
-  YouTube recording a poster until it is clicked, are the only client
-  components.
+  (`QuoteCarousel`, `ReportCardRail`), `VideoEmbed`, which keeps a
+  YouTube recording a poster until it is clicked, `EmbedGate`, which does
+  the same for LinkedIn and SlideShare, and the two consent components
+  (`CookieBanner`, `CookieSettingsButton`) are the only client components.
+- **Nothing third-party loads, and no cookie is set, before the visitor agrees.**
+  Embeds go through `VideoEmbed` or `EmbedGate`, never a bare iframe. Google
+  Analytics loads only after Accept in `CookieBanner`, and only on the
+  production host. A new tracker needs the same treatment, plus the privacy
+  policy's cookies section.
 - **Large page templates are split into bands.** The report landing's live in
   `src/components/report-landing/`, the event page's in `src/components/event/`;
   the page file decides which bands run and in what order.

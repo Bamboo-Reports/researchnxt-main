@@ -1,5 +1,7 @@
 /**
- * Legal copy transcribed verbatim from the live WordPress pages.
+ * Legal copy, transcribed from the WordPress pages. The privacy policy was
+ * revised in December 2026 to match what this site actually does: the forms,
+ * job applications, cookies and the services used. Keep it in step with them.
  *
  * Stored as structured data rather than MDX: these documents are strictly
  * heading + paragraph + list, so a typed shape gives us the same result with
@@ -21,12 +23,19 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
+/** The line above a form's submit button; the form supplies the purpose. */
+export const privacyNote = {
+  lead: "Read our",
+  link: "privacy policy",
+  href: "/privacy-policy",
+} as const;
+
 export const privacyPolicy: LegalDocument = {
   slug: "privacy-policy",
   // Matches the nav's sentence-case links so visitors land on the heading
   // they clicked. Running text keeps "Privacy Policy" as the document's name.
   title: "Privacy policy",
-  effectiveDate: "1 July 2024",
+  effectiveDate: "24 December 2026",
   intro: [
     "At Research NXT (www.researchnxt.com), your privacy is a top priority. This Privacy Policy explains what types of information we collect, how we use and protect that information, and your rights regarding your personal data when you use our website. By using our website, you agree to the terms outlined in this Privacy Policy.",
     "Should you have any questions or require more information about our Privacy Policy, please contact us at enquiry@researchnxt.com.",
@@ -38,10 +47,10 @@ export const privacyPolicy: LegalDocument = {
         "We collect a variety of information from visitors to our website, including:",
       ],
       list: [
-        "Personal information: Name, job title, email address, and demographic data such as postal code.",
+        "Personal information: Details you enter in our forms, such as your name, job title, company, email address, phone number, city and country, along with your message and any files you attach.",
+        "Job applications: Your contact details, qualification, current city, work experience, notice period and resume.",
         "Survey data: Information you provide when participating in our surveys, which may include your feedback, preferences, and any other information relevant to the survey.",
         "Log file data: Information like your IP address, browser type, referring/exit pages, and the date and time of your visit. This helps us analyse trends and improve the functionality of our website.",
-        "Cookies: Data regarding your website preferences and interaction with our site. Cookies help us optimise your browsing experience.",
       ],
     },
     {
@@ -50,6 +59,8 @@ export const privacyPolicy: LegalDocument = {
         "We gather this information to better understand your needs and provide you with enhanced services, including:",
       ],
       list: [
+        "Responding to you: Answering your enquiries and sending you the reports you request.",
+        "Recruitment: Considering your job application and contacting you about it.",
         "Improving user experience: Analysing data to customise content, improve website functionality, and tailor services to user preferences.",
         "Internal record keeping: Maintaining accurate data about website visitors and user activities for analytics and security.",
         "Surveys and reports: To conduct surveys, publish reports, and allow participants to receive any applicable rewards. Survey participation may involve sharing collected data with third-party sponsors (as outlined in each survey's specific terms).",
@@ -85,14 +96,25 @@ export const privacyPolicy: LegalDocument = {
       ],
     },
     {
-      heading: "How we use cookies",
+      heading: "Services we use",
       paragraphs: [
-        "Cookies are small files placed on your device to analyse web traffic and tailor content to your preferences. Cookies help us identify which pages are useful to you and improve your browsing experience. You can choose to accept or decline cookies through your browser settings. However, declining cookies may prevent you from fully utilising all features of our website.",
-        "We use cookies for:",
+        "Some features of our website are provided by other companies, which process data on our behalf or under their own privacy policies:",
       ],
       list: [
-        "Analysing web traffic: To identify which pages are being used, allowing us to improve our website's performance.",
-        "User preferences: Customising content based on the visitor's previous interaction with our site.",
+        "Jotform: Receives and stores what you submit through our contact, job application and report download forms, including any files you attach.",
+        "Google Analytics: Counts visits and shows us which pages are used, only if you accept analytics cookies.",
+        "YouTube and Wistia: Host the videos on our website.",
+        "LinkedIn and SlideShare: Host some of the posts and presentations shown on our event pages.",
+        "Bamboo Reports: Our sister website, which delivers many of our report downloads.",
+      ],
+    },
+    {
+      heading: "Cookies",
+      paragraphs: [
+        "Cookies are small files placed on your device. We use Google Analytics cookies (named _ga and _ga_ followed by an ID) to count visits and see which pages are useful. They are set only if you accept them in our cookie banner, and they last for up to 12 months after your last visit. We do not use advertising cookies.",
+        "Your answer to the banner is saved in your browser for 12 months. You can change it at any time through Cookie settings at the bottom of every page. If you reject or withdraw, Google Analytics does not run and its cookies are removed.",
+        "Videos, posts and presentations hosted by other companies load only when you choose to view them. When you do, or when you submit a form, the company providing that service may set its own cookies under its own policy.",
+        "You can also block or delete cookies in your browser settings. Our website works without them.",
       ],
     },
     {
