@@ -4,6 +4,29 @@ Migration of researchnxt.com from WordPress + Elementor (Hostinger) to Next.js, 
 
 Last updated: 2026-12-24
 
+## Jotform emails on the 19 report forms, 2026-12-24
+
+Changed in Jotform on user direction, so already live on the current site too.
+
+- Notification 1 now goes only to enquiry@researchnxt.com. Before: abhishekf@ on
+  253070747406456, 253342944388466, 253343061174450, 251140437587458,
+  243521499246462, 260490193043452 and 81703707306453; abm@ on 200151888635458,
+  211602133570442, 83171595973469, 200331930902443 and 80661672684465; martech@
+  on 90447985712467, 92538569205465 and 81703041906450; autor@ on
+  252512579059463, 250201862296454 and 241762483249463; santosh@ on
+  211600107593446.
+- Autoresponder 1 uses the contact form's template: subject "Thanks for
+  downloading <report>", sender Research NXT, reply-to enquiry@researchnxt.com,
+  signed "The Research NXT team", with a button to the report. The titles are the
+  site's own. The button link is a third copy of the delivery link, after the
+  Jotform thank-you page and `src/content/download-forms/`.
+- Fixed on the way: six forms (field `FNAME`) greeted with a literal
+  "{firstName}"; 83171595973469 and 81703707306453 named the 2019 content
+  marketing report; 251140437587458 said "downloading the I"; 200151888635458
+  had no link to its report.
+- Verified by reopening all 19 and comparing every setting. Not verified: a
+  delivered email.
+
 ## Report downloads: one native form for all 19 Jotforms, 2026-12-24
 
 On branch `feat/native-forms-static-hero`, not merged or deployed. Replaces every remaining Jotform iframe: 15 report, 24
@@ -16,7 +39,7 @@ skeleton CSS are deleted; no page embeds a Jotform any more.
   Pages pass `getDownloadForm(jotformId)`, which throws on an unknown id. A new
   report needs an entry there. The old placeholder form and its unused
   `submitLabel` and `consent` copy in `resources.ts` are gone.
-- Each report keeps its own Jotform; nothing was changed in Jotform. Consent
+- Each report keeps its own Jotform; only their emails changed (below). Consent
   wording is verbatim, including the Salesforce text's "and you that you have".
   Consent is optional on 8 of the 19, as it is on the Jotforms.
 - Delivery links were read from each form's thank-you page. The site now opens
@@ -40,9 +63,8 @@ skeleton CSS are deleted; no page embeds a Jotform any more.
 - Fixed earlier on user approval: 10 insights used 200772027851452, the older
   "AI Led Personalization" form, so 7 content marketing and 2 ABM articles
   offered the wrong report. Nothing on the site uses that form any more.
-- Seen in Jotform, not changed: the 200151888635458 autoresponder greets with a
-  literal "{firstName}" (its field is `FNAME`), and its Google Sheets
-  integration is disabled.
+- Seen in Jotform, not changed: the Google Sheets integration on 200151888635458
+  is disabled.
 
 ## Careers: native application form, 2026-12-24
 
