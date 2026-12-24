@@ -67,9 +67,13 @@ library.
 - **Server components by default.** The navbar, the three forms, the form anchor
   bar (`FormAnchorBar`), the three motion
   components (`Reveal`, `FigureValue`, `SeasonalSnowfall`), the two scrolling rails
-  (`QuoteCarousel`, `ReportCardRail`) and `VideoEmbed`, which keeps a
-  YouTube recording a poster until it is clicked, are the only client
-  components.
+  (`QuoteCarousel`, `ReportCardRail`), `VideoEmbed`, which keeps a
+  YouTube recording a poster until it is clicked, and `EmbedGate`, which does
+  the same for LinkedIn and SlideShare, are the only client components.
+- **Nothing third-party loads before a click, and the site sets no cookies.**
+  That is why there is no consent banner. Use `VideoEmbed` or `EmbedGate` for
+  embeds, never a bare iframe. Adding analytics means adding a consent banner
+  and updating the privacy policy's cookies section with it.
 - **Large page templates are split into bands.** The report landing's live in
   `src/components/report-landing/`, the event page's in `src/components/event/`;
   the page file decides which bands run and in what order.

@@ -9,10 +9,12 @@ import { ReportBand } from "@/components/event/report-band";
 import { SessionsBand } from "@/components/event/sessions-band";
 import { SpeakersBand } from "@/components/event/speakers-band";
 import { WriteUpBand } from "@/components/event/write-up-band";
+import { EmbedGate } from "@/components/media/embed-gate";
 import { Reveal } from "@/components/motion/reveal";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { embeds } from "@/content/embeds";
 import { eventHref, events, eventsLibrary, getEvent } from "@/content/events";
 import { getInsightProject } from "@/content/insights";
 import { step } from "@/lib/motion";
@@ -150,12 +152,11 @@ export default async function EventPage({ params }: Params) {
           <Container>
             <SectionHeading title={event.deck.title} className="mb-8" />
             <div className="anim-rise mx-auto flex max-w-4xl flex-col gap-4">
-              <iframe
+              <EmbedGate
                 src={event.deck.href}
                 title={event.deck.title}
-                allowFullScreen
-                loading="lazy"
-                className="aspect-[4/3] w-full rounded-lg border border-line bg-surface-muted"
+                {...embeds.slideShare}
+                className="aspect-[4/3]"
               />
               <p>
                 <a
