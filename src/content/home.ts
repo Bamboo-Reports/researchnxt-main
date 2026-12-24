@@ -2,6 +2,8 @@ import {
   getPerspectiveInterviews,
   interviewHref,
 } from "@/content/experts-view";
+import { solutionsNav } from "@/config/nav";
+import { site } from "@/config/site";
 import { latestReports } from "@/content/resources";
 import { gccIntelligenceLink, solutions } from "@/content/solutions";
 import type { FeaturedResource } from "./types";
@@ -19,6 +21,23 @@ export const hero = {
     href: "/contact",
   },
 } as const;
+
+/** The solutions row on the hero's foot, after the Bamboo Reports hero's
+    capabilities row. Labels and links come from the nav; only the one-line
+    descriptions, short enough to scan in a third of the width, live here. */
+const heroSolutionDescriptions: Record<string, string> = {
+  "/solutions/account-intelligence": "Know your target accounts in depth",
+  "/solutions/research-based-marketing": "Campaigns built on original research",
+  [site.bambooReports]: "India GCC data on Bamboo Reports",
+};
+
+export const heroSolutions = {
+  label: "Solutions",
+  items: solutionsNav.map((item) => ({
+    ...item,
+    description: heroSolutionDescriptions[item.href],
+  })),
+};
 
 /** Card copy where a page's own meta description runs too long for a
     three-line card; every other card reads the meta description as is. */

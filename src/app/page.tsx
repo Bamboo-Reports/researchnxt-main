@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { HeroIntro } from "@/components/home/hero-intro";
 import { TrustedLogos } from "@/components/home/trusted-logos";
-import { NavLink } from "@/components/layout/nav-link";
+import { ExternalIcon, NavLink } from "@/components/layout/nav-link";
 import { CardRail } from "@/components/report-card-rail";
 import { ResourceCard } from "@/components/resource-card";
 import { Button, TrailingArrow } from "@/components/ui/button";
@@ -17,6 +16,7 @@ import {
   featuredInterviews,
   featuredReports,
   hero,
+  heroSolutions,
   homeBands,
   whatWeDo,
 } from "@/content/home";
@@ -29,68 +29,91 @@ export default function HomePage() {
   const [reportsLink, interviewsLink] = resourcesNav;
 
   return (
-    <main id="main" className="anim-rise">
-      {/* Promise over the user-supplied field photograph (used as is, PNG
-          included on direction), composed the way the Bamboo Reports HeroV2
-          composes its artwork: the photo drifts slowly under a white veil
-          that fades into the page surface, the type stays ink with the
-          payoff line in the accent. `hero-wash` stays underneath as the
-          paint before the image loads. (Bamboo's capabilities rail on the
-          band's foot was tried and removed on user direction; the What we
-          do band below carries the four solutions.) */}
+    <main id="main">
+      {/* Promise beside the user-supplied office photograph, composed the way
+          the Bamboo Reports home hero is: copy left-aligned to the page grid,
+          people on the right. From `lg` the photo fills the band and its bare
+          wall carries the copy under a dark veil; below that the copy would
+          land on the people, so the photo sits under it instead. Dark and
+          deliberately static, both on user direction. */}
       <Section
         spacing="none"
-        className="hero-wash relative overflow-hidden"
+        className="on-dark relative overflow-hidden bg-ink text-white"
       >
-        <Image
-          src="/hero-updated.webp"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="hero-image-drift pointer-events-none object-cover"
-        />
-        <div
-          aria-hidden="true"
-          className="hero-veil pointer-events-none absolute inset-0"
-        />
-        <Container className="relative py-24 sm:py-28 lg:py-32">
-          {/* HeroIntro choreographs the entrance as a GSAP timeline; the
-              words of the headline are split into spans so it can resolve
-              word by word. The whitespace between word spans keeps each
-              accessible name one sentence. */}
-          <HeroIntro className="mx-auto flex max-w-3xl flex-col items-center text-center">
-            <h1 className="max-w-[22ch] text-balance text-display-sm font-display text-ink">
-              {hero.headline.split(" ").map((word, index) => (
-                <span key={index}>
-                  <span data-hero-word className="inline-block">
-                    {word}
-                  </span>{" "}
-                </span>
-              ))}
-              <span className="block text-accent">
-                {hero.headlineAccent.split(" ").map((word, index) => (
-                  <span key={index}>
-                    <span data-hero-word className="inline-block">
-                      {word}
-                    </span>{" "}
-                  </span>
-                ))}
-              </span>
-            </h1>
+        {/* Static from `lg`, so the photo is sized by the whole band and runs
+            on under the solutions row. */}
+        <div className="relative lg:static">
+          <div
+            aria-hidden="true"
+            className="hero-photo pointer-events-none absolute inset-x-0 bottom-0 h-72 sm:h-96 lg:inset-0 lg:h-auto"
+          >
+            <Image
+              src="/hero-office-wide.webp"
+              alt=""
+              fill
+              priority
+              sizes="(min-width: 1280px) 100vw, 140vw"
+              className="object-cover object-right lg:object-[64%_100%] xl:object-bottom"
+            />
+          </div>
+          <Container className="relative pt-14 pb-64 sm:pt-24 sm:pb-88 lg:pt-32 lg:pb-12">
+            <div className="max-w-2xl">
+              <h1 className="text-balance text-display-sm font-display text-white">
+                {hero.headline}{" "}
+                <span className="block text-accent-on-dark">{hero.headlineAccent}</span>
+              </h1>
 
-            <p
-              data-hero-lede
-              className="mt-6 max-w-[52ch] text-lg leading-relaxed text-ink-soft"
-            >
-              {hero.lede}
-            </p>
+              <p className="mt-5 max-w-[52ch] text-lg leading-relaxed text-white/90 lg:max-w-[40ch] xl:max-w-[52ch]">
+                {hero.lede}
+              </p>
 
-            <div data-hero-cta className="mt-9">
-              <Button href={hero.cta.href}>{hero.cta.label}</Button>
+              <div className="mt-7">
+                <Button href={hero.cta.href} size="lg" className="group">
+                  {hero.cta.label}
+                  <TrailingArrow />
+                </Button>
+              </div>
             </div>
-          </HeroIntro>
-        </Container>
+          </Container>
+        </div>
+
+        {/* The solutions row, after the capabilities row on the Bamboo Reports
+            hero. From `lg` it sits on the photo itself, over the dark fade in
+            `.hero-photo`; below that, a plain strip keeps it off the people. */}
+        <nav
+          aria-label={heroSolutions.label}
+          className="relative border-t border-white/30 bg-ink lg:border-t-0 lg:bg-transparent"
+        >
+          <Container>
+            <ul className="divide-y divide-white/30 md:grid md:grid-cols-3 md:divide-x md:divide-y-0 lg:border-t lg:border-white/30">
+              {heroSolutions.items.map((item) => (
+                <li key={item.href} className="group/item flex">
+                  <NavLink
+                    item={item}
+                    withIcon={false}
+                    className="group min-h-20 w-full justify-between gap-5 py-4 focus-visible:-outline-offset-2 md:min-h-28 md:px-6 md:py-5 md:group-first/item:pl-0 md:group-last/item:pr-0"
+                  >
+                    <span>
+                      <span className="block text-base font-bold text-white transition-colors duration-200 group-hover:text-accent-on-dark">
+                        {item.label}
+                      </span>
+                      {item.description ? (
+                        <span className="mt-1 block text-sm leading-snug text-white/75">
+                          {item.description}
+                        </span>
+                      ) : null}
+                    </span>
+                    {item.external ? (
+                      <ExternalIcon className="size-5 text-white/75 transition-colors duration-200 group-hover:text-accent-on-dark" />
+                    ) : (
+                      <TrailingArrow className="size-5 text-white/75 group-hover:text-accent-on-dark" />
+                    )}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </nav>
       </Section>
 
       {/* Featured reports. Cards genuinely are the right affordance here: each
